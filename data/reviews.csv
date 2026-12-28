@@ -1,0 +1,3085 @@
+review_id,customer_id,product_id,rating,review_text,review_date
+R1,C10003,P1095,5,Will definitely repurchase,2026-06-17
+R2,C10003,P1031,2,Broke me out after a few days,16-08-2026
+R3,C10003,P1095,3,,2026-09-30
+R4,C10007,P1004,3,"It is okay, nothing special",31-10-2025
+R5,C10010,P1056,4,"Loved it, skin feels soft and hydrated",2024-02-04
+R6,C10013,P1002,4,Will definitely repurchase,2026-04-01
+R7,C10013,P1015,2,"Too sticky, not for my skin",2026-07-20
+R8,C10015,P1064,3,Decent for the price,12-10-2024
+R9,C10022,P1049,5,"Gentle on my skin, no irritation",2025-09-13
+R10,C10026,P1040,3,,2024-05-28
+R11,C10027,P1047,5,"Loved it, skin feels soft and hydrated",2026-09-30
+R12,C10028,P1080,3,Will definitely repurchase,2025-07-08
+R13,C10029,P1060,3,,2026-08-02
+R14,C10034,P1012,4,Great texture and absorbs quickly,2026-02-26
+R15,C10048,P1042,3,Fragrance is a bit strong but works,2026-09-23
+R16,C10052,P1088,4,"Loved it, skin feels soft and hydrated",2025-05-28
+R17,C10055,P1011,2,Broke me out after a few days,30-06-2026
+R18,C10056,P1023,4,Will definitely repurchase,2025-09-12
+R19,C10059,P1006,1,,2025-11-02
+R20,C10063,P1055,4,"Loved it, skin feels soft and hydrated",23-01-2025
+R21,C10065,P1021,3,Decent for the price,2025-07-23
+R22,C10065,P1033,3,Decent for the price,2026-04-29
+R23,C10066,P1040,5,"Gentle on my skin, no irritation",2025-08-28
+R24,C10067,P1051,3,"It is okay, nothing special",2024-04-28
+R25,C10070,P1030,5,Great texture and absorbs quickly,2026-03-24
+R26,C10074,P1004,4,,2025-07-31
+R27,C10075,P1031,3,"It is okay, nothing special",25-04-2025
+R28,C10080,P1050,3,Decent for the price,18-04-2025
+R29,C10082,P1077,5,Will definitely repurchase,2025-12-21
+R30,C10084,P1051,2,,2026-07-07
+R31,C10085,P1009,4,"Lovely finish, lasts all day",2024-10-05
+R32,C10090,P1003,0,"Too sticky, not for my skin",2026-07-21
+R33,C10093,P1054,3,,2026-03-16
+R34,C10094,P1034,3,Fragrance is a bit strong but works,2024-07-09
+R35,C10097,P1018,3,Decent for the price,2025-03-20
+R36,C10097,P1055,5,Visible glow in two weeks,2026-07-28
+R37,C10097,P1014,3,Fragrance is a bit strong but works,2026-08-05
+R38,C10099,P1057,5,Caused redness and itching,2025-07-31
+R39,C10101,P1072,3,Fragrance is a bit strong but works,2025-06-26
+R40,C10102,P1086,5,"Lovely finish, lasts all day",2025-11-30
+R41,C10102,P1029,4,"Loved it, skin feels soft and hydrated",2025-11-15
+R42,C10105,P1077,4,"It is okay, nothing special",2026-09-30
+R43,C10107,P1038,4,"Loved it, skin feels soft and hydrated",2025-03-04
+R44,C10112,P1046,5,"Too sticky, not for my skin",2026-02-21
+R45,C10113,P1031,2,,2026-03-14
+R46,C10113,P1033,3,"It is okay, nothing special",01-04-2026
+R47,C10116,P1046,2,Caused redness and itching,2024-06-10
+R48,C10121,P1079,5,"Loved it, skin feels soft and hydrated",2025-05-13
+R49,C10121,P1041,3,"It is okay, nothing special",07-02-2026
+R50,C10135,P1050,4,Visible glow in two weeks,2025-01-20
+R51,C10138,P1030,1,Packaging was leaking,30-03-2025
+R52,C10138,P1030,3,Fragrance is a bit strong but works,15-06-2025
+R53,C10139,P1081,3,"It is okay, nothing special",2024-05-09
+R54,C10146,P1049,5,"Loved it, skin feels soft and hydrated",14-07-2026
+R55,C10149,P1085,4,"Gentle on my skin, no irritation",23-04-2025
+R56,C10151,P1070,4,Great texture and absorbs quickly,20-06-2025
+R57,C10151,P1076,5,"Gentle on my skin, no irritation",2025-10-25
+R58,C10151,P1010,2,,2025-10-27
+R59,C10151,P1010,5,,2026-02-19
+R60,C10151,P1012,5,Great texture and absorbs quickly,15-06-2026
+R61,C10152,P1048,5,,2025-07-27
+R62,C10153,P1035,3,"It is okay, nothing special",2025-07-23
+R63,C10156,P1037,3,Decent for the price,2025-05-31
+R64,C10157,P1090,4,"Lovely finish, lasts all day",2025-03-27
+R65,C10159,P1038,5,,2024-06-26
+R66,C10160,P1036,3,Decent for the price,2025-03-28
+R67,C10165,P1104,5,"Loved it, skin feels soft and hydrated",2026-02-24
+R68,C10166,P1033,2,"Too sticky, not for my skin",2024-08-25
+R69,C10166,P1043,4,Will definitely repurchase,2024-08-01
+R70,C10167,P1047,4,"Loved it, skin feels soft and hydrated",2026-03-13
+R71,C10168,P1054,4,"Lovely finish, lasts all day",2026-05-11
+R72,C10168,P1087,4,Will definitely repurchase,2026-05-07
+R73,C10169,P1018,5,,2025-03-11
+R74,C10169,P1056,5,Visible glow in two weeks,2025-11-10
+R75,C10169,P1079,3,Decent for the price,2025-12-22
+R76,C10169,P1013,2,,2026-08-02
+R77,C10170,P1057,3,Fragrance is a bit strong but works,04-06-2024
+R78,C10172,P1047,3,Decent for the price,2026-08-29
+R79,C10175,P1041,4,Caused redness and itching,2024-07-21
+R80,C10179,P1029,4,"Loved it, skin feels soft and hydrated",2024-05-19
+R81,C10180,P1047,4,"Lovely finish, lasts all day",21-12-2025
+R82,C10180,P1029,4,"Too sticky, not for my skin",2026-05-20
+R83,C10184,P1083,3,,2026-04-04
+R84,C10184,P1083,3,Decent for the price,2026-06-16
+R85,C10188,P1099,4,,27-07-2025
+R86,C10191,P1096,5,,2026-05-05
+R87,C10192,P1055,3,"Loved it, skin feels soft and hydrated",2026-07-11
+R88,C10195,P1003,3,"It is okay, nothing special",2024-12-16
+R89,C10196,P1074,5,"Gentle on my skin, no irritation",03-10-2024
+R90,C10197,P1040,5,Visible glow in two weeks,07-10-2025
+R91,C10202,P1029,4,"Too sticky, not for my skin",2026-05-19
+R92,C10205,P1021,4,Will definitely repurchase,2025-06-17
+R93,C10209,P1076,4,Will definitely repurchase,2024-11-16
+R94,C10212,P1026,4,Will definitely repurchase,2024-11-24
+R95,C10212,P1052,5,Visible glow in two weeks,2025-08-25
+R96,C10212,P1011,5,Great texture and absorbs quickly,2025-10-17
+R97,C10212,P1057,5,"Gentle on my skin, no irritation",16-03-2026
+R98,C10216,P1034,3,Fragrance is a bit strong but works,2024-07-17
+R99,C10218,P1029,5,,24-09-2024
+R100,C10222,P1011,5,,2025-08-25
+R101,C10222,P1011,4,Visible glow in two weeks,2026-04-25
+R102,C10224,P1056,4,Visible glow in two weeks,08-08-2024
+R103,C10224,P1054,4,Visible glow in two weeks,2026-04-27
+R104,C10225,P1020,4,Will definitely repurchase,2026-04-24
+R105,C10227,P1040,4,,2026-09-15
+R106,C10235,P1049,3,Decent for the price,2025-01-05
+R107,C10235,P1013,5,"Gentle on my skin, no irritation",2025-02-01
+R108,C10237,P1103,4,"Loved it, skin feels soft and hydrated",08-03-2026
+R109,C10239,P1002,4,,2024-12-10
+R110,C10241,P1009,3,Decent for the price,21-04-2024
+R111,C10245,P1104,3,"It is okay, nothing special",2024-09-25
+R112,C10245,P1043,4,"Gentle on my skin, no irritation",2025-12-21
+R113,C10245,P1042,5,,31-12-2025
+R114,C10245,P1057,4,"Lovely finish, lasts all day",2026-03-21
+R115,C10245,P1042,3,Fragrance is a bit strong but works,27-03-2026
+R116,C10252,P1048,3,"It is okay, nothing special",2025-12-21
+R117,C10253,P1056,5,"Loved it, skin feels soft and hydrated",2024-04-28
+R118,C10255,P1057,3,Fragrance is a bit strong but works,2024-05-31
+R119,C10265,P1033,3,"It is okay, nothing special",2024-06-14
+R120,C10268,P1101,4,Visible glow in two weeks,17-06-2025
+R121,C10268,P1033,4,"Gentle on my skin, no irritation",2025-10-29
+R122,C10268,P1059,4,"It is okay, nothing special",2026-01-15
+R123,C10268,P1007,2,,2026-05-11
+R124,C10273,P1038,3,"Loved it, skin feels soft and hydrated",06-12-2025
+R125,C10274,P1099,4,"Lovely finish, lasts all day",15-06-2026
+R126,C10275,P1052,4,"Loved it, skin feels soft and hydrated",20-01-2025
+R127,C10279,P1003,3,Fragrance is a bit strong but works,2025-07-08
+R128,C10280,P1027,4,,2026-05-08
+R129,C10281,P1055,4,"Loved it, skin feels soft and hydrated",2024-08-03
+R130,C10290,P1029,5,"Lovely finish, lasts all day",2026-09-30
+R131,C10297,P1070,4,,2025-06-03
+R132,C10298,P1014,5,"Gentle on my skin, no irritation",2025-08-20
+R133,C10298,P1091,3,Decent for the price,01-02-2026
+R134,C10302,P1080,4,Will definitely repurchase,2026-09-14
+R135,C10303,P1034,3,Fragrance is a bit strong but works,07-04-2025
+R136,C10304,P1003,5,,07-02-2025
+R137,C10304,P1053,3,"It is okay, nothing special",2025-02-07
+R138,C10304,P1003,5,"Lovely finish, lasts all day",2025-04-09
+R139,C10304,P1074,3,Fragrance is a bit strong but works,2025-10-18
+R140,C10309,P1053,4,"Lovely finish, lasts all day",2025-12-10
+R141,C10309,P1103,2,Packaging was leaking,2025-12-21
+R142,C10314,P1056,3,Decent for the price,2026-07-30
+R143,C10317,P1043,3,Fragrance is a bit strong but works,2025-10-04
+R144,C10323,P1049,4,"Too sticky, not for my skin",2026-08-14
+R145,C10325,P1082,4,"Gentle on my skin, no irritation",25-09-2025
+R146,C10325,P1049,4,Will definitely repurchase,2025-10-19
+R147,C10326,P1016,5,Visible glow in two weeks,2024-08-20
+R148,C10326,P1016,4,Will definitely repurchase,2024-12-16
+R149,C10326,P1047,4,"Gentle on my skin, no irritation",2026-03-31
+R150,C10329,P1001,4,"Lovely finish, lasts all day",14-01-2026
+R151,C10331,P1005,3,"It is okay, nothing special",2025-10-04
+R152,C10332,P1018,5,Great texture and absorbs quickly,2025-03-26
+R153,C10334,P1057,5,"Lovely finish, lasts all day",2025-01-22
+R154,C10334,P1057,3,"It is okay, nothing special",2025-07-04
+R155,C10334,P1033,4,Will definitely repurchase,06-03-2026
+R156,C10338,P1034,3,"It is okay, nothing special",2024-08-17
+R157,C10345,P1004,4,Will definitely repurchase,2025-06-12
+R158,C10351,P1016,4,,2024-07-15
+R159,C10352,P1016,5,"Gentle on my skin, no irritation",2024-03-05
+R160,C10352,P1035,5,,24-01-2025
+R161,C10352,P1009,3,"It is okay, nothing special",2026-01-27
+R162,C10352,P1072,4,,2026-01-26
+R163,C10352,P1025,2,,2026-01-13
+R164,C10358,P1053,4,Great texture and absorbs quickly,2024-06-23
+R165,C10359,P1060,5,Will definitely repurchase,2025-02-10
+R166,C10361,P1067,4,Great texture and absorbs quickly,2026-04-07
+R167,C10362,P1057,4,"Lovely finish, lasts all day",2024-07-02
+R168,C10362,P1056,0,"It is okay, nothing special",14-08-2024
+R169,C10362,P1057,4,"Gentle on my skin, no irritation",2024-08-28
+R170,C10364,P1011,5,Visible glow in two weeks,19-11-2024
+R171,C10364,P1095,3,,2025-07-14
+R172,C10364,P1105,5,"Gentle on my skin, no irritation",2025-11-12
+R173,C10366,P1004,3,Decent for the price,2025-02-06
+R174,C10369,P1016,3,Fragrance is a bit strong but works,2024-09-01
+R175,C10376,P1026,3,Decent for the price,2024-10-08
+R176,C10378,P1048,3,Decent for the price,2025-11-24
+R177,C10378,P1009,5,Will definitely repurchase,2025-11-25
+R178,C10378,P1009,5,Will definitely repurchase,2026-01-18
+R179,C10378,P1065,4,,11-08-2026
+R180,C10380,P1047,3,Fragrance is a bit strong but works,2025-05-13
+R181,C10384,P1016,4,,2024-05-05
+R182,C10387,P1016,4,"Lovely finish, lasts all day",2025-07-01
+R183,C10390,P1009,4,,31-07-2026
+R184,C10391,P1080,5,Decent for the price,2025-06-26
+R185,C10394,P1035,4,"Loved it, skin feels soft and hydrated",2026-04-16
+R186,C10394,P1028,2,Did not see any results,2026-09-30
+R187,C10400,P1055,4,"Gentle on my skin, no irritation",2025-05-15
+R188,C10400,P1093,4,"Lovely finish, lasts all day",03-05-2025
+R189,C10404,P1102,5,"Loved it, skin feels soft and hydrated",2026-01-03
+R190,C10404,P1105,5,"Loved it, skin feels soft and hydrated",2026-02-03
+R191,C10413,P1048,5,,2024-07-21
+R192,C10413,P1070,4,"Gentle on my skin, no irritation",2024-08-19
+R193,C10413,P1019,4,,2025-01-22
+R194,C10413,P1055,4,"Gentle on my skin, no irritation",2025-06-25
+R195,C10413,P1056,5,Visible glow in two weeks,2025-11-24
+R196,C10415,P1067,2,Visible glow in two weeks,16-01-2025
+R197,C10420,P1056,4,"Lovely finish, lasts all day",2024-11-02
+R198,C10420,P1056,4,,2024-12-21
+R199,C10427,P1012,4,"Loved it, skin feels soft and hydrated",2025-07-08
+R200,C10429,P1084,4,"Loved it, skin feels soft and hydrated",30-09-2026
+R201,C10431,P1050,2,Caused redness and itching,2026-01-01
+R202,C10432,P1031,3,Great texture and absorbs quickly,2026-03-28
+R203,C10432,P1050,3,,28-08-2026
+R204,C10436,P1040,2,Packaging was leaking,2024-12-18
+R205,C10452,P1079,4,"Loved it, skin feels soft and hydrated",2025-01-07
+R206,C10456,P1033,5,"Gentle on my skin, no irritation",2026-06-26
+R207,C10458,P1071,4,,2025-04-17
+R208,C10458,P1052,4,Will definitely repurchase,2025-04-20
+R209,C10459,P1032,1,"Too sticky, not for my skin",2026-05-03
+R210,C10466,P1104,3,Great texture and absorbs quickly,25-10-2025
+R211,C10467,P1104,3,"It is okay, nothing special",2024-10-26
+R212,C10467,P1016,5,"Loved it, skin feels soft and hydrated",2025-01-09
+R213,C10471,P1036,2,,2025-07-16
+R214,C10471,P1055,3,,2025-11-06
+R215,C10472,P1082,4,,2025-11-20
+R216,C10472,P1038,3,Decent for the price,2026-05-06
+R217,C10478,P1048,3,Fragrance is a bit strong but works,19-03-2025
+R218,C10482,P1009,3,"It is okay, nothing special",2024-07-13
+R219,C10484,P1049,3,"It is okay, nothing special",2025-02-15
+R220,C10492,P1018,1,Packaging was leaking,2025-01-09
+R221,C10493,P1014,4,"Lovely finish, lasts all day",2025-09-19
+R222,C10493,P1014,5,"Gentle on my skin, no irritation",2026-07-24
+R223,C10496,P1044,4,"Gentle on my skin, no irritation",2025-06-01
+R224,C10497,P1043,3,Decent for the price,2024-12-20
+R225,C10498,P1011,4,Will definitely repurchase,11-05-2024
+R226,C10501,P1040,5,"Loved it, skin feels soft and hydrated",2026-01-29
+R227,C10506,P1064,0,Great texture and absorbs quickly,2026-02-07
+R228,C10507,P1051,5,Visible glow in two weeks,27-08-2024
+R229,C10509,P1081,3,Fragrance is a bit strong but works,2026-09-01
+R230,C10514,P1006,3,Decent for the price,18-01-2026
+R231,C10521,P1028,3,"It is okay, nothing special",2026-07-26
+R232,C10522,P1021,4,,2024-11-08
+R233,C10530,P1039,4,Fragrance is a bit strong but works,2025-08-03
+R234,C10530,P1047,4,"Loved it, skin feels soft and hydrated",09-07-2025
+R235,C10533,P1049,5,"Lovely finish, lasts all day",08-02-2025
+R236,C10533,P1048,4,Great texture and absorbs quickly,2025-02-08
+R237,C10538,P1008,5,,2026-01-08
+R238,C10548,P1095,4,"Lovely finish, lasts all day",2026-07-29
+R239,C10552,P1053,3,Fragrance is a bit strong but works,2024-10-14
+R240,C10552,P1012,2,Packaging was leaking,2024-10-17
+R241,C10557,P1021,4,Great texture and absorbs quickly,2025-07-12
+R242,C10559,P1048,3,"It is okay, nothing special",2025-11-26
+R243,C10561,P1008,2,"Too sticky, not for my skin",2025-11-01
+R244,C10561,P1089,4,Great texture and absorbs quickly,2026-01-14
+R245,C10561,P1060,4,,2026-06-07
+R246,C10562,P1009,5,"Lovely finish, lasts all day",2025-11-20
+R247,C10562,P1053,4,Visible glow in two weeks,2026-09-30
+R248,C10565,P1015,1,Caused redness and itching,2026-02-21
+R249,C10572,P1028,5,Great texture and absorbs quickly,2026-07-19
+R250,C10575,P1049,4,Great texture and absorbs quickly,2026-07-06
+R251,C10582,P1006,1,Broke me out after a few days,2026-08-14
+R252,C10584,P1053,3,"It is okay, nothing special",2025-09-14
+R253,C10586,P1014,4,"Lovely finish, lasts all day",2025-07-12
+R254,C10588,P1003,4,"Gentle on my skin, no irritation",2025-07-26
+R255,C10598,P1083,4,"Lovely finish, lasts all day",2025-01-31
+R256,C10598,P1079,4,Great texture and absorbs quickly,2025-09-24
+R257,C10600,P1095,5,Great texture and absorbs quickly,2026-02-03
+R258,C10600,P1040,4,"Loved it, skin feels soft and hydrated",2026-03-27
+R259,C10600,P1095,5,Will definitely repurchase,2026-08-09
+R260,C10600,P1057,3,"It is okay, nothing special",2026-09-30
+R261,C10602,P1005,4,Will definitely repurchase,2025-03-05
+R262,C10609,P1057,4,,2025-12-18
+R263,C10609,P1028,4,"Lovely finish, lasts all day",14-03-2026
+R264,C10609,P1057,5,Did not see any results,2026-02-26
+R265,C10612,P1105,4,Great texture and absorbs quickly,2024-10-28
+R266,C10617,P1102,4,Great texture and absorbs quickly,2025-11-13
+R267,C10625,P1013,4,"Loved it, skin feels soft and hydrated",2026-07-19
+R268,C10627,P1046,2,Broke me out after a few days,19-10-2025
+R269,C10632,P1047,4,"Gentle on my skin, no irritation",2026-05-12
+R270,C10635,P1074,4,Great texture and absorbs quickly,2025-08-30
+R271,C10639,P1052,5,"Loved it, skin feels soft and hydrated",2024-06-05
+R272,C10647,P1090,5,Visible glow in two weeks,2026-04-08
+R273,C10652,P1049,5,"Gentle on my skin, no irritation",2026-09-30
+R274,C10658,P1083,4,Great texture and absorbs quickly,2025-10-07
+R275,C10661,P1018,4,"Gentle on my skin, no irritation",2026-08-25
+R276,C10666,P1012,4,"Gentle on my skin, no irritation",2025-05-08
+R277,C10666,P1021,3,,2025-06-29
+R278,C10670,P1013,5,Will definitely repurchase,2026-06-01
+R279,C10671,P1054,5,,2026-07-18
+R280,C10677,P1048,2,,2025-05-24
+R281,C10679,P1026,3,Decent for the price,2024-08-04
+R282,C10680,P1037,3,Fragrance is a bit strong but works,2025-11-25
+R283,C10680,P1047,5,Will definitely repurchase,2025-11-30
+R284,C10681,P1009,4,,2025-09-12
+R285,C10681,P1029,3,Decent for the price,2025-09-30
+R286,C10685,P1036,4,,19-07-2025
+R287,C10685,P1070,4,"Loved it, skin feels soft and hydrated",2026-02-24
+R288,C10691,P1016,4,"Loved it, skin feels soft and hydrated",2025-03-24
+R289,C10691,P1077,5,"Lovely finish, lasts all day",2025-11-29
+R290,C10692,P1004,3,Caused redness and itching,2025-12-17
+R291,C10701,P1051,3,Decent for the price,2026-04-21
+R292,C10709,P1052,4,Great texture and absorbs quickly,2024-12-19
+R293,C10710,P1053,5,,2025-02-26
+R294,C10710,P1003,4,"Gentle on my skin, no irritation",2025-05-25
+R295,C10712,P1014,3,Fragrance is a bit strong but works,2025-08-05
+R296,C10715,P1013,4,Will definitely repurchase,2025-10-15
+R297,C10715,P1013,3,Fragrance is a bit strong but works,2026-03-14
+R298,C10722,P1054,5,"Loved it, skin feels soft and hydrated",2026-03-12
+R299,C10729,P1023,3,"It is okay, nothing special",2025-12-27
+R300,C10736,P1087,4,"Loved it, skin feels soft and hydrated",2025-12-27
+R301,C10737,P1049,2,Packaging was leaking,2025-08-29
+R302,C10742,P1061,4,"Gentle on my skin, no irritation",14-04-2026
+R303,C10747,P1105,3,"It is okay, nothing special",2024-10-21
+R304,C10748,P1103,3,Decent for the price,2024-10-10
+R305,C10751,P1043,2,"Too sticky, not for my skin",2025-10-29
+R306,C10753,P1029,5,"Loved it, skin feels soft and hydrated",2026-01-22
+R307,C10754,P1056,4,"Lovely finish, lasts all day",2026-08-13
+R308,C10755,P1032,3,"It is okay, nothing special",2024-10-30
+R309,C10755,P1034,4,"It is okay, nothing special",05-11-2024
+R310,C10757,P1092,4,,2026-01-29
+R311,C10766,P1010,4,Great texture and absorbs quickly,2025-06-02
+R312,C10767,P1009,3,Decent for the price,2025-10-19
+R313,C10769,P1035,3,Fragrance is a bit strong but works,2025-02-12
+R314,C10770,P1049,4,"Gentle on my skin, no irritation",2024-12-07
+R315,C10774,P1029,5,Visible glow in two weeks,2025-10-18
+R316,C10782,P1049,4,Visible glow in two weeks,2025-04-10
+R317,C10787,P1004,5,,2025-03-15
+R318,C10789,P1031,2,Did not see any results,20-09-2024
+R319,C10789,P1031,3,Decent for the price,2024-11-22
+R320,C10791,P1023,3,Great texture and absorbs quickly,2025-07-21
+R321,C10791,P1092,4,"Loved it, skin feels soft and hydrated",2025-08-01
+R322,C10791,P1029,4,Great texture and absorbs quickly,2026-03-02
+R323,C10791,P1053,5,,2026-08-15
+R324,C10794,P1014,5,Great texture and absorbs quickly,2025-02-12
+R325,C10797,P1068,5,"Loved it, skin feels soft and hydrated",12-02-2025
+R326,C10797,P1052,1,Broke me out after a few days,2025-08-07
+R327,C10797,P1071,5,Great texture and absorbs quickly,18-01-2026
+R328,C10799,P1070,5,"Lovely finish, lasts all day",2026-01-13
+R329,C10802,P1076,4,Will definitely repurchase,2025-05-06
+R330,C10802,P1095,5,"Gentle on my skin, no irritation",2025-12-22
+R331,C10807,P1049,5,Did not see any results,17-06-2026
+R332,C10811,P1011,5,"Gentle on my skin, no irritation",2025-11-17
+R333,C10817,P1026,2,,2024-12-03
+R334,C10817,P1071,5,,2025-03-16
+R335,C10817,P1071,3,Fragrance is a bit strong but works,2025-11-17
+R336,C10818,P1056,4,"Gentle on my skin, no irritation",2024-08-27
+R337,C10819,P1016,3,Decent for the price,2024-04-24
+R338,C10820,P1094,4,,18-04-2024
+R339,C10820,P1026,5,Great texture and absorbs quickly,2024-04-09
+R340,C10830,P1035,5,Will definitely repurchase,23-06-2025
+R341,C10836,P1080,2,Packaging was leaking,2025-03-06
+R342,C10841,P1033,4,Will definitely repurchase,01-01-2025
+R343,C10841,P1028,4,Great texture and absorbs quickly,2025-04-16
+R344,C10841,P1019,2,Caused redness and itching,2025-06-12
+R345,C10841,P1016,2,,2025-06-30
+R346,C10846,P1074,4,"Lovely finish, lasts all day",2026-05-17
+R347,C10850,P1010,2,Packaging was leaking,22-06-2025
+R348,C10851,P1080,5,Will definitely repurchase,01-06-2026
+R349,C10852,P1070,5,"Gentle on my skin, no irritation",2025-06-23
+R350,C10852,P1023,4,"Lovely finish, lasts all day",2025-11-03
+R351,C10854,P1100,5,"Lovely finish, lasts all day",19-08-2024
+R352,C10855,P1040,3,Decent for the price,2025-03-12
+R353,C10856,P1101,4,"Loved it, skin feels soft and hydrated",07-08-2025
+R354,C10863,P1096,4,"Lovely finish, lasts all day",2026-06-12
+R355,C10865,P1050,5,"Loved it, skin feels soft and hydrated",03-08-2025
+R356,C10865,P1028,4,Will definitely repurchase,17-05-2026
+R357,C10867,P1054,4,Great texture and absorbs quickly,05-02-2026
+R358,C10868,P1051,4,"Gentle on my skin, no irritation",2025-11-08
+R359,C10877,P1004,3,,2026-08-05
+R360,C10882,P1032,2,Caused redness and itching,2025-04-30
+R361,C10882,P1052,3,"It is okay, nothing special",2025-06-22
+R362,C10882,P1034,4,"Lovely finish, lasts all day",2025-09-15
+R363,C10888,P1005,4,"Gentle on my skin, no irritation",2025-04-03
+R364,C10892,P1003,4,Great texture and absorbs quickly,2025-02-20
+R365,C10893,P1036,4,,2025-12-17
+R366,C10898,P1001,4,Fragrance is a bit strong but works,2026-06-20
+R367,C10904,P1086,4,Decent for the price,2025-02-08
+R368,C10906,P1014,5,,2025-07-14
+R369,C10906,P1014,4,,2025-12-29
+R370,C10906,P1075,5,"Gentle on my skin, no irritation",2026-05-04
+R371,C10907,P1103,5,,2026-02-03
+R372,C10911,P1031,2,Caused redness and itching,2024-12-16
+R373,C10912,P1029,5,"Lovely finish, lasts all day",2025-05-02
+R374,C10912,P1055,5,Great texture and absorbs quickly,22-11-2025
+R375,C10922,P1055,5,,2026-06-09
+R376,C10925,P1083,4,Will definitely repurchase,2026-06-23
+R377,C10929,P1011,4,,2025-06-28
+R378,C10929,P1011,3,Fragrance is a bit strong but works,2026-01-19
+R379,C10933,P1009,4,Visible glow in two weeks,04-08-2026
+R380,C10935,P1051,3,Fragrance is a bit strong but works,2026-06-05
+R381,C10935,P1069,3,Decent for the price,2026-06-02
+R382,C10938,P1049,3,Decent for the price,19-01-2025
+R383,C10938,P1052,4,Will definitely repurchase,2025-04-13
+R384,C10938,P1081,4,Visible glow in two weeks,17-06-2025
+R385,C10938,P1052,3,Decent for the price,2025-06-15
+R386,C10943,P1051,2,Packaging was leaking,2024-11-22
+R387,C10959,P1038,3,Great texture and absorbs quickly,2026-05-27
+R388,C10964,P1015,5,,2026-05-12
+R389,C10969,P1049,5,"Gentle on my skin, no irritation",2026-05-31
+R390,C10971,P1005,3,Fragrance is a bit strong but works,2024-06-27
+R391,C10972,P1050,3,Fragrance is a bit strong but works,2026-09-08
+R392,C10974,P1038,2,"Too sticky, not for my skin",2025-06-17
+R393,C10976,P1028,4,,2026-09-27
+R394,C10977,P1016,4,"Loved it, skin feels soft and hydrated",2024-06-20
+R395,C10982,P1055,0,Visible glow in two weeks,2025-05-22
+R396,C10993,P1090,3,Fragrance is a bit strong but works,2026-09-30
+R397,C10995,P1021,5,"Loved it, skin feels soft and hydrated",2026-04-18
+R398,C11004,P1021,4,Great texture and absorbs quickly,2025-07-03
+R399,C11004,P1036,3,Decent for the price,2025-08-13
+R400,C11025,P1104,3,,2026-03-26
+R401,C11027,P1064,4,"Lovely finish, lasts all day",2025-08-18
+R402,C11030,P1076,4,"Loved it, skin feels soft and hydrated",2026-03-02
+R403,C11031,P1005,4,"Lovely finish, lasts all day",2025-03-25
+R404,C11034,P1013,4,Great texture and absorbs quickly,2024-08-02
+R405,C11037,P1103,4,,2025-03-05
+R406,C11037,P1051,3,,2025-06-02
+R407,C11037,P1052,5,,2025-08-22
+R408,C11039,P1033,3,,2025-11-09
+R409,C11039,P1028,4,"Loved it, skin feels soft and hydrated",2025-10-28
+R410,C11041,P1079,4,Will definitely repurchase,2024-09-29
+R411,C11041,P1052,4,"Loved it, skin feels soft and hydrated",25-09-2024
+R412,C11043,P1103,4,"Loved it, skin feels soft and hydrated",15-04-2025
+R413,C11044,P1028,4,"Gentle on my skin, no irritation",2025-04-25
+R414,C11045,P1044,2,Caused redness and itching,2026-02-21
+R415,C11052,P1050,3,Fragrance is a bit strong but works,2025-07-15
+R416,C11052,P1050,4,"Lovely finish, lasts all day",2025-08-03
+R417,C11056,P1005,5,Great texture and absorbs quickly,2024-10-02
+R418,C11057,P1011,4,"Loved it, skin feels soft and hydrated",2026-01-03
+R419,C11061,P1033,4,Visible glow in two weeks,2025-08-25
+R420,C11061,P1033,5,"Loved it, skin feels soft and hydrated",10-09-2025
+R421,C11071,P1005,4,Will definitely repurchase,2026-01-17
+R422,C11072,P1104,4,Will definitely repurchase,2025-04-19
+R423,C11076,P1072,3,Fragrance is a bit strong but works,2025-07-02
+R424,C11079,P1035,5,Will definitely repurchase,04-12-2025
+R425,C11086,P1068,3,"It is okay, nothing special",2024-12-19
+R426,C11086,P1010,2,Packaging was leaking,2025-07-01
+R427,C11087,P1053,5,Visible glow in two weeks,2026-05-28
+R428,C11088,P1087,5,"Gentle on my skin, no irritation",06-02-2026
+R429,C11091,P1079,4,"Gentle on my skin, no irritation",26-10-2024
+R430,C11095,P1075,3,Fragrance is a bit strong but works,06-05-2026
+R431,C11095,P1016,4,"Gentle on my skin, no irritation",2026-09-24
+R432,C11099,P1004,5,Visible glow in two weeks,06-07-2024
+R433,C11099,P1100,5,Will definitely repurchase,2025-09-16
+R434,C11102,P1085,5,Will definitely repurchase,07-10-2024
+R435,C11106,P1047,5,"Gentle on my skin, no irritation",2026-07-04
+R436,C11112,P1097,3,"It is okay, nothing special",2025-07-09
+R437,C11112,P1004,5,,2026-06-09
+R438,C11114,P1088,3,Fragrance is a bit strong but works,2025-06-11
+R439,C11116,P1080,4,Will definitely repurchase,2026-08-14
+R440,C11125,P1008,3,"It is okay, nothing special",2025-04-27
+R441,C11131,P1097,4,"Lovely finish, lasts all day",26-02-2025
+R442,C11134,P1050,4,,2025-11-24
+R443,C11134,P1050,5,"Lovely finish, lasts all day",2026-02-08
+R444,C11136,P1050,3,,2025-01-23
+R445,C11137,P1011,4,"Lovely finish, lasts all day",2024-05-01
+R446,C11138,P1049,4,Visible glow in two weeks,2026-06-26
+R447,C11146,P1026,4,Will definitely repurchase,2024-11-10
+R448,C11151,P1011,5,Will definitely repurchase,2025-09-17
+R449,C11159,P1095,5,Great texture and absorbs quickly,2026-04-10
+R450,C11164,P1023,4,"Gentle on my skin, no irritation",08-01-2026
+R451,C11166,P1103,4,Great texture and absorbs quickly,2026-07-04
+R452,C11167,P1011,3,Decent for the price,2025-05-09
+R453,C11171,P1029,5,Visible glow in two weeks,2024-03-03
+R454,C11171,P1088,4,Visible glow in two weeks,2024-09-04
+R455,C11171,P1088,3,"Gentle on my skin, no irritation",2025-01-29
+R456,C11177,P1049,3,,08-12-2025
+R457,C11179,P1056,4,"Gentle on my skin, no irritation",2025-11-07
+R458,C11180,P1032,3,Fragrance is a bit strong but works,2025-01-18
+R459,C11181,P1013,4,"Lovely finish, lasts all day",2025-08-01
+R460,C11184,P1105,4,Will definitely repurchase,2025-09-12
+R461,C11185,P1045,2,Packaging was leaking,2026-06-24
+R462,C11186,P1048,5,,30-09-2025
+R463,C11187,P1010,4,Great texture and absorbs quickly,2025-10-25
+R464,C11187,P1012,5,,2026-03-14
+R465,C11187,P1015,3,Decent for the price,14-04-2026
+R466,C11189,P1056,3,Fragrance is a bit strong but works,03-03-2026
+R467,C11192,P1049,5,"Gentle on my skin, no irritation",2026-01-07
+R468,C11195,P1019,5,"Gentle on my skin, no irritation",2024-12-12
+R469,C11197,P1088,4,Great texture and absorbs quickly,2026-02-21
+R470,C11198,P1089,4,"Gentle on my skin, no irritation",2024-03-07
+R471,C11205,P1010,3,Decent for the price,2026-07-12
+R472,C11210,P1006,5,,20-01-2026
+R473,C11212,P1047,3,"It is okay, nothing special",2025-03-07
+R474,C11215,P1050,5,Great texture and absorbs quickly,2026-04-02
+R475,C11223,P1049,5,Great texture and absorbs quickly,2026-01-03
+R476,C11224,P1019,5,"Gentle on my skin, no irritation",2025-10-03
+R477,C11232,P1014,4,"Loved it, skin feels soft and hydrated",22-11-2025
+R478,C11232,P1033,5,,16-06-2026
+R479,C11233,P1072,5,,2024-11-30
+R480,C11233,P1026,4,"Gentle on my skin, no irritation",2025-05-20
+R481,C11233,P1073,3,Fragrance is a bit strong but works,2025-12-10
+R482,C11242,P1077,4,"Loved it, skin feels soft and hydrated",30-09-2026
+R483,C11246,P1045,3,Visible glow in two weeks,2025-07-08
+R484,C11254,P1041,5,"Loved it, skin feels soft and hydrated",2026-06-01
+R485,C11257,P1100,5,Visible glow in two weeks,26-10-2025
+R486,C11272,P1053,4,Great texture and absorbs quickly,2026-09-02
+R487,C11275,P1059,4,Visible glow in two weeks,2026-09-30
+R488,C11277,P1009,4,Great texture and absorbs quickly,2024-07-19
+R489,C11279,P1065,5,"Loved it, skin feels soft and hydrated",2025-06-07
+R490,C11282,P1041,4,Great texture and absorbs quickly,2026-09-22
+R491,C11287,P1003,3,"It is okay, nothing special",2024-03-21
+R492,C11292,P1049,4,Visible glow in two weeks,2025-06-05
+R493,C11292,P1001,5,"Gentle on my skin, no irritation",2025-07-26
+R494,C11292,P1053,4,"Lovely finish, lasts all day",2025-11-09
+R495,C11295,P1050,3,Decent for the price,2026-02-27
+R496,C11295,P1041,2,,2026-03-27
+R497,C11297,P1043,3,"It is okay, nothing special",2024-06-19
+R498,C11297,P1090,5,,2024-06-29
+R499,C11297,P1090,5,Visible glow in two weeks,2024-09-17
+R500,C11297,P1001,2,Did not see any results,2024-10-09
+R501,C11299,P1054,5,Great texture and absorbs quickly,25-05-2026
+R502,C11301,P1053,4,"Gentle on my skin, no irritation",08-12-2025
+R503,C11302,P1017,4,,2026-01-03
+R504,C11309,P1081,3,Decent for the price,31-12-2025
+R505,C11314,P1102,3,Fragrance is a bit strong but works,2026-02-21
+R506,C11314,P1055,4,Broke me out after a few days,2026-02-02
+R507,C11317,P1017,5,Visible glow in two weeks,2026-04-11
+R508,C11319,P1010,3,Decent for the price,2025-11-30
+R509,C11324,P1019,3,,2025-02-17
+R510,C11324,P1019,4,,2025-05-24
+R511,C11326,P1057,4,Will definitely repurchase,18-05-2024
+R512,C11326,P1103,4,,25-05-2024
+R513,C11329,P1050,2,"It is okay, nothing special",2024-08-02
+R514,C11330,P1050,5,"Gentle on my skin, no irritation",2025-03-01
+R515,C11330,P1027,3,Decent for the price,2025-08-25
+R516,C11337,P1047,3,Decent for the price,2025-07-16
+R517,C11338,P1042,4,"Gentle on my skin, no irritation",2025-09-01
+R518,C11343,P1046,4,,2024-09-03
+R519,C11343,P1049,4,,2025-09-23
+R520,C11343,P1025,5,,2026-08-30
+R521,C11355,P1094,4,"Loved it, skin feels soft and hydrated",2026-01-01
+R522,C11355,P1008,4,"Lovely finish, lasts all day",28-09-2026
+R523,C11357,P1016,5,Great texture and absorbs quickly,2025-04-04
+R524,C11357,P1016,3,Fragrance is a bit strong but works,2025-10-02
+R525,C11357,P1037,4,"Loved it, skin feels soft and hydrated",2025-12-08
+R526,C11357,P1001,5,Broke me out after a few days,2026-03-09
+R527,C11357,P1012,4,"Gentle on my skin, no irritation",2026-05-28
+R528,C11363,P1045,5,Visible glow in two weeks,20-09-2025
+R529,C11364,P1068,4,"Loved it, skin feels soft and hydrated",2026-03-07
+R530,C11366,P1043,3,Fragrance is a bit strong but works,2025-08-07
+R531,C11367,P1055,5,"Loved it, skin feels soft and hydrated",2025-01-28
+R532,C11367,P1055,3,Decent for the price,2025-04-14
+R533,C11370,P1004,3,,2025-01-29
+R534,C11373,P1053,5,,2025-06-25
+R535,C11378,P1046,2,Caused redness and itching,2025-08-23
+R536,C11378,P1092,5,"Gentle on my skin, no irritation",2025-09-18
+R537,C11378,P1042,4,Great texture and absorbs quickly,04-02-2026
+R538,C11384,P1026,3,Decent for the price,2025-06-11
+R539,C11396,P1033,4,,2025-12-04
+R540,C11396,P1055,2,Packaging was leaking,2026-03-16
+R541,C11396,P1078,5,,2026-03-28
+R542,C11398,P1007,5,"Gentle on my skin, no irritation",2026-09-02
+R543,C11399,P1052,4,"Lovely finish, lasts all day",21-06-2024
+R544,C11399,P1077,3,Fragrance is a bit strong but works,2024-06-11
+R545,C11409,P1040,5,"Lovely finish, lasts all day",14-10-2024
+R546,C11411,P1082,4,,2025-04-05
+R547,C11423,P1014,4,,15-08-2026
+R548,C11428,P1014,3,Fragrance is a bit strong but works,2025-08-24
+R549,C11428,P1072,4,"It is okay, nothing special",2025-11-18
+R550,C11429,P1044,4,Great texture and absorbs quickly,28-09-2025
+R551,C11438,P1102,5,,2025-10-18
+R552,C11439,P1034,3,,2025-05-14
+R553,C11444,P1055,5,"Gentle on my skin, no irritation",2024-09-10
+R554,C11444,P1004,3,"It is okay, nothing special",2025-01-16
+R555,C11444,P1071,4,"Lovely finish, lasts all day",2025-06-16
+R556,C11447,P1006,2,Broke me out after a few days,19-09-2026
+R557,C11450,P1003,3,,2026-07-07
+R558,C11452,P1033,3,Decent for the price,2025-03-11
+R559,C11452,P1016,5,"Gentle on my skin, no irritation",2025-05-24
+R560,C11454,P1099,4,,2025-08-21
+R561,C11458,P1053,4,"Loved it, skin feels soft and hydrated",2025-09-24
+R562,C11465,P1003,3,Decent for the price,2025-07-14
+R563,C11467,P1074,3,,2025-01-11
+R564,C11474,P1031,1,"Too sticky, not for my skin",2025-06-01
+R565,C11474,P1049,0,Fragrance is a bit strong but works,2025-07-18
+R566,C11475,P1078,5,,2026-07-27
+R567,C11478,P1056,4,Decent for the price,2024-02-24
+R568,C11485,P1080,4,Great texture and absorbs quickly,2025-10-31
+R569,C11487,P1035,4,Great texture and absorbs quickly,2026-08-15
+R570,C11487,P1040,4,"Loved it, skin feels soft and hydrated",2026-09-30
+R571,C11492,P1053,5,Great texture and absorbs quickly,2026-04-17
+R572,C11495,P1011,5,Visible glow in two weeks,2026-05-19
+R573,C11498,P1051,5,Great texture and absorbs quickly,2025-01-09
+R574,C11499,P1033,3,Fragrance is a bit strong but works,2026-09-30
+R575,C11500,P1081,5,,2025-03-16
+R576,C11500,P1045,2,Broke me out after a few days,2025-08-20
+R577,C11501,P1019,4,"Loved it, skin feels soft and hydrated",2025-09-15
+R578,C11506,P1001,4,Will definitely repurchase,2025-08-04
+R579,C11516,P1004,5,Will definitely repurchase,2025-11-06
+R580,C11516,P1036,2,Did not see any results,2025-12-02
+R581,C11516,P1011,5,Visible glow in two weeks,15-02-2026
+R582,C11518,P1031,2,"Loved it, skin feels soft and hydrated",2026-08-20
+R583,C11520,P1050,4,Will definitely repurchase,2026-04-03
+R584,C11523,P1033,2,Packaging was leaking,2025-01-07
+R585,C11526,P1043,4,Will definitely repurchase,2026-09-08
+R586,C11529,P1003,3,Decent for the price,2024-03-30
+R587,C11531,P1037,4,"It is okay, nothing special",01-12-2024
+R588,C11532,P1050,4,Visible glow in two weeks,26-05-2024
+R589,C11532,P1076,3,Broke me out after a few days,2024-11-17
+R590,C11533,P1015,4,"Gentle on my skin, no irritation",2026-06-23
+R591,C11535,P1008,3,"It is okay, nothing special",13-03-2026
+R592,C11535,P1014,4,,2026-05-22
+R593,C11537,P1026,0,"Too sticky, not for my skin",2024-09-19
+R594,C11538,P1011,3,"It is okay, nothing special",21-05-2026
+R595,C11539,P1008,2,Caused redness and itching,2025-01-06
+R596,C11543,P1009,3,Fragrance is a bit strong but works,2026-04-01
+R597,C11555,P1049,4,Will definitely repurchase,2026-07-23
+R598,C11559,P1017,4,Visible glow in two weeks,21-02-2026
+R599,C11561,P1094,5,Will definitely repurchase,2024-07-20
+R600,C11563,P1023,4,,2026-04-25
+R601,C11570,P1011,3,Fragrance is a bit strong but works,15-06-2026
+R602,C11571,P1090,2,"Too sticky, not for my skin",2024-07-10
+R603,C11571,P1003,5,Visible glow in two weeks,2025-07-08
+R604,C11572,P1004,4,,2024-04-25
+R605,C11572,P1094,4,Will definitely repurchase,2025-04-19
+R606,C11573,P1057,3,Fragrance is a bit strong but works,2025-10-13
+R607,C11573,P1104,3,Decent for the price,2025-10-31
+R608,C11574,P1048,3,"It is okay, nothing special",2025-02-25
+R609,C11579,P1009,5,"Gentle on my skin, no irritation",26-07-2025
+R610,C11580,P1014,3,Decent for the price,2026-07-04
+R611,C11584,P1089,4,,2024-09-25
+R612,C11585,P1070,4,Visible glow in two weeks,2025-03-16
+R613,C11587,P1005,5,,2024-12-22
+R614,C11590,P1009,5,,2025-02-19
+R615,C11591,P1074,4,Visible glow in two weeks,2024-02-07
+R616,C11594,P1014,3,"It is okay, nothing special",2025-12-14
+R617,C11599,P1065,3,Decent for the price,2026-02-18
+R618,C11603,P1090,5,Great texture and absorbs quickly,2025-10-27
+R619,C11603,P1041,1,Broke me out after a few days,2026-06-30
+R620,C11608,P1098,4,Will definitely repurchase,2026-03-10
+R621,C11612,P1021,5,Will definitely repurchase,2025-08-25
+R622,C11612,P1031,5,"Lovely finish, lasts all day",07-03-2026
+R623,C11613,P1004,2,Did not see any results,2026-09-30
+R624,C11621,P1047,3,Decent for the price,2025-11-04
+R625,C11622,P1022,3,Fragrance is a bit strong but works,2025-11-09
+R626,C11622,P1009,2,Broke me out after a few days,2026-07-12
+R627,C11624,P1004,5,"Loved it, skin feels soft and hydrated",2026-04-18
+R628,C11624,P1012,4,"Gentle on my skin, no irritation",2026-09-02
+R629,C11635,P1001,2,Packaging was leaking,2026-05-06
+R630,C11636,P1048,3,"It is okay, nothing special",2025-04-01
+R631,C11645,P1042,2,Caused redness and itching,2026-02-20
+R632,C11650,P1072,4,Great texture and absorbs quickly,2025-07-25
+R633,C11651,P1028,3,Fragrance is a bit strong but works,2026-01-05
+R634,C11651,P1075,4,"Gentle on my skin, no irritation",2026-01-07
+R635,C11652,P1056,4,"Lovely finish, lasts all day",2026-03-02
+R636,C11654,P1050,4,"Lovely finish, lasts all day",2024-10-22
+R637,C11654,P1041,3,Fragrance is a bit strong but works,2025-04-01
+R638,C11657,P1019,5,Will definitely repurchase,2025-12-09
+R639,C11658,P1077,4,Will definitely repurchase,2025-07-20
+R640,C11661,P1011,5,Great texture and absorbs quickly,2025-11-12
+R641,C11661,P1011,4,Will definitely repurchase,2026-02-06
+R642,C11661,P1080,3,"It is okay, nothing special",18-05-2026
+R643,C11663,P1003,5,"Lovely finish, lasts all day",21-09-2025
+R644,C11670,P1071,5,,2025-08-07
+R645,C11671,P1047,3,,2025-05-07
+R646,C11673,P1093,3,"It is okay, nothing special",04-04-2026
+R647,C11674,P1057,4,"Gentle on my skin, no irritation",2025-11-24
+R648,C11674,P1014,3,"It is okay, nothing special",2025-10-29
+R649,C11679,P1032,3,Fragrance is a bit strong but works,14-03-2025
+R650,C11679,P1033,5,Packaging was leaking,2025-06-03
+R651,C11680,P1104,3,,2025-09-03
+R652,C11683,P1080,3,Fragrance is a bit strong but works,2026-05-05
+R653,C11683,P1007,1,"Too sticky, not for my skin",2026-08-09
+R654,C11687,P1038,1,Caused redness and itching,08-10-2025
+R655,C11687,P1084,3,Fragrance is a bit strong but works,01-11-2025
+R656,C11689,P1058,3,Fragrance is a bit strong but works,2026-07-08
+R657,C11693,P1014,5,"Loved it, skin feels soft and hydrated",2025-04-16
+R658,C11700,P1095,5,Broke me out after a few days,2024-07-22
+R659,C11707,P1081,4,"Lovely finish, lasts all day",2025-11-01
+R660,C11707,P1037,5,Will definitely repurchase,2026-02-05
+R661,C11708,P1055,4,Visible glow in two weeks,20-03-2026
+R662,C11709,P1016,3,"It is okay, nothing special",2024-12-01
+R663,C11715,P1014,3,"It is okay, nothing special",2025-01-29
+R664,C11716,P1001,3,Fragrance is a bit strong but works,2026-03-21
+R665,C11716,P1049,5,"Loved it, skin feels soft and hydrated",2026-03-26
+R666,C11717,P1029,4,"Lovely finish, lasts all day",2024-08-31
+R667,C11720,P1064,4,,14-10-2025
+R668,C11721,P1014,4,Great texture and absorbs quickly,2026-06-29
+R669,C11721,P1103,3,Decent for the price,2026-09-30
+R670,C11725,P1042,5,"Lovely finish, lasts all day",08-06-2024
+R671,C11732,P1017,5,,2026-03-12
+R672,C11737,P1012,3,"It is okay, nothing special",03-12-2024
+R673,C11742,P1103,5,"Loved it, skin feels soft and hydrated",2025-11-09
+R674,C11743,P1021,5,Decent for the price,2025-02-18
+R675,C11743,P1021,3,Fragrance is a bit strong but works,2025-06-02
+R676,C11743,P1046,3,,2025-05-30
+R677,C11749,P1004,3,Broke me out after a few days,2026-05-24
+R678,C11751,P1092,4,"Gentle on my skin, no irritation",2025-05-23
+R679,C11752,P1068,4,,2025-06-04
+R680,C11752,P1068,4,Will definitely repurchase,2025-09-01
+R681,C11754,P1092,5,"Gentle on my skin, no irritation",2026-06-30
+R682,C11755,P1028,3,Decent for the price,2025-11-28
+R683,C11756,P1039,2,,2024-06-10
+R684,C11757,P1097,5,,20-04-2025
+R685,C11759,P1048,1,"Too sticky, not for my skin",2025-01-19
+R686,C11765,P1079,2,Packaging was leaking,2026-09-04
+R687,C11766,P1054,4,,2026-01-28
+R688,C11766,P1047,4,Will definitely repurchase,2026-01-14
+R689,C11766,P1075,4,Great texture and absorbs quickly,09-03-2026
+R690,C11767,P1094,5,,2026-07-17
+R691,C11776,P1033,3,Fragrance is a bit strong but works,18-04-2026
+R692,C11783,P1013,1,Did not see any results,2026-01-28
+R693,C11787,P1057,3,"It is okay, nothing special",2024-06-04
+R694,C11790,P1049,5,"Loved it, skin feels soft and hydrated",14-09-2024
+R695,C11791,P1048,4,"Gentle on my skin, no irritation",2026-02-06
+R696,C11793,P1062,4,Great texture and absorbs quickly,2025-12-08
+R697,C11796,P1064,3,Decent for the price,2024-11-25
+R698,C11802,P1011,4,,2026-02-21
+R699,C11807,P1003,4,Visible glow in two weeks,2025-11-12
+R700,C11812,P1016,5,"Loved it, skin feels soft and hydrated",2025-01-14
+R701,C11815,P1009,3,Visible glow in two weeks,2024-05-31
+R702,C11826,P1004,5,Visible glow in two weeks,2026-06-08
+R703,C11830,P1068,4,"Lovely finish, lasts all day",2024-11-05
+R704,C11832,P1089,4,"Gentle on my skin, no irritation",2026-05-24
+R705,C11838,P1052,5,Will definitely repurchase,2024-10-09
+R706,C11845,P1089,3,Fragrance is a bit strong but works,2024-04-15
+R707,C11850,P1028,5,"Loved it, skin feels soft and hydrated",2026-04-27
+R708,C11853,P1040,5,Visible glow in two weeks,2026-09-27
+R709,C11855,P1056,4,Visible glow in two weeks,2026-01-12
+R710,C11856,P1101,2,Packaging was leaking,2026-09-30
+R711,C11858,P1057,5,Visible glow in two weeks,2025-06-20
+R712,C11858,P1074,4,Visible glow in two weeks,2026-05-25
+R713,C11858,P1038,3,"It is okay, nothing special",2026-09-30
+R714,C11860,P1075,4,"Loved it, skin feels soft and hydrated",04-05-2024
+R715,C11863,P1023,4,,2026-07-16
+R716,C11866,P1004,5,Great texture and absorbs quickly,10-11-2025
+R717,C11866,P1090,5,,2026-01-16
+R718,C11866,P1001,3,Fragrance is a bit strong but works,2026-01-13
+R719,C11872,P1050,3,"Too sticky, not for my skin",2025-03-25
+R720,C11874,P1060,3,Decent for the price,2025-12-11
+R721,C11877,P1057,2,Broke me out after a few days,2026-04-12
+R722,C11887,P1072,4,Will definitely repurchase,2026-05-18
+R723,C11891,P1026,3,,2025-09-11
+R724,C11895,P1010,4,"Gentle on my skin, no irritation",2026-02-01
+R725,C11899,P1092,4,Will definitely repurchase,2024-07-17
+R726,C11902,P1019,5,Caused redness and itching,07-03-2026
+R727,C11904,P1056,5,Will definitely repurchase,2026-07-26
+R728,C11907,P1016,3,Decent for the price,19-07-2025
+R729,C11909,P1047,5,Will definitely repurchase,2025-10-22
+R730,C11914,P1052,3,Decent for the price,2025-12-01
+R731,C11917,P1047,4,Will definitely repurchase,2025-10-23
+R732,C11920,P1071,4,Visible glow in two weeks,2025-06-15
+R733,C11929,P1031,4,"Lovely finish, lasts all day",16-07-2025
+R734,C11936,P1020,4,"Lovely finish, lasts all day",2026-09-30
+R735,C11937,P1087,3,Fragrance is a bit strong but works,13-12-2025
+R736,C11939,P1001,3,"It is okay, nothing special",2026-03-03
+R737,C11941,P1049,3,"It is okay, nothing special",04-12-2024
+R738,C11942,P1015,3,"It is okay, nothing special",2026-05-02
+R739,C11944,P1072,4,Packaging was leaking,2025-05-23
+R740,C11944,P1019,5,Great texture and absorbs quickly,26-07-2025
+R741,C11946,P1033,4,Will definitely repurchase,2025-09-11
+R742,C11953,P1074,4,Great texture and absorbs quickly,2025-11-02
+R743,C11957,P1031,2,Did not see any results,26-09-2025
+R744,C11957,P1031,2,,20-12-2025
+R745,C11962,P1014,5,Great texture and absorbs quickly,06-03-2025
+R746,C11962,P1048,4,,21-11-2025
+R747,C11964,P1033,3,,2026-01-27
+R748,C11965,P1008,2,Caused redness and itching,2025-04-20
+R749,C11966,P1027,4,Will definitely repurchase,2026-07-07
+R750,C11969,P1027,5,"Loved it, skin feels soft and hydrated",2026-01-20
+R751,C11970,P1011,4,Great texture and absorbs quickly,27-11-2025
+R752,C11970,P1047,5,Great texture and absorbs quickly,2026-04-21
+R753,C11972,P1052,4,"Gentle on my skin, no irritation",2025-06-02
+R754,C11973,P1047,5,Great texture and absorbs quickly,2025-09-05
+R755,C11974,P1058,5,Great texture and absorbs quickly,2025-05-17
+R756,C11974,P1013,2,,2025-09-10
+R757,C11975,P1029,4,"Gentle on my skin, no irritation",2025-11-20
+R758,C11976,P1053,3,Fragrance is a bit strong but works,2025-09-13
+R759,C11977,P1020,4,Great texture and absorbs quickly,05-07-2026
+R760,C11983,P1005,5,"Loved it, skin feels soft and hydrated",24-01-2026
+R761,C11983,P1059,5,Great texture and absorbs quickly,2026-04-07
+R762,C11984,P1049,2,"Too sticky, not for my skin",2025-03-09
+R763,C11985,P1086,5,Visible glow in two weeks,2026-02-19
+R764,C11985,P1086,4,,2026-07-18
+R765,C11992,P1056,3,Decent for the price,2025-05-09
+R766,C12002,P1083,4,Great texture and absorbs quickly,2026-04-23
+R767,C12005,P1097,4,Great texture and absorbs quickly,29-05-2026
+R768,C12005,P1078,5,Will definitely repurchase,2026-09-11
+R769,C12008,P1038,3,Fragrance is a bit strong but works,31-03-2025
+R770,C12008,P1057,5,Will definitely repurchase,22-03-2025
+R771,C12008,P1056,4,Visible glow in two weeks,2025-05-19
+R772,C12008,P1028,5,Will definitely repurchase,2025-06-14
+R773,C12009,P1029,5,"Lovely finish, lasts all day",2026-06-09
+R774,C12012,P1013,3,Fragrance is a bit strong but works,2025-09-01
+R775,C12012,P1027,5,"Lovely finish, lasts all day",2026-06-10
+R776,C12013,P1052,5,"Loved it, skin feels soft and hydrated",2024-10-09
+R777,C12015,P1053,5,Great texture and absorbs quickly,03-03-2026
+R778,C12017,P1033,3,Fragrance is a bit strong but works,2026-04-03
+R779,C12021,P1010,5,,12-03-2025
+R780,C12022,P1001,4,Will definitely repurchase,2024-05-18
+R781,C12025,P1002,3,,2026-03-17
+R782,C12034,P1083,4,"Lovely finish, lasts all day",26-10-2025
+R783,C12034,P1011,3,"It is okay, nothing special",2026-04-16
+R784,C12037,P1053,3,"It is okay, nothing special",24-11-2025
+R785,C12049,P1011,5,Visible glow in two weeks,2026-02-01
+R786,C12050,P1016,5,Will definitely repurchase,2025-08-06
+R787,C12057,P1028,5,Great texture and absorbs quickly,2026-07-17
+R788,C12058,P1049,4,,2025-05-11
+R789,C12058,P1087,4,Visible glow in two weeks,12-10-2025
+R790,C12058,P1047,4,Caused redness and itching,2025-09-29
+R791,C12058,P1059,4,Great texture and absorbs quickly,2026-01-26
+R792,C12060,P1093,4,Great texture and absorbs quickly,2025-04-22
+R793,C12063,P1045,4,"Too sticky, not for my skin",15-12-2025
+R794,C12063,P1025,4,"Loved it, skin feels soft and hydrated",2026-09-22
+R795,C12064,P1038,3,"It is okay, nothing special",2026-06-14
+R796,C12067,P1001,3,"Loved it, skin feels soft and hydrated",2025-01-25
+R797,C12067,P1004,3,Fragrance is a bit strong but works,2025-05-30
+R798,C12071,P1051,3,Decent for the price,2026-01-24
+R799,C12075,P1076,5,Will definitely repurchase,2024-12-16
+R800,C12081,P1051,4,"Lovely finish, lasts all day",2026-03-24
+R801,C12083,P1032,3,Fragrance is a bit strong but works,2024-11-28
+R802,C12083,P1074,4,Great texture and absorbs quickly,2024-10-31
+R803,C12087,P1051,3,Decent for the price,2025-12-19
+R804,C12088,P1065,4,Visible glow in two weeks,2026-08-02
+R805,C12091,P1041,2,Packaging was leaking,2024-07-01
+R806,C12095,P1049,4,"Loved it, skin feels soft and hydrated",2025-01-15
+R807,C12098,P1056,4,"Gentle on my skin, no irritation",2024-07-29
+R808,C12103,P1010,3,Fragrance is a bit strong but works,2024-09-18
+R809,C12104,P1033,5,"Gentle on my skin, no irritation",2025-10-05
+R810,C12110,P1004,4,Great texture and absorbs quickly,2025-09-30
+R811,C12112,P1040,4,Will definitely repurchase,18-03-2024
+R812,C12112,P1004,4,"Lovely finish, lasts all day",2024-03-04
+R813,C12112,P1040,5,"Loved it, skin feels soft and hydrated",2024-08-28
+R814,C12113,P1105,4,Decent for the price,2026-06-25
+R815,C12114,P1042,4,Great texture and absorbs quickly,2025-11-01
+R816,C12117,P1041,2,Packaging was leaking,2026-06-08
+R817,C12121,P1071,3,"It is okay, nothing special",2026-01-20
+R818,C12125,P1057,4,Visible glow in two weeks,2025-12-28
+R819,C12126,P1012,5,Visible glow in two weeks,2026-07-13
+R820,C12128,P1092,4,Visible glow in two weeks,2024-10-06
+R821,C12128,P1016,3,Did not see any results,2024-10-31
+R822,C12131,P1086,4,Will definitely repurchase,2026-01-17
+R823,C12133,P1033,4,"Gentle on my skin, no irritation",2026-05-02
+R824,C12134,P1016,5,"Lovely finish, lasts all day",2024-04-23
+R825,C12138,P1011,4,Will definitely repurchase,30-09-2026
+R826,C12139,P1050,2,Broke me out after a few days,2024-03-09
+R827,C12141,P1027,4,"Gentle on my skin, no irritation",2025-09-16
+R828,C12143,P1028,4,Will definitely repurchase,2025-11-03
+R829,C12143,P1014,5,Great texture and absorbs quickly,2026-02-09
+R830,C12144,P1003,3,Fragrance is a bit strong but works,28-11-2024
+R831,C12144,P1021,4,"Loved it, skin feels soft and hydrated",01-07-2025
+R832,C12145,P1010,2,"Gentle on my skin, no irritation",2025-10-13
+R833,C12145,P1058,3,"It is okay, nothing special",03-02-2026
+R834,C12155,P1052,4,Great texture and absorbs quickly,2024-08-19
+R835,C12155,P1052,5,Great texture and absorbs quickly,2025-03-30
+R836,C12155,P1052,3,Decent for the price,2025-08-10
+R837,C12157,P1082,5,Great texture and absorbs quickly,05-05-2025
+R838,C12157,P1082,4,,2025-06-18
+R839,C12157,P1047,4,Visible glow in two weeks,2026-05-13
+R840,C12162,P1022,3,Decent for the price,23-04-2026
+R841,C12165,P1053,5,Great texture and absorbs quickly,2025-05-11
+R842,C12165,P1003,4,,16-10-2025
+R843,C12165,P1054,3,Decent for the price,2026-06-05
+R844,C12165,P1044,2,Caused redness and itching,2026-09-30
+R845,C12168,P1009,5,,2025-06-24
+R846,C12171,P1029,4,,2025-09-30
+R847,C12173,P1010,5,Great texture and absorbs quickly,2025-11-19
+R848,C12179,P1050,3,Decent for the price,2026-05-11
+R849,C12182,P1033,5,Great texture and absorbs quickly,2025-05-29
+R850,C12194,P1038,3,Fragrance is a bit strong but works,2024-08-27
+R851,C12205,P1032,2,Broke me out after a few days,2025-10-10
+R852,C12209,P1011,4,Will definitely repurchase,2024-06-09
+R853,C12209,P1009,5,Will definitely repurchase,2024-08-13
+R854,C12209,P1011,4,,2024-11-17
+R855,C12211,P1041,5,"Gentle on my skin, no irritation",2025-02-08
+R856,C12214,P1048,3,,2024-11-30
+R857,C12216,P1078,5,"Gentle on my skin, no irritation",2026-02-02
+R858,C12218,P1052,3,Fragrance is a bit strong but works,2024-07-22
+R859,C12221,P1018,4,Will definitely repurchase,2024-08-02
+R860,C12221,P1051,4,Great texture and absorbs quickly,2024-12-06
+R861,C12221,P1082,4,"Loved it, skin feels soft and hydrated",2026-01-10
+R862,C12221,P1092,4,Great texture and absorbs quickly,09-04-2026
+R863,C12223,P1023,4,Great texture and absorbs quickly,2025-03-09
+R864,C12223,P1052,5,Fragrance is a bit strong but works,2025-02-27
+R865,C12230,P1016,5,"Loved it, skin feels soft and hydrated",2025-08-30
+R866,C12230,P1005,2,Caused redness and itching,2026-01-02
+R867,C12234,P1053,5,"Loved it, skin feels soft and hydrated",2026-07-31
+R868,C12236,P1033,5,,2025-04-21
+R869,C12241,P1095,3,Fragrance is a bit strong but works,2025-09-12
+R870,C12246,P1075,4,Visible glow in two weeks,2024-02-04
+R871,C12246,P1049,5,Broke me out after a few days,2024-05-29
+R872,C12251,P1074,4,"Gentle on my skin, no irritation",02-09-2024
+R873,C12254,P1056,4,Visible glow in two weeks,2025-02-03
+R874,C12255,P1090,4,Great texture and absorbs quickly,2025-12-31
+R875,C12255,P1102,4,"Gentle on my skin, no irritation",2026-01-29
+R876,C12259,P1011,3,Fragrance is a bit strong but works,2026-01-26
+R877,C12259,P1012,5,Will definitely repurchase,11-09-2026
+R878,C12262,P1040,4,Visible glow in two weeks,2025-12-15
+R879,C12263,P1099,5,Will definitely repurchase,2026-09-30
+R880,C12265,P1087,4,Visible glow in two weeks,2025-01-25
+R881,C12265,P1087,5,"Loved it, skin feels soft and hydrated",15-06-2025
+R882,C12273,P1004,4,"Gentle on my skin, no irritation",2026-08-08
+R883,C12278,P1009,4,Visible glow in two weeks,2025-01-10
+R884,C12281,P1025,4,,18-12-2025
+R885,C12282,P1018,5,"Loved it, skin feels soft and hydrated",2024-12-22
+R886,C12288,P1016,2,,30-06-2024
+R887,C12294,P1008,5,Visible glow in two weeks,2026-08-24
+R888,C12299,P1090,5,,25-05-2026
+R889,C12305,P1047,3,Fragrance is a bit strong but works,2025-02-18
+R890,C12309,P1012,3,Fragrance is a bit strong but works,29-01-2025
+R891,C12313,P1016,5,"Gentle on my skin, no irritation",04-06-2025
+R892,C12315,P1014,4,Will definitely repurchase,2026-01-20
+R893,C12315,P1014,3,,2026-05-15
+R894,C12315,P1029,4,Great texture and absorbs quickly,30-09-2026
+R895,C12317,P1089,5,"Lovely finish, lasts all day",2024-11-16
+R896,C12317,P1021,4,"Gentle on my skin, no irritation",2024-11-16
+R897,C12321,P1014,4,"Lovely finish, lasts all day",23-08-2024
+R898,C12324,P1092,4,Visible glow in two weeks,2025-12-19
+R899,C12327,P1101,5,"Gentle on my skin, no irritation",2026-09-14
+R900,C12330,P1081,3,"It is okay, nothing special",2025-02-06
+R901,C12332,P1049,5,Will definitely repurchase,2025-04-26
+R902,C12334,P1028,3,,2025-08-18
+R903,C12334,P1033,5,,2026-01-02
+R904,C12334,P1055,3,"It is okay, nothing special",06-01-2026
+R905,C12340,P1016,5,"Gentle on my skin, no irritation",2025-03-21
+R906,C12355,P1029,4,Will definitely repurchase,2026-01-17
+R907,C12357,P1103,5,,2026-05-07
+R908,C12360,P1049,4,Great texture and absorbs quickly,08-01-2026
+R909,C12360,P1049,3,Decent for the price,30-09-2026
+R910,C12363,P1077,3,,2024-08-15
+R911,C12367,P1050,3,"Lovely finish, lasts all day",2026-05-14
+R912,C12367,P1042,4,Will definitely repurchase,2026-09-30
+R913,C12372,P1042,5,Visible glow in two weeks,2026-09-08
+R914,C12379,P1072,4,Visible glow in two weeks,2026-07-27
+R915,C12381,P1011,3,Decent for the price,2026-06-27
+R916,C12384,P1003,3,"It is okay, nothing special",2025-04-05
+R917,C12384,P1029,3,,2025-08-01
+R918,C12387,P1051,2,"Too sticky, not for my skin",2024-10-28
+R919,C12388,P1009,5,Decent for the price,2024-03-17
+R920,C12389,P1046,2,"It is okay, nothing special",2026-07-19
+R921,C12389,P1059,5,Great texture and absorbs quickly,2026-09-10
+R922,C12390,P1033,4,"Gentle on my skin, no irritation",2026-03-24
+R923,C12391,P1026,5,Visible glow in two weeks,2024-04-17
+R924,C12393,P1094,5,,2025-07-06
+R925,C12395,P1026,5,Great texture and absorbs quickly,29-08-2025
+R926,C12395,P1019,4,,08-10-2025
+R927,C12395,P1073,4,Will definitely repurchase,2025-11-08
+R928,C12395,P1068,3,,2026-01-24
+R929,C12397,P1102,4,Visible glow in two weeks,2024-08-13
+R930,C12399,P1029,4,"Loved it, skin feels soft and hydrated",30-04-2025
+R931,C12399,P1056,4,Will definitely repurchase,2025-07-08
+R932,C12400,P1077,4,"Lovely finish, lasts all day",2026-06-26
+R933,C12403,P1003,4,Great texture and absorbs quickly,07-09-2024
+R934,C12405,P1100,3,Decent for the price,28-07-2024
+R935,C12406,P1016,3,Decent for the price,2024-10-13
+R936,C12406,P1016,3,Decent for the price,11-08-2025
+R937,C12407,P1028,4,Great texture and absorbs quickly,2026-07-26
+R938,C12408,P1017,5,"Gentle on my skin, no irritation",2026-03-23
+R939,C12409,P1065,5,,2024-09-16
+R940,C12409,P1065,5,"Loved it, skin feels soft and hydrated",2025-02-23
+R941,C12415,P1001,4,Visible glow in two weeks,01-05-2025
+R942,C12415,P1017,2,Packaging was leaking,2026-04-02
+R943,C12415,P1077,5,,09-08-2026
+R944,C12415,P1020,5,,2026-07-19
+R945,C12420,P1057,3,Fragrance is a bit strong but works,2025-05-08
+R946,C12423,P1041,5,"Gentle on my skin, no irritation",2026-02-09
+R947,C12423,P1048,3,Fragrance is a bit strong but works,30-09-2026
+R948,C12425,P1060,5,"Gentle on my skin, no irritation",2025-10-10
+R949,C12428,P1049,5,Great texture and absorbs quickly,2026-06-27
+R950,C12429,P1054,3,Decent for the price,2025-11-29
+R951,C12433,P1013,3,"It is okay, nothing special",03-07-2025
+R952,C12433,P1011,2,"Too sticky, not for my skin",27-07-2025
+R953,C12434,P1070,4,,03-09-2025
+R954,C12436,P1052,3,Decent for the price,2024-09-19
+R955,C12437,P1076,5,"Gentle on my skin, no irritation",2026-06-15
+R956,C12447,P1022,4,"Loved it, skin feels soft and hydrated",24-02-2026
+R957,C12447,P1048,3,Decent for the price,2026-06-24
+R958,C12450,P1052,4,"Loved it, skin feels soft and hydrated",2025-12-05
+R959,C12450,P1047,4,"Loved it, skin feels soft and hydrated",2026-08-05
+R960,C12451,P1083,5,"Gentle on my skin, no irritation",2026-02-16
+R961,C12453,P1001,2,Packaging was leaking,2025-12-09
+R962,C12456,P1047,3,Fragrance is a bit strong but works,2025-11-12
+R963,C12457,P1019,4,Will definitely repurchase,2025-07-18
+R964,C12457,P1104,3,,2025-07-16
+R965,C12457,P1081,4,Broke me out after a few days,05-08-2026
+R966,C12467,P1090,5,Will definitely repurchase,2025-08-19
+R967,C12470,P1053,5,Visible glow in two weeks,05-05-2025
+R968,C12470,P1053,4,"Lovely finish, lasts all day",2025-06-28
+R969,C12470,P1056,5,"Loved it, skin feels soft and hydrated",2025-08-09
+R970,C12473,P1059,4,Will definitely repurchase,2025-12-11
+R971,C12473,P1009,4,,2026-06-01
+R972,C12475,P1009,4,Great texture and absorbs quickly,2025-12-17
+R973,C12478,P1072,3,Decent for the price,2024-12-16
+R974,C12482,P1029,5,Will definitely repurchase,22-05-2026
+R975,C12482,P1030,3,Fragrance is a bit strong but works,2026-08-13
+R976,C12484,P1012,4,"Gentle on my skin, no irritation",25-11-2025
+R977,C12487,P1072,5,,2026-08-04
+R978,C12494,P1056,4,"Lovely finish, lasts all day",2025-01-01
+R979,C12496,P1076,4,"Gentle on my skin, no irritation",2025-07-22
+R980,C12497,P1023,4,Great texture and absorbs quickly,07-10-2025
+R981,C12507,P1029,3,Decent for the price,2026-09-30
+R982,C12515,P1033,5,"Gentle on my skin, no irritation",11-03-2025
+R983,C12516,P1080,3,Fragrance is a bit strong but works,29-03-2026
+R984,C12517,P1051,4,Visible glow in two weeks,2026-01-22
+R985,C12519,P1045,3,"It is okay, nothing special",2025-06-04
+R986,C12520,P1071,3,Decent for the price,27-05-2025
+R987,C12523,P1040,4,"Loved it, skin feels soft and hydrated",2025-06-16
+R988,C12526,P1010,4,"Lovely finish, lasts all day",2024-12-04
+R989,C12530,P1042,5,Will definitely repurchase,14-02-2026
+R990,C12533,P1052,4,Will definitely repurchase,2025-02-25
+R991,C12535,P1053,3,Fragrance is a bit strong but works,2025-10-11
+R992,C12535,P1005,4,"Loved it, skin feels soft and hydrated",2026-02-20
+R993,C12535,P1049,4,Will definitely repurchase,2026-09-30
+R994,C12544,P1050,3,Fragrance is a bit strong but works,2024-11-07
+R995,C12547,P1023,4,"Lovely finish, lasts all day",2025-05-26
+R996,C12548,P1029,4,,2025-02-26
+R997,C12548,P1083,5,Great texture and absorbs quickly,2025-07-06
+R998,C12555,P1016,5,Will definitely repurchase,2026-02-04
+R999,C12557,P1003,5,Visible glow in two weeks,2025-03-20
+R1000,C12557,P1019,5,Will definitely repurchase,2025-02-28
+R1001,C12557,P1011,4,"Gentle on my skin, no irritation",2026-08-20
+R1002,C12557,P1080,4,"Lovely finish, lasts all day",30-09-2026
+R1003,C12559,P1103,5,,2025-10-06
+R1004,C12559,P1029,3,"It is okay, nothing special",2026-05-02
+R1005,C12563,P1086,5,,2024-07-22
+R1006,C12565,P1011,3,Fragrance is a bit strong but works,2025-11-11
+R1007,C12567,P1008,1,Did not see any results,2026-05-04
+R1008,C12573,P1013,5,"Gentle on my skin, no irritation",2025-02-12
+R1009,C12574,P1053,4,Will definitely repurchase,27-11-2024
+R1010,C12574,P1022,5,"Gentle on my skin, no irritation",2025-04-20
+R1011,C12576,P1059,5,Will definitely repurchase,2025-09-19
+R1012,C12584,P1011,3,,2025-03-11
+R1013,C12585,P1051,5,"Loved it, skin feels soft and hydrated",2025-12-21
+R1014,C12588,P1092,5,Will definitely repurchase,28-11-2025
+R1015,C12589,P1016,3,"It is okay, nothing special",2025-04-16
+R1016,C12590,P1046,5,"Loved it, skin feels soft and hydrated",17-02-2026
+R1017,C12591,P1068,5,Great texture and absorbs quickly,19-11-2025
+R1018,C12593,P1105,5,"Gentle on my skin, no irritation",2025-05-10
+R1019,C12593,P1103,4,,2025-06-26
+R1020,C12596,P1054,4,"Gentle on my skin, no irritation",2026-04-30
+R1021,C12596,P1078,4,"It is okay, nothing special",30-09-2026
+R1022,C12598,P1050,3,,2026-03-20
+R1023,C12603,P1044,4,"Gentle on my skin, no irritation",2026-09-30
+R1024,C12613,P1080,4,Great texture and absorbs quickly,2024-09-05
+R1025,C12615,P1042,4,"Lovely finish, lasts all day",11-12-2024
+R1026,C12615,P1049,5,Will definitely repurchase,06-04-2026
+R1027,C12615,P1010,3,,2026-08-09
+R1028,C12615,P1077,3,Caused redness and itching,2026-08-21
+R1029,C12620,P1013,3,Fragrance is a bit strong but works,28-09-2025
+R1030,C12621,P1049,4,"It is okay, nothing special",2025-09-15
+R1031,C12623,P1011,4,"Lovely finish, lasts all day",2024-06-25
+R1032,C12627,P1040,5,Visible glow in two weeks,22-05-2025
+R1033,C12629,P1009,5,,2025-11-06
+R1034,C12630,P1014,5,Visible glow in two weeks,2025-05-31
+R1035,C12630,P1062,5,,2026-03-03
+R1036,C12633,P1016,4,Great texture and absorbs quickly,2024-11-14
+R1037,C12633,P1049,4,Great texture and absorbs quickly,2024-10-26
+R1038,C12633,P1030,3,"It is okay, nothing special",20-11-2024
+R1039,C12633,P1057,4,Visible glow in two weeks,2026-09-10
+R1040,C12642,P1083,4,Will definitely repurchase,2026-08-30
+R1041,C12649,P1077,3,"It is okay, nothing special",2024-04-01
+R1042,C12650,P1018,4,,2025-04-02
+R1043,C12651,P1050,4,,09-07-2025
+R1044,C12651,P1050,3,Will definitely repurchase,2026-04-30
+R1045,C12656,P1036,2,,2026-01-31
+R1046,C12661,P1033,3,"It is okay, nothing special",2024-11-29
+R1047,C12662,P1048,3,"It is okay, nothing special",2025-07-30
+R1048,C12662,P1029,4,"Lovely finish, lasts all day",2025-12-22
+R1049,C12662,P1074,4,,2026-08-03
+R1050,C12665,P1029,5,Great texture and absorbs quickly,2025-11-03
+R1051,C12668,P1004,2,Broke me out after a few days,2025-11-08
+R1052,C12669,P1009,5,Great texture and absorbs quickly,07-12-2024
+R1053,C12672,P1012,4,"Gentle on my skin, no irritation",2025-12-08
+R1054,C12679,P1103,3,Packaging was leaking,2025-01-15
+R1055,C12679,P1019,4,"Loved it, skin feels soft and hydrated",2025-03-16
+R1056,C12681,P1079,5,,09-06-2024
+R1057,C12689,P1032,2,Packaging was leaking,26-12-2024
+R1058,C12713,P1048,4,,2026-08-11
+R1059,C12715,P1021,3,"It is okay, nothing special",22-06-2026
+R1060,C12715,P1021,4,Visible glow in two weeks,2026-09-30
+R1061,C12717,P1073,4,,2025-05-20
+R1062,C12724,P1048,4,"Gentle on my skin, no irritation",2025-04-02
+R1063,C12726,P1083,4,,2026-06-19
+R1064,C12730,P1014,4,"Loved it, skin feels soft and hydrated",2026-02-26
+R1065,C12730,P1053,3,Caused redness and itching,18-02-2026
+R1066,C12733,P1053,4,"Gentle on my skin, no irritation",2026-04-08
+R1067,C12734,P1055,4,Will definitely repurchase,2025-07-06
+R1068,C12739,P1101,5,,08-01-2026
+R1069,C12739,P1026,2,Did not see any results,2026-02-20
+R1070,C12741,P1071,2,"Too sticky, not for my skin",2026-05-27
+R1071,C12743,P1054,3,,2026-03-09
+R1072,C12744,P1035,4,"Gentle on my skin, no irritation",2026-03-05
+R1073,C12753,P1024,2,Packaging was leaking,2026-09-30
+R1074,C12753,P1011,5,"Loved it, skin feels soft and hydrated",2026-09-30
+R1075,C12755,P1048,3,Decent for the price,2026-05-14
+R1076,C12756,P1029,4,Great texture and absorbs quickly,2026-01-27
+R1077,C12756,P1029,5,Great texture and absorbs quickly,2026-03-25
+R1078,C12757,P1012,1,Broke me out after a few days,2024-03-22
+R1079,C12761,P1037,4,"It is okay, nothing special",10-03-2026
+R1080,C12762,P1007,3,,2026-08-12
+R1081,C12763,P1018,5,"Gentle on my skin, no irritation",07-10-2024
+R1082,C12765,P1051,4,"It is okay, nothing special",2025-08-24
+R1083,C12766,P1076,3,Fragrance is a bit strong but works,2025-11-28
+R1084,C12767,P1065,2,Broke me out after a few days,2025-05-07
+R1085,C12768,P1035,3,Fragrance is a bit strong but works,2026-07-14
+R1086,C12769,P1019,5,"Lovely finish, lasts all day",2025-04-18
+R1087,C12770,P1047,5,,07-07-2024
+R1088,C12774,P1075,3,Decent for the price,2025-05-14
+R1089,C12774,P1079,4,"Gentle on my skin, no irritation",2025-05-09
+R1090,C12776,P1049,4,"Lovely finish, lasts all day",2026-05-27
+R1091,C12776,P1033,2,"Too sticky, not for my skin",2026-06-05
+R1092,C12781,P1047,4,Great texture and absorbs quickly,2024-08-03
+R1093,C12783,P1040,4,Visible glow in two weeks,2025-07-25
+R1094,C12783,P1040,4,"Lovely finish, lasts all day",2026-02-19
+R1095,C12790,P1019,5,Will definitely repurchase,2025-09-09
+R1096,C12797,P1076,5,"Too sticky, not for my skin",2024-11-11
+R1097,C12799,P1008,3,,10-12-2025
+R1098,C12801,P1033,5,Great texture and absorbs quickly,30-03-2026
+R1099,C12803,P1016,5,,26-03-2025
+R1100,C12807,P1048,2,Broke me out after a few days,2024-09-17
+R1101,C12808,P1016,3,Fragrance is a bit strong but works,2025-07-27
+R1102,C12808,P1100,4,"Lovely finish, lasts all day",2025-07-24
+R1103,C12809,P1023,5,,08-02-2026
+R1104,C12812,P1040,4,Great texture and absorbs quickly,2025-02-18
+R1105,C12817,P1042,2,"Too sticky, not for my skin",2025-10-20
+R1106,C12819,P1041,4,"Lovely finish, lasts all day",2024-11-08
+R1107,C12821,P1069,4,Visible glow in two weeks,2026-06-20
+R1108,C12822,P1050,4,Will definitely repurchase,2025-07-10
+R1109,C12826,P1076,3,,09-05-2026
+R1110,C12833,P1032,3,"It is okay, nothing special",31-08-2026
+R1111,C12835,P1026,5,Visible glow in two weeks,2025-04-18
+R1112,C12836,P1090,5,"Loved it, skin feels soft and hydrated",05-11-2024
+R1113,C12842,P1046,3,Decent for the price,2026-07-13
+R1114,C12842,P1057,4,Great texture and absorbs quickly,2026-06-17
+R1115,C12847,P1038,2,Broke me out after a few days,2024-10-22
+R1116,C12847,P1052,4,Will definitely repurchase,2024-10-05
+R1117,C12848,P1062,3,Fragrance is a bit strong but works,2024-10-23
+R1118,C12848,P1088,3,Decent for the price,2024-10-21
+R1119,C12849,P1072,0,Visible glow in two weeks,2024-11-23
+R1120,C12849,P1068,4,Great texture and absorbs quickly,2024-11-12
+R1121,C12849,P1046,5,"Lovely finish, lasts all day",2025-09-05
+R1122,C12850,P1023,2,Did not see any results,2025-07-21
+R1123,C12856,P1019,4,Great texture and absorbs quickly,2025-08-14
+R1124,C12857,P1076,4,Great texture and absorbs quickly,21-07-2024
+R1125,C12857,P1059,3,"It is okay, nothing special",11-07-2025
+R1126,C12858,P1082,3,Visible glow in two weeks,06-02-2025
+R1127,C12863,P1078,4,"Lovely finish, lasts all day",2026-02-11
+R1128,C12864,P1026,2,Did not see any results,2026-09-26
+R1129,C12865,P1014,4,"Loved it, skin feels soft and hydrated",2025-04-26
+R1130,C12866,P1097,2,Broke me out after a few days,2026-08-31
+R1131,C12869,P1023,5,,2026-07-19
+R1132,C12871,P1022,4,"Loved it, skin feels soft and hydrated",23-03-2026
+R1133,C12874,P1029,5,"Gentle on my skin, no irritation",2026-01-27
+R1134,C12878,P1057,5,"Lovely finish, lasts all day",21-01-2025
+R1135,C12878,P1060,4,"Loved it, skin feels soft and hydrated",2025-01-03
+R1136,C12883,P1076,5,"Gentle on my skin, no irritation",2026-09-22
+R1137,C12886,P1019,3,Decent for the price,2025-08-03
+R1138,C12886,P1023,4,Visible glow in two weeks,2025-11-05
+R1139,C12886,P1023,3,Decent for the price,2026-02-07
+R1140,C12887,P1001,2,Caused redness and itching,2026-08-02
+R1141,C12894,P1009,5,"Lovely finish, lasts all day",2026-08-18
+R1142,C12900,P1040,3,"It is okay, nothing special",2024-03-21
+R1143,C12902,P1050,1,Decent for the price,2025-05-31
+R1144,C12908,P1060,4,Visible glow in two weeks,2025-06-23
+R1145,C12910,P1037,3,Fragrance is a bit strong but works,2024-10-11
+R1146,C12916,P1085,3,Fragrance is a bit strong but works,2024-07-10
+R1147,C12916,P1085,3,Fragrance is a bit strong but works,2025-02-04
+R1148,C12916,P1072,4,Visible glow in two weeks,2026-03-27
+R1149,C12920,P1097,5,"Loved it, skin feels soft and hydrated",07-05-2025
+R1150,C12920,P1097,5,,2025-07-27
+R1151,C12920,P1099,5,"Lovely finish, lasts all day",11-10-2025
+R1152,C12924,P1021,4,Will definitely repurchase,2026-03-15
+R1153,C12930,P1027,3,Decent for the price,2026-05-22
+R1154,C12936,P1033,3,,2025-11-05
+R1155,C12938,P1030,4,Visible glow in two weeks,25-04-2026
+R1156,C12938,P1005,2,"Too sticky, not for my skin",25-08-2026
+R1157,C12940,P1037,3,Fragrance is a bit strong but works,28-05-2024
+R1158,C12940,P1023,4,Great texture and absorbs quickly,2025-02-07
+R1159,C12943,P1047,5,Will definitely repurchase,2025-09-20
+R1160,C12945,P1027,2,,2026-08-30
+R1161,C12945,P1074,2,"Too sticky, not for my skin",26-08-2026
+R1162,C12952,P1064,4,"Gentle on my skin, no irritation",2025-04-12
+R1163,C12954,P1094,4,Will definitely repurchase,2026-07-23
+R1164,C12956,P1021,3,"It is okay, nothing special",17-02-2025
+R1165,C12958,P1016,4,Great texture and absorbs quickly,2024-11-01
+R1166,C12965,P1051,1,Did not see any results,26-11-2025
+R1167,C12968,P1036,4,"Loved it, skin feels soft and hydrated",2025-11-28
+R1168,C12970,P1004,3,"It is okay, nothing special",06-06-2025
+R1169,C12987,P1096,4,Will definitely repurchase,12-12-2025
+R1170,C12987,P1101,4,Great texture and absorbs quickly,2025-12-24
+R1171,C12987,P1097,4,Great texture and absorbs quickly,2026-03-11
+R1172,C12989,P1097,4,"Lovely finish, lasts all day",2025-12-26
+R1173,C12990,P1048,5,Great texture and absorbs quickly,15-09-2024
+R1174,C12991,P1010,2,Broke me out after a few days,2026-05-30
+R1175,C12992,P1032,3,"It is okay, nothing special",14-06-2025
+R1176,C12997,P1008,3,Fragrance is a bit strong but works,2025-06-29
+R1177,C12997,P1011,5,"Loved it, skin feels soft and hydrated",2025-12-09
+R1178,C13005,P1052,3,"Loved it, skin feels soft and hydrated",06-03-2025
+R1179,C13005,P1052,4,"Loved it, skin feels soft and hydrated",2025-05-01
+R1180,C13013,P1014,4,"Loved it, skin feels soft and hydrated",05-07-2025
+R1181,C13019,P1019,3,,2026-05-26
+R1182,C13020,P1001,3,"It is okay, nothing special",20-11-2025
+R1183,C13020,P1001,3,Fragrance is a bit strong but works,2026-01-23
+R1184,C13020,P1076,4,"Loved it, skin feels soft and hydrated",2025-12-28
+R1185,C13023,P1030,1,"Too sticky, not for my skin",2025-12-25
+R1186,C13023,P1047,3,"It is okay, nothing special",2026-01-12
+R1187,C13025,P1079,5,Visible glow in two weeks,2026-05-19
+R1188,C13029,P1081,4,,17-07-2024
+R1189,C13030,P1043,1,Packaging was leaking,24-10-2025
+R1190,C13034,P1105,3,Fragrance is a bit strong but works,2025-09-29
+R1191,C13038,P1051,4,"Lovely finish, lasts all day",2025-08-19
+R1192,C13038,P1071,4,Will definitely repurchase,2025-12-30
+R1193,C13041,P1041,2,Caused redness and itching,2026-02-15
+R1194,C13041,P1028,4,,2026-09-16
+R1195,C13045,P1057,4,"Lovely finish, lasts all day",2025-08-17
+R1196,C13048,P1016,4,Will definitely repurchase,2025-08-15
+R1197,C13055,P1051,2,Broke me out after a few days,2024-10-22
+R1198,C13055,P1051,1,Did not see any results,2024-11-12
+R1199,C13055,P1051,2,Broke me out after a few days,2025-12-06
+R1200,C13061,P1017,5,,22-06-2026
+R1201,C13065,P1016,4,"Lovely finish, lasts all day",2024-12-20
+R1202,C13072,P1076,4,Great texture and absorbs quickly,2025-10-02
+R1203,C13076,P1013,1,Broke me out after a few days,2025-08-20
+R1204,C13079,P1088,4,Will definitely repurchase,2025-03-14
+R1205,C13081,P1038,3,Fragrance is a bit strong but works,23-11-2025
+R1206,C13083,P1092,4,,2024-05-30
+R1207,C13087,P1094,4,Will definitely repurchase,2024-08-08
+R1208,C13087,P1094,4,Will definitely repurchase,2024-11-08
+R1209,C13090,P1068,5,Will definitely repurchase,2024-06-26
+R1210,C13091,P1048,2,Packaging was leaking,2025-03-10
+R1211,C13095,P1092,5,"Gentle on my skin, no irritation",2026-03-19
+R1212,C13098,P1030,2,"Too sticky, not for my skin",2025-08-21
+R1213,C13099,P1083,0,"Lovely finish, lasts all day",2025-04-27
+R1214,C13099,P1011,5,"Gentle on my skin, no irritation",13-08-2025
+R1215,C13099,P1021,4,,02-03-2026
+R1216,C13107,P1016,0,"Loved it, skin feels soft and hydrated",2026-07-20
+R1217,C13108,P1014,3,Decent for the price,02-02-2026
+R1218,C13110,P1100,5,"Lovely finish, lasts all day",2024-09-07
+R1219,C13110,P1011,5,Visible glow in two weeks,2024-11-01
+R1220,C13111,P1105,5,"Gentle on my skin, no irritation",2024-04-22
+R1221,C13111,P1080,5,Visible glow in two weeks,19-01-2025
+R1222,C13112,P1079,4,,2025-11-23
+R1223,C13113,P1105,4,Visible glow in two weeks,2026-06-23
+R1224,C13113,P1105,4,Great texture and absorbs quickly,2026-09-08
+R1225,C13115,P1070,3,Decent for the price,22-05-2024
+R1226,C13119,P1057,4,,2026-09-24
+R1227,C13121,P1043,4,,2026-03-18
+R1228,C13124,P1012,5,Visible glow in two weeks,2025-03-09
+R1229,C13125,P1048,5,"Lovely finish, lasts all day",08-12-2025
+R1230,C13141,P1021,3,Decent for the price,25-05-2026
+R1231,C13145,P1105,4,"Loved it, skin feels soft and hydrated",2025-01-30
+R1232,C13147,P1074,4,Great texture and absorbs quickly,22-08-2024
+R1233,C13148,P1093,4,"Lovely finish, lasts all day",2026-05-03
+R1234,C13150,P1021,4,"Loved it, skin feels soft and hydrated",2026-01-23
+R1235,C13152,P1038,3,"It is okay, nothing special",2026-08-10
+R1236,C13158,P1045,4,Great texture and absorbs quickly,23-07-2026
+R1237,C13161,P1101,2,Broke me out after a few days,2026-08-06
+R1238,C13169,P1028,5,,2025-04-20
+R1239,C13169,P1028,5,Great texture and absorbs quickly,02-02-2026
+R1240,C13171,P1082,3,Great texture and absorbs quickly,2026-05-07
+R1241,C13181,P1014,5,"Lovely finish, lasts all day",2025-11-28
+R1242,C13181,P1014,4,"Loved it, skin feels soft and hydrated",2026-06-29
+R1243,C13183,P1102,4,Great texture and absorbs quickly,2026-03-19
+R1244,C13185,P1057,5,"Lovely finish, lasts all day",2024-02-27
+R1245,C13187,P1041,4,,2025-12-14
+R1246,C13189,P1078,5,Will definitely repurchase,2025-08-31
+R1247,C13191,P1029,4,"Gentle on my skin, no irritation",2024-03-25
+R1248,C13198,P1023,3,Decent for the price,2026-06-18
+R1249,C13200,P1003,3,"It is okay, nothing special",2026-01-14
+R1250,C13202,P1031,3,Decent for the price,2025-05-22
+R1251,C13204,P1040,3,"It is okay, nothing special",2024-12-15
+R1252,C13208,P1047,4,Great texture and absorbs quickly,2025-07-26
+R1253,C13215,P1053,5,,2024-11-08
+R1254,C13215,P1028,3,Fragrance is a bit strong but works,2025-07-20
+R1255,C13215,P1053,4,"Lovely finish, lasts all day",2026-01-07
+R1256,C13218,P1018,5,Visible glow in two weeks,2024-10-10
+R1257,C13218,P1081,4,"Gentle on my skin, no irritation",14-02-2025
+R1258,C13218,P1071,5,Will definitely repurchase,2025-12-14
+R1259,C13221,P1018,4,"Loved it, skin feels soft and hydrated",2024-08-25
+R1260,C13223,P1008,3,Visible glow in two weeks,2024-03-30
+R1261,C13225,P1013,3,Decent for the price,2025-06-03
+R1262,C13226,P1103,4,Great texture and absorbs quickly,2026-01-22
+R1263,C13232,P1049,3,Decent for the price,05-01-2026
+R1264,C13234,P1038,4,,05-11-2024
+R1265,C13238,P1102,5,"Lovely finish, lasts all day",2025-07-22
+R1266,C13238,P1102,3,,2026-01-24
+R1267,C13240,P1079,4,Will definitely repurchase,30-06-2025
+R1268,C13241,P1101,5,Great texture and absorbs quickly,12-08-2024
+R1269,C13241,P1037,3,"It is okay, nothing special",2024-09-02
+R1270,C13241,P1037,4,Will definitely repurchase,2026-09-30
+R1271,C13245,P1014,4,Visible glow in two weeks,2025-05-27
+R1272,C13247,P1023,4,"It is okay, nothing special",19-07-2026
+R1273,C13258,P1040,4,"Gentle on my skin, no irritation",2025-11-24
+R1274,C13258,P1010,4,"Loved it, skin feels soft and hydrated",2026-02-17
+R1275,C13259,P1001,3,,2025-03-15
+R1276,C13264,P1037,2,,2025-07-20
+R1277,C13266,P1102,4,"Lovely finish, lasts all day",12-03-2026
+R1278,C13266,P1037,3,,2026-08-05
+R1279,C13277,P1077,4,"Loved it, skin feels soft and hydrated",2025-09-19
+R1280,C13278,P1040,5,,2025-02-07
+R1281,C13278,P1036,5,"Loved it, skin feels soft and hydrated",2025-03-22
+R1282,C13278,P1029,4,Great texture and absorbs quickly,2026-02-18
+R1283,C13288,P1016,4,Will definitely repurchase,27-05-2025
+R1284,C13288,P1035,4,Great texture and absorbs quickly,2025-12-27
+R1285,C13303,P1031,4,Visible glow in two weeks,2026-09-23
+R1286,C13305,P1054,4,,24-09-2026
+R1287,C13317,P1049,3,Fragrance is a bit strong but works,2025-12-09
+R1288,C13318,P1101,4,,10-08-2025
+R1289,C13326,P1064,5,,27-02-2026
+R1290,C13327,P1001,4,Will definitely repurchase,2024-11-14
+R1291,C13327,P1001,5,"Lovely finish, lasts all day",2025-03-03
+R1292,C13327,P1009,5,Great texture and absorbs quickly,2025-05-18
+R1293,C13327,P1031,2,,2025-06-16
+R1294,C13328,P1072,5,"Gentle on my skin, no irritation",2025-07-24
+R1295,C13336,P1057,4,,22-11-2025
+R1296,C13337,P1035,3,Decent for the price,02-05-2025
+R1297,C13341,P1016,4,Great texture and absorbs quickly,2026-08-06
+R1298,C13346,P1040,3,Decent for the price,2024-07-22
+R1299,C13346,P1031,2,Broke me out after a few days,2024-09-26
+R1300,C13354,P1033,4,Great texture and absorbs quickly,2024-08-21
+R1301,C13358,P1079,4,Did not see any results,04-02-2025
+R1302,C13359,P1030,1,Broke me out after a few days,2026-01-20
+R1303,C13362,P1043,2,Packaging was leaking,20-12-2025
+R1304,C13365,P1064,4,"Gentle on my skin, no irritation",2025-03-23
+R1305,C13365,P1099,5,Visible glow in two weeks,12-04-2025
+R1306,C13368,P1056,3,Fragrance is a bit strong but works,2026-08-13
+R1307,C13369,P1021,4,"Lovely finish, lasts all day",2025-10-20
+R1308,C13371,P1055,3,"It is okay, nothing special",2025-06-25
+R1309,C13373,P1044,3,Decent for the price,22-03-2026
+R1310,C13375,P1043,3,Decent for the price,2026-01-16
+R1311,C13378,P1035,2,"Too sticky, not for my skin",2025-04-07
+R1312,C13379,P1001,4,Visible glow in two weeks,20-07-2025
+R1313,C13380,P1038,3,Decent for the price,2024-09-15
+R1314,C13381,P1046,2,Packaging was leaking,2026-02-08
+R1315,C13388,P1082,4,"Lovely finish, lasts all day",23-08-2025
+R1316,C13388,P1027,5,Will definitely repurchase,2025-11-21
+R1317,C13388,P1041,5,Great texture and absorbs quickly,2026-03-11
+R1318,C13388,P1048,4,,2026-04-19
+R1319,C13388,P1021,5,"Loved it, skin feels soft and hydrated",2026-05-02
+R1320,C13388,P1046,4,,2026-07-27
+R1321,C13388,P1056,5,"Lovely finish, lasts all day",2026-08-23
+R1322,C13388,P1048,4,Great texture and absorbs quickly,2026-09-29
+R1323,C13390,P1011,4,,29-10-2025
+R1324,C13390,P1047,5,Will definitely repurchase,2026-06-12
+R1325,C13395,P1051,3,,2025-12-15
+R1326,C13397,P1009,4,"Lovely finish, lasts all day",13-07-2025
+R1327,C13397,P1033,5,"Gentle on my skin, no irritation",2025-07-31
+R1328,C13404,P1058,4,"Gentle on my skin, no irritation",2025-10-03
+R1329,C13406,P1046,3,Fragrance is a bit strong but works,2026-03-11
+R1330,C13408,P1057,4,Will definitely repurchase,2025-08-06
+R1331,C13412,P1011,3,Fragrance is a bit strong but works,2025-01-15
+R1332,C13419,P1048,2,Packaging was leaking,2024-06-20
+R1333,C13426,P1032,3,Decent for the price,2024-04-30
+R1334,C13432,P1038,4,"Loved it, skin feels soft and hydrated",2026-02-01
+R1335,C13433,P1074,5,"Gentle on my skin, no irritation",2024-04-06
+R1336,C13434,P1085,3,"It is okay, nothing special",2025-02-21
+R1337,C13443,P1051,4,"Gentle on my skin, no irritation",2026-04-10
+R1338,C13446,P1082,3,Decent for the price,2026-05-09
+R1339,C13447,P1075,5,"Loved it, skin feels soft and hydrated",2025-04-03
+R1340,C13449,P1012,5,Great texture and absorbs quickly,2024-07-27
+R1341,C13452,P1088,4,Will definitely repurchase,2026-07-07
+R1342,C13456,P1068,5,Visible glow in two weeks,06-11-2024
+R1343,C13456,P1068,4,Will definitely repurchase,2025-05-13
+R1344,C13457,P1043,1,Did not see any results,2025-01-27
+R1345,C13461,P1004,4,Will definitely repurchase,2025-04-13
+R1346,C13462,P1090,5,"Gentle on my skin, no irritation",2025-07-16
+R1347,C13463,P1085,3,Caused redness and itching,2024-02-04
+R1348,C13464,P1062,5,Great texture and absorbs quickly,2025-08-18
+R1349,C13464,P1062,3,Decent for the price,2026-02-28
+R1350,C13465,P1057,4,"Loved it, skin feels soft and hydrated",2024-07-28
+R1351,C13476,P1049,3,Fragrance is a bit strong but works,2025-10-07
+R1352,C13493,P1083,3,Decent for the price,2024-11-08
+R1353,C13493,P1009,4,Great texture and absorbs quickly,2025-04-03
+R1354,C13493,P1009,5,"Lovely finish, lasts all day",2025-12-18
+R1355,C13495,P1052,3,"It is okay, nothing special",2024-06-14
+R1356,C13497,P1005,5,Will definitely repurchase,2025-11-30
+R1357,C13503,P1008,3,Decent for the price,2025-11-12
+R1358,C13509,P1027,4,,2026-04-30
+R1359,C13511,P1019,5,Will definitely repurchase,2026-08-07
+R1360,C13511,P1038,3,Decent for the price,2026-09-07
+R1361,C13512,P1056,4,"Gentle on my skin, no irritation",2025-10-06
+R1362,C13512,P1003,3,"It is okay, nothing special",2026-04-29
+R1363,C13519,P1017,4,Will definitely repurchase,19-09-2025
+R1364,C13520,P1086,4,Will definitely repurchase,2025-06-05
+R1365,C13520,P1056,5,"Lovely finish, lasts all day",2026-05-16
+R1366,C13521,P1013,4,Will definitely repurchase,2026-04-27
+R1367,C13523,P1100,3,Fragrance is a bit strong but works,02-08-2026
+R1368,C13527,P1090,3,Fragrance is a bit strong but works,2026-03-08
+R1369,C13528,P1016,5,"Lovely finish, lasts all day",2026-07-11
+R1370,C13530,P1040,4,,2024-03-18
+R1371,C13530,P1040,4,"Lovely finish, lasts all day",2024-05-01
+R1372,C13537,P1055,3,"It is okay, nothing special",2025-05-05
+R1373,C13539,P1094,5,"Lovely finish, lasts all day",2025-09-23
+R1374,C13542,P1065,4,,2025-06-24
+R1375,C13544,P1038,3,Fragrance is a bit strong but works,2026-08-11
+R1376,C13544,P1016,3,"It is okay, nothing special",2026-09-30
+R1377,C13548,P1089,4,"Gentle on my skin, no irritation",2026-07-24
+R1378,C13548,P1030,2,Did not see any results,19-07-2026
+R1379,C13550,P1049,4,"Lovely finish, lasts all day",2026-05-18
+R1380,C13554,P1068,2,Did not see any results,2025-11-13
+R1381,C13556,P1049,4,,2025-10-28
+R1382,C13558,P1057,2,Did not see any results,11-02-2026
+R1383,C13558,P1024,4,Great texture and absorbs quickly,2026-02-15
+R1384,C13560,P1044,4,"Loved it, skin feels soft and hydrated",2025-09-01
+R1385,C13561,P1006,2,Caused redness and itching,2025-10-26
+R1386,C13561,P1076,5,Great texture and absorbs quickly,2025-11-19
+R1387,C13568,P1088,4,,2026-06-05
+R1388,C13569,P1013,5,Visible glow in two weeks,2026-04-04
+R1389,C13569,P1026,2,Caused redness and itching,2026-09-06
+R1390,C13570,P1040,4,Visible glow in two weeks,2026-05-11
+R1391,C13571,P1070,4,"Loved it, skin feels soft and hydrated",2024-12-22
+R1392,C13577,P1001,4,"Lovely finish, lasts all day",2026-06-02
+R1393,C13577,P1051,4,Great texture and absorbs quickly,14-06-2026
+R1394,C13582,P1013,5,"Gentle on my skin, no irritation",2025-08-17
+R1395,C13588,P1035,4,,2026-01-12
+R1396,C13588,P1075,3,Decent for the price,2026-09-15
+R1397,C13589,P1053,5,Visible glow in two weeks,2026-01-03
+R1398,C13589,P1083,4,"Gentle on my skin, no irritation",2026-05-02
+R1399,C13592,P1029,3,Decent for the price,2024-11-27
+R1400,C13592,P1029,5,Great texture and absorbs quickly,2025-01-29
+R1401,C13599,P1021,3,"It is okay, nothing special",2025-04-23
+R1402,C13599,P1040,4,Will definitely repurchase,2025-04-13
+R1403,C13603,P1010,3,Decent for the price,2025-05-02
+R1404,C13606,P1035,5,,14-08-2025
+R1405,C13613,P1010,3,Fragrance is a bit strong but works,2025-08-27
+R1406,C13613,P1020,5,,2026-03-08
+R1407,C13615,P1071,4,"Loved it, skin feels soft and hydrated",2026-09-30
+R1408,C13616,P1077,4,Visible glow in two weeks,2025-06-23
+R1409,C13621,P1027,4,"Lovely finish, lasts all day",18-11-2025
+R1410,C13621,P1002,4,,2026-02-01
+R1411,C13624,P1016,4,,2024-12-17
+R1412,C13641,P1035,2,Packaging was leaking,2025-09-05
+R1413,C13643,P1045,5,,2026-07-08
+R1414,C13645,P1091,1,"Too sticky, not for my skin",2025-12-24
+R1415,C13645,P1056,4,Decent for the price,05-09-2026
+R1416,C13651,P1016,5,"Lovely finish, lasts all day",2024-05-23
+R1417,C13652,P1029,3,"It is okay, nothing special",2025-01-16
+R1418,C13655,P1005,2,Broke me out after a few days,2026-07-13
+R1419,C13658,P1079,4,"Gentle on my skin, no irritation",2024-10-15
+R1420,C13660,P1083,4,Will definitely repurchase,2025-12-20
+R1421,C13661,P1003,5,"Too sticky, not for my skin",2026-07-17
+R1422,C13663,P1051,4,"Gentle on my skin, no irritation",2025-04-27
+R1423,C13663,P1079,5,Visible glow in two weeks,2026-02-10
+R1424,C13663,P1056,5,"Gentle on my skin, no irritation",2026-05-11
+R1425,C13671,P1055,4,Great texture and absorbs quickly,2026-04-13
+R1426,C13672,P1079,4,"Loved it, skin feels soft and hydrated",2026-07-21
+R1427,C13675,P1079,4,Will definitely repurchase,2026-01-15
+R1428,C13677,P1053,5,"Lovely finish, lasts all day",2024-11-18
+R1429,C13677,P1056,3,Packaging was leaking,2026-07-04
+R1430,C13678,P1013,3,Decent for the price,2026-05-27
+R1431,C13678,P1030,1,Packaging was leaking,2026-05-20
+R1432,C13684,P1056,3,Fragrance is a bit strong but works,2025-09-19
+R1433,C13686,P1004,4,,2025-09-05
+R1434,C13687,P1040,3,Decent for the price,2026-06-07
+R1435,C13691,P1018,4,,2024-10-20
+R1436,C13691,P1018,3,Decent for the price,19-11-2024
+R1437,C13691,P1018,4,Will definitely repurchase,2025-02-01
+R1438,C13691,P1088,3,,2026-04-22
+R1439,C13693,P1087,4,,2024-07-16
+R1440,C13699,P1068,3,Caused redness and itching,2026-08-27
+R1441,C13700,P1067,4,Great texture and absorbs quickly,2025-01-19
+R1442,C13702,P1040,5,Will definitely repurchase,2025-03-13
+R1443,C13714,P1065,4,,2026-03-28
+R1444,C13718,P1091,3,"It is okay, nothing special",2026-05-16
+R1445,C13720,P1034,2,Caused redness and itching,2024-08-20
+R1446,C13720,P1077,4,Visible glow in two weeks,2024-11-04
+R1447,C13725,P1029,3,,2024-08-07
+R1448,C13725,P1067,5,"Loved it, skin feels soft and hydrated",2024-08-08
+R1449,C13729,P1011,5,,2026-01-19
+R1450,C13732,P1093,3,Fragrance is a bit strong but works,2025-07-01
+R1451,C13742,P1022,3,"It is okay, nothing special",2025-10-06
+R1452,C13742,P1053,5,,2025-11-21
+R1453,C13743,P1055,5,,2025-10-02
+R1454,C13743,P1068,3,"It is okay, nothing special",2026-02-26
+R1455,C13743,P1031,3,Fragrance is a bit strong but works,2026-08-24
+R1456,C13745,P1056,4,,2024-09-03
+R1457,C13745,P1059,3,,2024-09-25
+R1458,C13750,P1049,3,Fragrance is a bit strong but works,2025-08-10
+R1459,C13750,P1049,4,Great texture and absorbs quickly,2025-09-06
+R1460,C13753,P1051,3,"It is okay, nothing special",2024-05-05
+R1461,C13753,P1060,5,"Lovely finish, lasts all day",2024-06-30
+R1462,C13756,P1016,4,,2024-03-13
+R1463,C13756,P1016,4,"Loved it, skin feels soft and hydrated",07-10-2024
+R1464,C13756,P1016,4,Great texture and absorbs quickly,2024-12-05
+R1465,C13758,P1067,5,,2025-03-12
+R1466,C13758,P1021,3,Fragrance is a bit strong but works,2026-04-03
+R1467,C13758,P1021,5,Visible glow in two weeks,2026-07-01
+R1468,C13761,P1058,5,Great texture and absorbs quickly,2025-03-28
+R1469,C13761,P1058,5,Caused redness and itching,30-04-2026
+R1470,C13773,P1037,3,,03-12-2024
+R1471,C13774,P1021,4,Fragrance is a bit strong but works,2025-04-08
+R1472,C13779,P1023,4,Will definitely repurchase,2025-07-31
+R1473,C13779,P1010,5,,2025-09-19
+R1474,C13779,P1075,5,,2025-09-17
+R1475,C13779,P1003,5,Did not see any results,01-09-2026
+R1476,C13784,P1038,5,,2025-05-23
+R1477,C13785,P1049,4,Did not see any results,2025-12-30
+R1478,C13803,P1019,4,"Gentle on my skin, no irritation",11-01-2025
+R1479,C13804,P1033,5,,2024-06-29
+R1480,C13805,P1100,4,Visible glow in two weeks,03-01-2025
+R1481,C13807,P1035,4,Will definitely repurchase,2025-03-30
+R1482,C13812,P1069,3,Visible glow in two weeks,2026-05-01
+R1483,C13825,P1003,4,Visible glow in two weeks,2025-04-01
+R1484,C13826,P1049,4,Great texture and absorbs quickly,2026-04-27
+R1485,C13828,P1057,4,"Gentle on my skin, no irritation",2026-02-13
+R1486,C13829,P1083,4,"Gentle on my skin, no irritation",2024-11-22
+R1487,C13834,P1055,5,,03-09-2024
+R1488,C13834,P1092,5,Visible glow in two weeks,2025-10-25
+R1489,C13839,P1010,3,"It is okay, nothing special",2024-03-25
+R1490,C13842,P1040,3,,2025-01-31
+R1491,C13847,P1055,4,"Loved it, skin feels soft and hydrated",2024-04-09
+R1492,C13848,P1100,4,Great texture and absorbs quickly,20-06-2024
+R1493,C13848,P1038,3,"It is okay, nothing special",2024-05-27
+R1494,C13853,P1041,0,Fragrance is a bit strong but works,29-08-2025
+R1495,C13853,P1041,3,Decent for the price,08-12-2025
+R1496,C13853,P1082,4,Great texture and absorbs quickly,2026-01-14
+R1497,C13857,P1026,3,,14-07-2026
+R1498,C13859,P1055,4,,2025-10-14
+R1499,C13861,P1100,4,"Loved it, skin feels soft and hydrated",2025-01-05
+R1500,C13861,P1100,5,Visible glow in two weeks,2025-05-04
+R1501,C13865,P1054,3,Fragrance is a bit strong but works,23-01-2026
+R1502,C13866,P1053,3,"It is okay, nothing special",2026-08-10
+R1503,C13867,P1003,3,Fragrance is a bit strong but works,2024-04-08
+R1504,C13867,P1009,5,Will definitely repurchase,2024-07-29
+R1505,C13869,P1089,5,Will definitely repurchase,2025-02-14
+R1506,C13872,P1056,4,"Loved it, skin feels soft and hydrated",2026-03-21
+R1507,C13872,P1016,4,"Loved it, skin feels soft and hydrated",2026-04-15
+R1508,C13878,P1026,1,Fragrance is a bit strong but works,2024-12-11
+R1509,C13879,P1040,5,,2025-11-21
+R1510,C13880,P1076,4,"Lovely finish, lasts all day",06-01-2026
+R1511,C13883,P1057,4,,08-09-2024
+R1512,C13883,P1056,4,"Lovely finish, lasts all day",2024-09-08
+R1513,C13891,P1046,1,Caused redness and itching,11-07-2024
+R1514,C13892,P1029,3,,11-01-2025
+R1515,C13892,P1049,4,,22-10-2025
+R1516,C13892,P1030,4,"Gentle on my skin, no irritation",2025-09-20
+R1517,C13892,P1055,5,"Gentle on my skin, no irritation",2026-06-10
+R1518,C13894,P1048,4,"Gentle on my skin, no irritation",2025-10-19
+R1519,C13894,P1030,4,Will definitely repurchase,2025-12-05
+R1520,C13894,P1049,5,Visible glow in two weeks,2026-02-06
+R1521,C13894,P1011,4,"Loved it, skin feels soft and hydrated",2026-05-30
+R1522,C13894,P1035,5,Great texture and absorbs quickly,2026-07-29
+R1523,C13900,P1002,2,Broke me out after a few days,2026-04-24
+R1524,C13906,P1049,4,,2024-07-01
+R1525,C13918,P1016,4,"Loved it, skin feels soft and hydrated",2024-05-16
+R1526,C13920,P1009,5,"Loved it, skin feels soft and hydrated",22-10-2025
+R1527,C13920,P1045,4,Great texture and absorbs quickly,2026-09-25
+R1528,C13921,P1076,5,"Lovely finish, lasts all day",2024-11-25
+R1529,C13925,P1023,4,Will definitely repurchase,2025-02-12
+R1530,C13925,P1011,5,"Gentle on my skin, no irritation",20-02-2025
+R1531,C13931,P1003,2,Broke me out after a few days,2024-09-05
+R1532,C13931,P1047,3,"It is okay, nothing special",27-11-2024
+R1533,C13939,P1101,3,Fragrance is a bit strong but works,10-04-2025
+R1534,C13943,P1103,4,"Lovely finish, lasts all day",2025-12-16
+R1535,C13946,P1054,4,"Gentle on my skin, no irritation",2026-02-19
+R1536,C13950,P1014,5,Will definitely repurchase,2025-11-02
+R1537,C13951,P1036,5,Visible glow in two weeks,2025-02-18
+R1538,C13951,P1070,3,,2026-06-11
+R1539,C13954,P1082,5,Did not see any results,2024-10-01
+R1540,C13961,P1050,2,Did not see any results,2025-05-19
+R1541,C13961,P1028,4,Fragrance is a bit strong but works,2025-05-16
+R1542,C13967,P1092,5,Will definitely repurchase,2024-07-01
+R1543,C13968,P1011,5,Visible glow in two weeks,2026-09-30
+R1544,C13968,P1049,5,"Loved it, skin feels soft and hydrated",2026-09-30
+R1545,C13969,P1004,5,"It is okay, nothing special",2026-07-27
+R1546,C13976,P1023,5,Will definitely repurchase,2025-12-09
+R1547,C13976,P1010,1,Caused redness and itching,2026-08-08
+R1548,C13977,P1003,3,Decent for the price,2024-04-10
+R1549,C13980,P1004,5,Visible glow in two weeks,2025-12-01
+R1550,C13980,P1004,5,"Gentle on my skin, no irritation",2026-01-19
+R1551,C13981,P1013,2,Caused redness and itching,2026-05-07
+R1552,C13981,P1094,5,Visible glow in two weeks,2026-09-30
+R1553,C13985,P1021,3,Decent for the price,15-07-2025
+R1554,C13994,P1088,2,,2026-01-05
+R1555,C14001,P1057,5,,2026-02-15
+R1556,C14001,P1012,2,"Too sticky, not for my skin",2026-01-12
+R1557,C14004,P1058,4,,2025-06-13
+R1558,C14008,P1003,3,Broke me out after a few days,2025-07-12
+R1559,C14010,P1021,4,Great texture and absorbs quickly,2025-07-30
+R1560,C14011,P1095,4,"Loved it, skin feels soft and hydrated",2026-01-08
+R1561,C14013,P1086,4,Broke me out after a few days,2026-07-17
+R1562,C14018,P1104,3,Decent for the price,2024-04-02
+R1563,C14026,P1047,4,Packaging was leaking,2025-09-27
+R1564,C14027,P1104,5,"Lovely finish, lasts all day",2025-05-02
+R1565,C14027,P1049,5,Visible glow in two weeks,2025-07-16
+R1566,C14027,P1049,5,"Lovely finish, lasts all day",2025-10-21
+R1567,C14027,P1049,5,"Lovely finish, lasts all day",2025-12-12
+R1568,C14029,P1081,1,,2025-02-13
+R1569,C14030,P1035,3,Decent for the price,16-08-2024
+R1570,C14030,P1010,3,"It is okay, nothing special",2025-05-17
+R1571,C14035,P1003,5,"Lovely finish, lasts all day",2025-05-26
+R1572,C14035,P1028,5,"Lovely finish, lasts all day",2026-03-12
+R1573,C14036,P1041,4,Caused redness and itching,2024-05-11
+R1574,C14040,P1026,4,"Lovely finish, lasts all day",2025-04-01
+R1575,C14040,P1046,4,"Gentle on my skin, no irritation",2025-05-18
+R1576,C14043,P1043,3,"It is okay, nothing special",2025-04-02
+R1577,C14047,P1013,3,,2025-09-01
+R1578,C14054,P1086,4,"Loved it, skin feels soft and hydrated",2025-03-30
+R1579,C14054,P1081,4,Fragrance is a bit strong but works,2025-06-29
+R1580,C14058,P1035,3,Decent for the price,2025-08-03
+R1581,C14062,P1019,5,Great texture and absorbs quickly,2026-05-31
+R1582,C14064,P1044,4,"Loved it, skin feels soft and hydrated",2026-05-04
+R1583,C14067,P1004,2,Caused redness and itching,2024-06-25
+R1584,C14070,P1004,4,Great texture and absorbs quickly,03-06-2026
+R1585,C14073,P1058,3,,06-08-2026
+R1586,C14082,P1014,3,Fragrance is a bit strong but works,2026-03-04
+R1587,C14086,P1026,3,"Too sticky, not for my skin",2025-12-09
+R1588,C14087,P1067,4,,2025-05-06
+R1589,C14088,P1093,4,Will definitely repurchase,2026-01-16
+R1590,C14093,P1105,4,Visible glow in two weeks,2024-05-08
+R1591,C14095,P1085,4,Visible glow in two weeks,2025-01-09
+R1592,C14098,P1024,1,"Too sticky, not for my skin",2026-06-08
+R1593,C14100,P1016,2,Caused redness and itching,03-02-2025
+R1594,C14100,P1016,3,,2025-04-22
+R1595,C14101,P1012,3,,18-02-2026
+R1596,C14102,P1089,4,Great texture and absorbs quickly,2026-02-23
+R1597,C14105,P1049,3,,2024-06-02
+R1598,C14105,P1049,4,,2024-10-16
+R1599,C14108,P1018,3,,06-11-2024
+R1600,C14109,P1037,1,Broke me out after a few days,2026-06-30
+R1601,C14111,P1099,5,Great texture and absorbs quickly,2025-11-25
+R1602,C14113,P1016,4,Will definitely repurchase,2026-08-09
+R1603,C14121,P1003,5,Visible glow in two weeks,2024-12-06
+R1604,C14121,P1085,4,"Lovely finish, lasts all day",2024-11-03
+R1605,C14121,P1050,3,"It is okay, nothing special",2024-11-08
+R1606,C14122,P1103,4,"Lovely finish, lasts all day",2026-01-01
+R1607,C14122,P1011,3,Fragrance is a bit strong but works,2026-02-20
+R1608,C14126,P1053,4,Great texture and absorbs quickly,2024-08-21
+R1609,C14126,P1053,5,Great texture and absorbs quickly,2024-09-01
+R1610,C14127,P1067,3,Fragrance is a bit strong but works,2026-01-02
+R1611,C14136,P1014,3,Fragrance is a bit strong but works,2025-11-05
+R1612,C14136,P1013,3,"Lovely finish, lasts all day",2026-03-11
+R1613,C14139,P1085,5,Great texture and absorbs quickly,2025-01-25
+R1614,C14139,P1056,5,Visible glow in two weeks,2026-04-14
+R1615,C14139,P1038,3,"Gentle on my skin, no irritation",2026-05-03
+R1616,C14141,P1010,3,"It is okay, nothing special",2026-01-01
+R1617,C14141,P1021,4,"Gentle on my skin, no irritation",2026-05-06
+R1618,C14144,P1062,4,"Gentle on my skin, no irritation",2025-02-18
+R1619,C14144,P1062,5,"Lovely finish, lasts all day",2025-08-04
+R1620,C14144,P1056,5,,2025-12-09
+R1621,C14153,P1089,3,Fragrance is a bit strong but works,2025-02-21
+R1622,C14154,P1050,2,Packaging was leaking,2025-02-22
+R1623,C14157,P1064,4,,2026-08-11
+R1624,C14160,P1049,3,Decent for the price,2025-10-25
+R1625,C14160,P1076,4,Will definitely repurchase,2025-10-20
+R1626,C14160,P1064,4,Great texture and absorbs quickly,2026-04-05
+R1627,C14164,P1079,3,Fragrance is a bit strong but works,2024-06-14
+R1628,C14164,P1011,4,Visible glow in two weeks,2024-10-22
+R1629,C14168,P1025,3,"It is okay, nothing special",2025-10-10
+R1630,C14168,P1087,5,,2025-10-28
+R1631,C14168,P1077,3,Decent for the price,2026-09-30
+R1632,C14169,P1034,3,"It is okay, nothing special",2025-09-13
+R1633,C14169,P1010,3,"It is okay, nothing special",2025-08-24
+R1634,C14172,P1087,2,Caused redness and itching,2025-04-24
+R1635,C14172,P1011,4,Will definitely repurchase,21-04-2025
+R1636,C14176,P1029,4,"Loved it, skin feels soft and hydrated",2024-07-11
+R1637,C14176,P1093,4,"Lovely finish, lasts all day",05-11-2024
+R1638,C14177,P1087,4,"Lovely finish, lasts all day",09-03-2026
+R1639,C14184,P1092,4,Will definitely repurchase,2024-10-22
+R1640,C14185,P1088,5,Will definitely repurchase,2025-06-18
+R1641,C14186,P1054,4,Will definitely repurchase,07-09-2026
+R1642,C14189,P1034,4,"Gentle on my skin, no irritation",2026-03-21
+R1643,C14192,P1014,4,"Lovely finish, lasts all day",2025-05-20
+R1644,C14193,P1030,2,Caused redness and itching,2026-07-21
+R1645,C14194,P1064,5,Will definitely repurchase,2025-08-21
+R1646,C14196,P1064,4,"Gentle on my skin, no irritation",2026-01-24
+R1647,C14196,P1080,4,Great texture and absorbs quickly,07-07-2026
+R1648,C14197,P1013,2,Packaging was leaking,2025-10-25
+R1649,C14198,P1043,2,,2025-03-13
+R1650,C14201,P1077,4,Will definitely repurchase,2024-09-01
+R1651,C14201,P1087,4,"Loved it, skin feels soft and hydrated",2025-04-29
+R1652,C14202,P1057,3,Decent for the price,2025-04-27
+R1653,C14203,P1097,5,"Loved it, skin feels soft and hydrated",2025-09-01
+R1654,C14203,P1033,5,"Lovely finish, lasts all day",2026-07-01
+R1655,C14204,P1087,4,"Lovely finish, lasts all day",2025-04-22
+R1656,C14206,P1089,5,Great texture and absorbs quickly,2024-08-17
+R1657,C14207,P1037,5,,19-06-2024
+R1658,C14207,P1068,5,Will definitely repurchase,2025-01-11
+R1659,C14207,P1037,5,"Loved it, skin feels soft and hydrated",2025-04-14
+R1660,C14211,P1051,2,Broke me out after a few days,2024-07-07
+R1661,C14211,P1028,5,"Loved it, skin feels soft and hydrated",2025-09-11
+R1662,C14211,P1051,3,Decent for the price,2026-04-26
+R1663,C14211,P1086,5,"Lovely finish, lasts all day",15-08-2026
+R1664,C14214,P1019,4,Great texture and absorbs quickly,2026-07-13
+R1665,C14219,P1034,2,Packaging was leaking,2026-05-13
+R1666,C14225,P1035,3,"It is okay, nothing special",2024-02-27
+R1667,C14226,P1049,4,Visible glow in two weeks,2026-05-03
+R1668,C14226,P1091,2,Broke me out after a few days,2026-09-11
+R1669,C14226,P1049,3,Fragrance is a bit strong but works,2026-08-21
+R1670,C14229,P1032,5,Will definitely repurchase,2025-01-28
+R1671,C14230,P1036,4,"Gentle on my skin, no irritation",2025-11-16
+R1672,C14231,P1093,4,Great texture and absorbs quickly,2025-12-04
+R1673,C14233,P1050,2,Broke me out after a few days,2025-02-05
+R1674,C14233,P1011,3,"It is okay, nothing special",2025-03-22
+R1675,C14234,P1003,4,"Lovely finish, lasts all day",2025-11-02
+R1676,C14236,P1088,5,Will definitely repurchase,29-01-2026
+R1677,C14237,P1084,2,Broke me out after a few days,2026-06-10
+R1678,C14243,P1057,4,,2025-03-30
+R1679,C14243,P1002,4,,26-09-2026
+R1680,C14244,P1014,2,"Too sticky, not for my skin",2025-05-16
+R1681,C14244,P1047,4,Visible glow in two weeks,17-05-2025
+R1682,C14248,P1029,4,"Loved it, skin feels soft and hydrated",2025-06-26
+R1683,C14252,P1058,4,"Gentle on my skin, no irritation",2025-03-12
+R1684,C14254,P1011,4,Visible glow in two weeks,2024-10-03
+R1685,C14256,P1035,4,,2024-09-18
+R1686,C14261,P1070,0,Decent for the price,2025-05-19
+R1687,C14263,P1105,4,Great texture and absorbs quickly,30-11-2024
+R1688,C14264,P1076,3,,2024-11-18
+R1689,C14271,P1047,5,"Gentle on my skin, no irritation",2024-12-18
+R1690,C14271,P1018,4,"Loved it, skin feels soft and hydrated",2025-01-06
+R1691,C14272,P1048,4,Will definitely repurchase,2025-10-09
+R1692,C14272,P1065,4,"Loved it, skin feels soft and hydrated",2026-09-12
+R1693,C14277,P1043,3,Fragrance is a bit strong but works,2025-12-31
+R1694,C14278,P1011,3,"It is okay, nothing special",2025-12-29
+R1695,C14283,P1011,4,,2026-07-29
+R1696,C14291,P1001,3,Fragrance is a bit strong but works,18-01-2025
+R1697,C14293,P1049,3,Decent for the price,2025-09-27
+R1698,C14294,P1049,3,"It is okay, nothing special",2025-10-26
+R1699,C14295,P1081,3,"It is okay, nothing special",2025-08-27
+R1700,C14296,P1069,3,Fragrance is a bit strong but works,2026-04-21
+R1701,C14298,P1003,5,Great texture and absorbs quickly,2025-01-11
+R1702,C14300,P1026,2,Caused redness and itching,2024-09-30
+R1703,C14305,P1036,4,Will definitely repurchase,2025-12-17
+R1704,C14305,P1047,4,Will definitely repurchase,2025-12-08
+R1705,C14306,P1005,2,"Too sticky, not for my skin",2025-08-15
+R1706,C14314,P1080,4,Visible glow in two weeks,2026-06-01
+R1707,C14318,P1037,3,Fragrance is a bit strong but works,18-08-2024
+R1708,C14319,P1055,5,"Lovely finish, lasts all day",2026-09-14
+R1709,C14324,P1080,3,,2025-05-26
+R1710,C14330,P1083,2,Broke me out after a few days,2025-03-29
+R1711,C14333,P1024,1,,2026-01-16
+R1712,C14334,P1010,2,Did not see any results,10-10-2024
+R1713,C14334,P1105,4,"Lovely finish, lasts all day",31-12-2024
+R1714,C14334,P1057,4,"Gentle on my skin, no irritation",2025-12-01
+R1715,C14339,P1004,4,Great texture and absorbs quickly,2025-05-15
+R1716,C14342,P1102,4,Great texture and absorbs quickly,2025-06-25
+R1717,C14349,P1013,2,Packaging was leaking,22-07-2025
+R1718,C14352,P1029,5,Broke me out after a few days,2025-01-20
+R1719,C14352,P1018,5,,2025-01-03
+R1720,C14360,P1056,4,"Loved it, skin feels soft and hydrated",30-04-2025
+R1721,C14371,P1029,5,Will definitely repurchase,2024-12-24
+R1722,C14371,P1033,5,"Gentle on my skin, no irritation",2026-02-26
+R1723,C14374,P1082,3,,2024-10-08
+R1724,C14375,P1010,2,Packaging was leaking,2025-06-02
+R1725,C14381,P1049,3,,18-02-2024
+R1726,C14385,P1054,5,"Lovely finish, lasts all day",2026-07-08
+R1727,C14385,P1054,5,Visible glow in two weeks,25-08-2026
+R1728,C14387,P1041,2,Packaging was leaking,2025-08-08
+R1729,C14387,P1009,4,Great texture and absorbs quickly,02-01-2026
+R1730,C14392,P1053,4,"Loved it, skin feels soft and hydrated",2025-01-17
+R1731,C14392,P1051,2,Fragrance is a bit strong but works,2025-05-21
+R1732,C14393,P1004,3,Packaging was leaking,26-08-2025
+R1733,C14393,P1069,4,,2026-03-29
+R1734,C14397,P1026,5,"Lovely finish, lasts all day",2024-09-28
+R1735,C14399,P1013,4,Packaging was leaking,18-06-2026
+R1736,C14400,P1076,5,Great texture and absorbs quickly,2026-06-17
+R1737,C14406,P1010,3,Broke me out after a few days,2024-05-21
+R1738,C14408,P1026,4,Visible glow in two weeks,13-06-2024
+R1739,C14409,P1059,5,Will definitely repurchase,2026-05-08
+R1740,C14412,P1075,3,Decent for the price,2026-09-06
+R1741,C14417,P1048,4,Will definitely repurchase,19-04-2025
+R1742,C14417,P1035,4,Great texture and absorbs quickly,2025-04-16
+R1743,C14417,P1026,4,"Gentle on my skin, no irritation",2025-12-06
+R1744,C14422,P1103,4,"Loved it, skin feels soft and hydrated",2026-02-11
+R1745,C14422,P1048,3,Fragrance is a bit strong but works,2026-03-09
+R1746,C14426,P1082,4,Visible glow in two weeks,2025-01-13
+R1747,C14426,P1026,4,Great texture and absorbs quickly,01-01-2025
+R1748,C14426,P1010,3,"It is okay, nothing special",29-03-2025
+R1749,C14427,P1082,3,Fragrance is a bit strong but works,2025-03-16
+R1750,C14430,P1069,4,,2026-07-24
+R1751,C14436,P1074,4,"Gentle on my skin, no irritation",27-10-2024
+R1752,C14436,P1074,5,Visible glow in two weeks,2025-01-25
+R1753,C14436,P1049,4,Great texture and absorbs quickly,18-12-2025
+R1754,C14446,P1074,3,"It is okay, nothing special",2024-05-16
+R1755,C14463,P1089,4,"Lovely finish, lasts all day",2024-07-26
+R1756,C14463,P1088,5,"Lovely finish, lasts all day",2025-01-20
+R1757,C14465,P1041,3,,2025-05-19
+R1758,C14469,P1077,5,Visible glow in two weeks,2024-03-25
+R1759,C14471,P1101,3,Fragrance is a bit strong but works,2024-07-09
+R1760,C14474,P1029,4,,2025-09-23
+R1761,C14474,P1038,2,,2026-05-03
+R1762,C14488,P1013,5,"Loved it, skin feels soft and hydrated",2024-07-14
+R1763,C14489,P1040,3,"It is okay, nothing special",2025-09-18
+R1764,C14490,P1049,3,Decent for the price,2024-12-09
+R1765,C14490,P1081,2,Visible glow in two weeks,18-07-2025
+R1766,C14492,P1049,3,Decent for the price,18-09-2025
+R1767,C14492,P1014,4,Great texture and absorbs quickly,27-11-2025
+R1768,C14492,P1010,3,Fragrance is a bit strong but works,21-07-2026
+R1769,C14494,P1082,4,,2025-08-03
+R1770,C14494,P1082,5,"Lovely finish, lasts all day",2026-02-06
+R1771,C14501,P1048,2,"Too sticky, not for my skin",2026-01-20
+R1772,C14504,P1050,3,Decent for the price,2024-06-18
+R1773,C14504,P1041,4,"Loved it, skin feels soft and hydrated",2025-03-03
+R1774,C14507,P1038,2,Did not see any results,2026-03-12
+R1775,C14508,P1056,4,Great texture and absorbs quickly,2026-05-29
+R1776,C14509,P1077,5,"Gentle on my skin, no irritation",22-01-2025
+R1777,C14510,P1051,3,Fragrance is a bit strong but works,2025-05-27
+R1778,C14511,P1018,4,Great texture and absorbs quickly,2024-09-25
+R1779,C14515,P1028,4,Great texture and absorbs quickly,2026-09-15
+R1780,C14520,P1026,3,"It is okay, nothing special",2024-05-08
+R1781,C14522,P1053,3,Fragrance is a bit strong but works,08-05-2025
+R1782,C14523,P1046,4,"Gentle on my skin, no irritation",2025-10-08
+R1783,C14523,P1046,4,Great texture and absorbs quickly,2025-11-28
+R1784,C14529,P1018,4,Visible glow in two weeks,2025-03-21
+R1785,C14532,P1009,4,"Gentle on my skin, no irritation",2026-03-01
+R1786,C14536,P1105,5,"Gentle on my skin, no irritation",2025-09-26
+R1787,C14536,P1088,5,Broke me out after a few days,2025-08-25
+R1788,C14537,P1021,4,"It is okay, nothing special",2026-05-29
+R1789,C14540,P1050,3,Fragrance is a bit strong but works,22-04-2026
+R1790,C14540,P1049,5,"Gentle on my skin, no irritation",16-09-2026
+R1791,C14546,P1052,5,"Loved it, skin feels soft and hydrated",2025-09-28
+R1792,C14551,P1041,4,Great texture and absorbs quickly,2025-08-22
+R1793,C14553,P1034,2,Did not see any results,2026-01-11
+R1794,C14555,P1029,5,Visible glow in two weeks,2026-08-28
+R1795,C14557,P1093,3,Decent for the price,2025-08-26
+R1796,C14558,P1039,4,Visible glow in two weeks,2025-08-05
+R1797,C14559,P1097,5,"Gentle on my skin, no irritation",2025-11-12
+R1798,C14559,P1019,5,"It is okay, nothing special",2026-01-08
+R1799,C14561,P1075,4,Great texture and absorbs quickly,2025-11-08
+R1800,C14568,P1046,4,Visible glow in two weeks,2024-11-13
+R1801,C14570,P1056,3,,11-10-2025
+R1802,C14572,P1040,5,,2026-03-22
+R1803,C14575,P1043,2,,2025-07-31
+R1804,C14576,P1056,4,Great texture and absorbs quickly,26-09-2025
+R1805,C14576,P1040,5,Will definitely repurchase,2025-12-15
+R1806,C14579,P1023,4,"Loved it, skin feels soft and hydrated",2025-06-11
+R1807,C14580,P1077,3,Decent for the price,12-07-2025
+R1808,C14583,P1029,5,Great texture and absorbs quickly,2026-01-26
+R1809,C14586,P1028,3,Decent for the price,2025-08-21
+R1810,C14593,P1018,2,"Too sticky, not for my skin",2024-09-05
+R1811,C14594,P1082,1,Packaging was leaking,2024-10-30
+R1812,C14594,P1032,1,Caused redness and itching,2025-01-23
+R1813,C14603,P1055,4,Visible glow in two weeks,2025-08-23
+R1814,C14609,P1040,5,Great texture and absorbs quickly,2025-06-14
+R1815,C14609,P1029,4,Visible glow in two weeks,2026-01-02
+R1816,C14609,P1060,5,Great texture and absorbs quickly,2026-02-01
+R1817,C14614,P1053,3,,17-02-2026
+R1818,C14614,P1047,4,Great texture and absorbs quickly,28-09-2026
+R1819,C14616,P1038,2,,2025-07-29
+R1820,C14620,P1063,4,Broke me out after a few days,2025-10-22
+R1821,C14621,P1031,5,Great texture and absorbs quickly,08-09-2026
+R1822,C14621,P1049,4,"Loved it, skin feels soft and hydrated",2026-09-30
+R1823,C14628,P1091,5,Great texture and absorbs quickly,2026-06-17
+R1824,C14629,P1040,5,"Loved it, skin feels soft and hydrated",2026-05-05
+R1825,C14638,P1053,5,"Loved it, skin feels soft and hydrated",2024-12-12
+R1826,C14638,P1074,4,"Lovely finish, lasts all day",16-12-2024
+R1827,C14640,P1004,4,"Gentle on my skin, no irritation",2025-01-16
+R1828,C14644,P1035,1,Broke me out after a few days,2025-01-12
+R1829,C14645,P1019,5,,2025-09-22
+R1830,C14645,P1011,5,Great texture and absorbs quickly,2026-07-02
+R1831,C14653,P1073,5,,18-08-2025
+R1832,C14657,P1054,4,Visible glow in two weeks,2026-07-08
+R1833,C14657,P1067,4,Will definitely repurchase,2026-08-25
+R1834,C14660,P1006,3,Decent for the price,2026-03-04
+R1835,C14669,P1003,2,Caused redness and itching,28-07-2026
+R1836,C14680,P1077,4,Fragrance is a bit strong but works,2024-03-23
+R1837,C14680,P1077,4,,2026-05-09
+R1838,C14680,P1016,0,Great texture and absorbs quickly,2026-08-29
+R1839,C14680,P1016,5,"Lovely finish, lasts all day",2026-09-30
+R1840,C14686,P1023,3,Fragrance is a bit strong but works,2025-10-07
+R1841,C14689,P1048,3,"It is okay, nothing special",2025-10-03
+R1842,C14695,P1024,2,,2026-03-31
+R1843,C14698,P1010,2,"Too sticky, not for my skin",2026-04-01
+R1844,C14698,P1104,4,Great texture and absorbs quickly,2026-09-06
+R1845,C14700,P1046,2,Did not see any results,04-11-2024
+R1846,C14701,P1011,3,"It is okay, nothing special",2025-11-15
+R1847,C14701,P1011,4,Great texture and absorbs quickly,21-02-2026
+R1848,C14707,P1003,4,"Loved it, skin feels soft and hydrated",2024-11-15
+R1849,C14707,P1018,3,"It is okay, nothing special",2024-10-26
+R1850,C14710,P1011,3,Fragrance is a bit strong but works,2024-08-26
+R1851,C14710,P1016,3,Will definitely repurchase,2024-09-01
+R1852,C14710,P1101,4,Decent for the price,2025-10-02
+R1853,C14718,P1004,3,"It is okay, nothing special",2025-07-28
+R1854,C14724,P1028,5,"Gentle on my skin, no irritation",2025-05-13
+R1855,C14728,P1015,4,Great texture and absorbs quickly,2026-03-14
+R1856,C14736,P1103,4,Will definitely repurchase,03-01-2026
+R1857,C14736,P1029,4,"Gentle on my skin, no irritation",2026-04-15
+R1858,C14739,P1016,4,Visible glow in two weeks,2024-07-17
+R1859,C14741,P1101,4,"Loved it, skin feels soft and hydrated",2024-12-04
+R1860,C14743,P1047,5,Great texture and absorbs quickly,2025-10-27
+R1861,C14744,P1016,4,Will definitely repurchase,2024-07-22
+R1862,C14744,P1033,4,,2025-11-27
+R1863,C14750,P1005,5,"Gentle on my skin, no irritation",12-07-2025
+R1864,C14751,P1055,5,Will definitely repurchase,2024-03-02
+R1865,C14752,P1004,4,"Gentle on my skin, no irritation",2024-11-14
+R1866,C14753,P1056,3,Fragrance is a bit strong but works,20-05-2026
+R1867,C14754,P1014,4,"Loved it, skin feels soft and hydrated",2026-02-08
+R1868,C14756,P1100,4,Visible glow in two weeks,2024-07-28
+R1869,C14758,P1052,4,Visible glow in two weeks,13-09-2024
+R1870,C14759,P1018,5,"Loved it, skin feels soft and hydrated",2025-01-07
+R1871,C14770,P1044,3,Decent for the price,2026-02-24
+R1872,C14770,P1056,5,Visible glow in two weeks,2026-05-18
+R1873,C14771,P1051,4,"Gentle on my skin, no irritation",2026-05-28
+R1874,C14772,P1028,2,Broke me out after a few days,2025-06-25
+R1875,C14783,P1029,4,"Loved it, skin feels soft and hydrated",2026-09-05
+R1876,C14787,P1059,3,Fragrance is a bit strong but works,2025-01-24
+R1877,C14790,P1002,4,Visible glow in two weeks,2026-02-27
+R1878,C14790,P1055,4,"Loved it, skin feels soft and hydrated",2026-05-09
+R1879,C14795,P1057,4,Great texture and absorbs quickly,20-10-2025
+R1880,C14796,P1050,3,"Too sticky, not for my skin",2026-06-07
+R1881,C14797,P1028,4,"Lovely finish, lasts all day",2026-08-04
+R1882,C14799,P1031,3,Fragrance is a bit strong but works,2026-05-27
+R1883,C14800,P1050,4,Visible glow in two weeks,2026-04-01
+R1884,C14801,P1016,5,Will definitely repurchase,2025-11-15
+R1885,C14803,P1087,5,"Loved it, skin feels soft and hydrated",2024-12-06
+R1886,C14806,P1048,3,Decent for the price,28-03-2025
+R1887,C14806,P1072,4,"Loved it, skin feels soft and hydrated",2025-04-28
+R1888,C14806,P1032,3,,2026-04-18
+R1889,C14808,P1040,4,,2026-01-26
+R1890,C14808,P1003,4,,2026-05-13
+R1891,C14809,P1100,4,Visible glow in two weeks,2026-04-09
+R1892,C14813,P1041,3,Decent for the price,04-11-2025
+R1893,C14813,P1062,4,"Lovely finish, lasts all day",2025-10-13
+R1894,C14818,P1103,4,,2024-07-28
+R1895,C14821,P1055,5,Fragrance is a bit strong but works,2026-05-19
+R1896,C14823,P1033,4,Caused redness and itching,17-03-2026
+R1897,C14824,P1049,3,"It is okay, nothing special",2025-07-10
+R1898,C14824,P1003,5,Great texture and absorbs quickly,2026-04-09
+R1899,C14824,P1004,5,"Too sticky, not for my skin",2026-08-11
+R1900,C14835,P1009,5,Will definitely repurchase,2026-01-31
+R1901,C14843,P1093,3,Decent for the price,2026-05-23
+R1902,C14844,P1015,2,Packaging was leaking,2026-08-16
+R1903,C14845,P1018,4,Caused redness and itching,2026-08-13
+R1904,C14852,P1064,4,,2025-12-17
+R1905,C14856,P1048,4,Visible glow in two weeks,2026-07-06
+R1906,C14861,P1009,4,,2026-06-28
+R1907,C14862,P1049,3,Decent for the price,2025-06-23
+R1908,C14862,P1047,5,"Lovely finish, lasts all day",2025-06-08
+R1909,C14863,P1018,3,Fragrance is a bit strong but works,22-05-2025
+R1910,C14865,P1037,3,Decent for the price,2025-11-16
+R1911,C14865,P1072,4,Fragrance is a bit strong but works,2025-12-31
+R1912,C14871,P1070,5,"Lovely finish, lasts all day",2024-05-19
+R1913,C14873,P1010,2,Did not see any results,2025-06-27
+R1914,C14876,P1040,4,Visible glow in two weeks,2026-07-28
+R1915,C14880,P1082,4,"Lovely finish, lasts all day",2024-05-27
+R1916,C14880,P1043,2,Broke me out after a few days,2024-04-25
+R1917,C14881,P1008,2,Did not see any results,2026-03-03
+R1918,C14883,P1040,3,Fragrance is a bit strong but works,2026-04-12
+R1919,C14883,P1054,4,Visible glow in two weeks,2026-09-24
+R1920,C14883,P1010,2,Did not see any results,2026-09-12
+R1921,C14886,P1042,3,Decent for the price,30-12-2025
+R1922,C14887,P1003,4,"Gentle on my skin, no irritation",2025-05-25
+R1923,C14887,P1082,4,,16-01-2026
+R1924,C14889,P1090,4,Visible glow in two weeks,2025-09-07
+R1925,C14890,P1016,3,"It is okay, nothing special",2024-05-10
+R1926,C14890,P1011,4,Visible glow in two weeks,13-05-2024
+R1927,C14891,P1057,4,Will definitely repurchase,2025-12-01
+R1928,C14891,P1082,5,Fragrance is a bit strong but works,2025-11-27
+R1929,C14892,P1017,4,,2026-02-04
+R1930,C14894,P1056,5,Great texture and absorbs quickly,30-01-2024
+R1931,C14895,P1006,5,"Loved it, skin feels soft and hydrated",2026-06-09
+R1932,C14897,P1056,4,"Gentle on my skin, no irritation",2026-01-08
+R1933,C14907,P1003,5,Decent for the price,2025-01-26
+R1934,C14907,P1011,5,Great texture and absorbs quickly,2025-09-12
+R1935,C14908,P1047,3,,2025-12-06
+R1936,C14910,P1014,3,Fragrance is a bit strong but works,12-04-2025
+R1937,C14916,P1056,4,Will definitely repurchase,03-07-2026
+R1938,C14919,P1068,4,"Lovely finish, lasts all day",2026-02-27
+R1939,C14923,P1075,4,Visible glow in two weeks,2025-04-14
+R1940,C14924,P1002,2,Did not see any results,2024-10-04
+R1941,C14925,P1040,5,Fragrance is a bit strong but works,2026-09-11
+R1942,C14928,P1004,4,"Loved it, skin feels soft and hydrated",2024-06-02
+R1943,C14930,P1011,3,"It is okay, nothing special",2026-06-19
+R1944,C14941,P1082,4,"It is okay, nothing special",2026-01-31
+R1945,C14941,P1019,4,,22-03-2026
+R1946,C14942,P1053,5,"Too sticky, not for my skin",2024-03-29
+R1947,C14942,P1011,3,Decent for the price,01-06-2024
+R1948,C14942,P1011,4,Great texture and absorbs quickly,2024-10-06
+R1949,C14949,P1040,3,Decent for the price,24-01-2026
+R1950,C14957,P1067,2,"Too sticky, not for my skin",2025-05-10
+R1951,C14962,P1050,4,"Loved it, skin feels soft and hydrated",2025-07-19
+R1952,C14977,P1009,3,"It is okay, nothing special",2026-04-23
+R1953,C14980,P1039,4,,2025-08-13
+R1954,C14989,P1016,5,Great texture and absorbs quickly,28-06-2025
+R1955,C14992,P1095,5,,2025-05-07
+R1956,C14992,P1050,5,"Loved it, skin feels soft and hydrated",2025-05-30
+R1957,C14992,P1050,4,Will definitely repurchase,2025-06-20
+R1958,C14992,P1095,5,Great texture and absorbs quickly,21-06-2025
+R1959,C14994,P1051,4,Great texture and absorbs quickly,2024-09-11
+R1960,C14997,P1016,4,,2024-06-20
+R1961,C15000,P1043,4,"Lovely finish, lasts all day",2026-05-07
+R1962,C15004,P1018,2,,2025-03-07
+R1963,C15008,P1050,4,Visible glow in two weeks,14-07-2026
+R1964,C15015,P1078,4,Visible glow in two weeks,2026-05-25
+R1965,C15020,P1090,4,Great texture and absorbs quickly,2024-08-23
+R1966,C15022,P1056,4,Great texture and absorbs quickly,2026-09-30
+R1967,C15023,P1018,3,"It is okay, nothing special",2025-12-23
+R1968,C15026,P1040,2,Great texture and absorbs quickly,21-02-2026
+R1969,C15031,P1003,4,Great texture and absorbs quickly,2025-01-19
+R1970,C15037,P1076,5,Great texture and absorbs quickly,2025-12-22
+R1971,C15040,P1036,3,,2025-10-11
+R1972,C15042,P1103,4,"Loved it, skin feels soft and hydrated",2024-07-03
+R1973,C15042,P1016,5,Great texture and absorbs quickly,2025-02-06
+R1974,C15043,P1064,4,Fragrance is a bit strong but works,2025-05-19
+R1975,C15049,P1048,3,,2026-02-09
+R1976,C15055,P1098,4,Visible glow in two weeks,2026-03-23
+R1977,C15056,P1074,5,Visible glow in two weeks,14-03-2026
+R1978,C15059,P1012,5,Great texture and absorbs quickly,2024-10-29
+R1979,C15059,P1028,3,,2026-04-18
+R1980,C15063,P1060,4,"Gentle on my skin, no irritation",2026-02-16
+R1981,C15066,P1014,4,"Lovely finish, lasts all day",2026-03-05
+R1982,C15073,P1011,4,Great texture and absorbs quickly,2024-04-25
+R1983,C15081,P1001,4,"Loved it, skin feels soft and hydrated",2024-06-13
+R1984,C15083,P1009,4,"Lovely finish, lasts all day",2025-03-31
+R1985,C15085,P1040,3,"It is okay, nothing special",2025-12-24
+R1986,C15086,P1026,3,"It is okay, nothing special",25-08-2025
+R1987,C15087,P1017,0,Visible glow in two weeks,2026-07-29
+R1988,C15092,P1055,3,"It is okay, nothing special",2025-01-19
+R1989,C15095,P1010,0,Did not see any results,2025-09-28
+R1990,C15097,P1081,4,"Loved it, skin feels soft and hydrated",07-09-2025
+R1991,C15102,P1042,3,"It is okay, nothing special",2026-03-21
+R1992,C15102,P1040,4,,2026-05-13
+R1993,C15111,P1013,4,"It is okay, nothing special",2026-05-10
+R1994,C15114,P1035,3,Fragrance is a bit strong but works,2025-06-30
+R1995,C15115,P1014,5,"Gentle on my skin, no irritation",2026-05-19
+R1996,C15117,P1103,4,"Loved it, skin feels soft and hydrated",2025-10-03
+R1997,C15123,P1003,3,Decent for the price,28-10-2025
+R1998,C15123,P1036,4,"Gentle on my skin, no irritation",2025-10-13
+R1999,C15123,P1008,4,Great texture and absorbs quickly,2026-08-23
+R2000,C15127,P1050,2,Did not see any results,2026-09-04
+R2001,C15130,P1021,3,,2025-01-26
+R2002,C15133,P1082,4,"Lovely finish, lasts all day",2025-06-07
+R2003,C15133,P1033,4,Visible glow in two weeks,2026-09-16
+R2004,C15135,P1058,3,"It is okay, nothing special",19-09-2025
+R2005,C15136,P1049,5,Great texture and absorbs quickly,19-12-2024
+R2006,C15137,P1049,3,Fragrance is a bit strong but works,2025-06-07
+R2007,C15138,P1048,4,Visible glow in two weeks,2026-01-04
+R2008,C15140,P1097,5,Great texture and absorbs quickly,11-05-2026
+R2009,C15144,P1105,5,"Lovely finish, lasts all day",2025-06-15
+R2010,C15150,P1018,2,Packaging was leaking,2024-09-10
+R2011,C15151,P1059,5,,2026-01-02
+R2012,C15163,P1041,4,Will definitely repurchase,2026-01-21
+R2013,C15167,P1010,3,,2025-12-08
+R2014,C15171,P1066,5,"Loved it, skin feels soft and hydrated",2026-09-30
+R2015,C15172,P1045,5,"Lovely finish, lasts all day",2026-04-29
+R2016,C15179,P1076,2,Packaging was leaking,2025-08-19
+R2017,C15183,P1029,5,"Loved it, skin feels soft and hydrated",2026-07-24
+R2018,C15188,P1013,2,Broke me out after a few days,2025-11-27
+R2019,C15190,P1047,5,"Gentle on my skin, no irritation",2026-05-22
+R2020,C15191,P1014,5,Will definitely repurchase,30-08-2025
+R2021,C15192,P1003,3,"It is okay, nothing special",03-04-2024
+R2022,C15198,P1040,4,"Loved it, skin feels soft and hydrated",2026-05-12
+R2023,C15204,P1001,3,Fragrance is a bit strong but works,2025-08-18
+R2024,C15204,P1049,4,"Lovely finish, lasts all day",2025-07-29
+R2025,C15210,P1048,2,Visible glow in two weeks,23-04-2025
+R2026,C15213,P1035,4,"Gentle on my skin, no irritation",2026-07-23
+R2027,C15214,P1060,4,"Loved it, skin feels soft and hydrated",2025-05-17
+R2028,C15215,P1105,4,Will definitely repurchase,2026-02-11
+R2029,C15217,P1043,5,Visible glow in two weeks,2025-05-11
+R2030,C15227,P1012,4,,2026-06-02
+R2031,C15233,P1003,3,"It is okay, nothing special",2026-03-25
+R2032,C15234,P1038,4,"Gentle on my skin, no irritation",30-01-2025
+R2033,C15234,P1002,4,"Loved it, skin feels soft and hydrated",2025-02-08
+R2034,C15238,P1051,4,"Lovely finish, lasts all day",2025-11-22
+R2035,C15242,P1050,3,Decent for the price,2026-05-23
+R2036,C15248,P1105,3,"It is okay, nothing special",2024-09-15
+R2037,C15250,P1037,4,"Gentle on my skin, no irritation",2025-07-31
+R2038,C15252,P1048,3,Fragrance is a bit strong but works,2024-03-02
+R2039,C15259,P1011,3,"It is okay, nothing special",2026-09-30
+R2040,C15263,P1068,3,Fragrance is a bit strong but works,2025-03-17
+R2041,C15265,P1098,2,Packaging was leaking,2026-04-09
+R2042,C15265,P1021,4,"Gentle on my skin, no irritation",2026-04-09
+R2043,C15266,P1058,3,Fragrance is a bit strong but works,20-04-2026
+R2044,C15266,P1103,2,Broke me out after a few days,14-04-2026
+R2045,C15268,P1074,5,Great texture and absorbs quickly,2026-02-10
+R2046,C15268,P1063,3,Fragrance is a bit strong but works,2026-01-08
+R2047,C15268,P1082,4,"Lovely finish, lasts all day",2026-01-07
+R2048,C15273,P1004,3,"It is okay, nothing special",2025-03-15
+R2049,C15275,P1053,4,,2025-10-28
+R2050,C15275,P1005,5,"Loved it, skin feels soft and hydrated",2026-01-15
+R2051,C15276,P1085,2,Caused redness and itching,28-06-2025
+R2052,C15277,P1001,4,"Lovely finish, lasts all day",2024-06-23
+R2053,C15287,P1051,4,"Lovely finish, lasts all day",08-07-2025
+R2054,C15288,P1003,4,"Loved it, skin feels soft and hydrated",11-11-2025
+R2055,C15299,P1053,5,Visible glow in two weeks,2025-11-23
+R2056,C15303,P1080,4,,2025-10-23
+R2057,C15303,P1080,4,Will definitely repurchase,2025-12-24
+R2058,C15304,P1080,4,,2026-09-30
+R2059,C15305,P1005,4,"Gentle on my skin, no irritation",2025-01-16
+R2060,C15308,P1004,5,Great texture and absorbs quickly,2025-11-11
+R2061,C15308,P1099,4,"Lovely finish, lasts all day",2026-08-10
+R2062,C15309,P1047,5,"Loved it, skin feels soft and hydrated",2025-03-07
+R2063,C15316,P1075,5,"Loved it, skin feels soft and hydrated",10-04-2026
+R2064,C15319,P1090,5,"Gentle on my skin, no irritation",2025-08-05
+R2065,C15320,P1053,4,"Lovely finish, lasts all day",2024-12-10
+R2066,C15321,P1052,4,"Gentle on my skin, no irritation",2025-01-17
+R2067,C15321,P1043,5,"Loved it, skin feels soft and hydrated",2025-04-11
+R2068,C15322,P1052,4,"Gentle on my skin, no irritation",2025-07-24
+R2069,C15327,P1087,4,Will definitely repurchase,2024-12-16
+R2070,C15330,P1056,4,Great texture and absorbs quickly,2026-09-09
+R2071,C15336,P1054,3,,2026-09-23
+R2072,C15340,P1045,1,"Too sticky, not for my skin",2026-04-28
+R2073,C15341,P1047,4,Great texture and absorbs quickly,2026-08-29
+R2074,C15343,P1033,3,Decent for the price,2025-09-09
+R2075,C15344,P1029,3,"It is okay, nothing special",2026-09-30
+R2076,C15346,P1023,5,Great texture and absorbs quickly,2025-02-14
+R2077,C15347,P1045,0,Did not see any results,2026-06-05
+R2078,C15354,P1030,1,"Too sticky, not for my skin",2024-11-01
+R2079,C15368,P1040,4,Will definitely repurchase,22-04-2026
+R2080,C15369,P1081,5,Visible glow in two weeks,2026-04-21
+R2081,C15369,P1081,4,,2026-08-04
+R2082,C15373,P1023,5,"Loved it, skin feels soft and hydrated",21-03-2026
+R2083,C15374,P1079,4,,21-06-2025
+R2084,C15374,P1043,3,,30-11-2025
+R2085,C15378,P1041,3,,10-04-2026
+R2086,C15378,P1040,3,Decent for the price,2026-06-08
+R2087,C15382,P1016,3,Decent for the price,14-11-2024
+R2088,C15385,P1033,5,,2025-12-28
+R2089,C15395,P1055,5,"Loved it, skin feels soft and hydrated",2024-11-09
+R2090,C15396,P1052,4,"Too sticky, not for my skin",04-10-2025
+R2091,C15396,P1091,4,"Lovely finish, lasts all day",2026-02-11
+R2092,C15406,P1001,3,"It is okay, nothing special",2026-07-22
+R2093,C15412,P1039,2,Broke me out after a few days,2025-02-25
+R2094,C15412,P1046,2,Broke me out after a few days,2025-02-16
+R2095,C15417,P1011,5,Will definitely repurchase,2025-06-10
+R2096,C15419,P1035,3,Fragrance is a bit strong but works,2024-05-07
+R2097,C15420,P1048,5,"Loved it, skin feels soft and hydrated",15-02-2026
+R2098,C15429,P1011,4,Will definitely repurchase,2026-04-27
+R2099,C15430,P1005,4,Great texture and absorbs quickly,2025-11-06
+R2100,C15430,P1001,3,,2026-05-08
+R2101,C15432,P1002,2,Packaging was leaking,2025-10-01
+R2102,C15438,P1038,3,Fragrance is a bit strong but works,2025-01-28
+R2103,C15438,P1082,4,Decent for the price,2025-05-19
+R2104,C15438,P1014,4,,2025-07-28
+R2105,C15438,P1003,5,,2026-08-12
+R2106,C15439,P1001,3,"It is okay, nothing special",24-08-2026
+R2107,C15440,P1085,3,Fragrance is a bit strong but works,2025-04-27
+R2108,C15441,P1068,2,"Too sticky, not for my skin",2025-04-25
+R2109,C15447,P1058,5,,2026-04-05
+R2110,C15449,P1047,3,,19-02-2025
+R2111,C15449,P1016,2,,2025-06-04
+R2112,C15449,P1023,3,"It is okay, nothing special",2025-06-18
+R2113,C15457,P1078,5,"Lovely finish, lasts all day",2026-04-08
+R2114,C15460,P1027,3,Fragrance is a bit strong but works,2025-12-09
+R2115,C15462,P1089,5,Will definitely repurchase,17-07-2026
+R2116,C15465,P1042,3,Fragrance is a bit strong but works,2025-04-24
+R2117,C15466,P1033,4,"Lovely finish, lasts all day",29-06-2024
+R2118,C15469,P1037,5,"Loved it, skin feels soft and hydrated",2024-10-27
+R2119,C15469,P1009,5,"Gentle on my skin, no irritation",2025-11-02
+R2120,C15469,P1037,3,"It is okay, nothing special",2025-10-27
+R2121,C15469,P1026,2,Caused redness and itching,2026-09-30
+R2122,C15470,P1030,4,Will definitely repurchase,2026-09-30
+R2123,C15472,P1028,4,Visible glow in two weeks,2025-09-19
+R2124,C15478,P1084,3,Fragrance is a bit strong but works,2026-01-15
+R2125,C15480,P1010,5,Will definitely repurchase,07-07-2026
+R2126,C15486,P1042,3,Decent for the price,2026-04-19
+R2127,C15486,P1016,5,Great texture and absorbs quickly,2026-04-20
+R2128,C15503,P1040,3,Decent for the price,2024-05-29
+R2129,C15507,P1075,4,"Loved it, skin feels soft and hydrated",2025-12-28
+R2130,C15508,P1055,3,Decent for the price,2024-06-11
+R2131,C15510,P1060,5,Visible glow in two weeks,2024-08-06
+R2132,C15511,P1081,5,Will definitely repurchase,2026-06-14
+R2133,C15512,P1072,3,Decent for the price,2025-03-28
+R2134,C15513,P1019,4,Visible glow in two weeks,04-05-2025
+R2135,C15516,P1057,4,,2025-10-19
+R2136,C15516,P1049,3,Fragrance is a bit strong but works,2025-11-15
+R2137,C15520,P1070,4,"Lovely finish, lasts all day",07-06-2024
+R2138,C15522,P1010,2,Packaging was leaking,2025-12-19
+R2139,C15522,P1097,5,"Lovely finish, lasts all day",2026-07-05
+R2140,C15527,P1056,4,Great texture and absorbs quickly,2025-01-08
+R2141,C15532,P1103,4,"It is okay, nothing special",2026-06-29
+R2142,C15533,P1009,4,"Lovely finish, lasts all day",2026-06-13
+R2143,C15534,P1016,4,"Gentle on my skin, no irritation",2024-07-15
+R2144,C15535,P1071,5,Great texture and absorbs quickly,2026-06-22
+R2145,C15536,P1097,4,,12-10-2025
+R2146,C15541,P1056,4,Will definitely repurchase,2025-09-10
+R2147,C15548,P1048,3,"Too sticky, not for my skin",2026-04-23
+R2148,C15550,P1009,4,,02-07-2026
+R2149,C15551,P1099,4,Great texture and absorbs quickly,2025-04-12
+R2150,C15557,P1027,5,Will definitely repurchase,2026-07-27
+R2151,C15558,P1020,4,Visible glow in two weeks,2026-07-17
+R2152,C15558,P1020,5,Will definitely repurchase,2026-09-03
+R2153,C15559,P1033,4,"Loved it, skin feels soft and hydrated",2024-09-30
+R2154,C15562,P1040,4,Visible glow in two weeks,2024-11-26
+R2155,C15564,P1089,5,"Loved it, skin feels soft and hydrated",2025-01-05
+R2156,C15564,P1077,4,,2025-08-16
+R2157,C15567,P1070,4,Great texture and absorbs quickly,05-02-2025
+R2158,C15567,P1055,4,,2025-04-26
+R2159,C15569,P1049,5,Will definitely repurchase,2024-08-26
+R2160,C15569,P1049,5,"Loved it, skin feels soft and hydrated",2024-11-28
+R2161,C15573,P1057,5,Will definitely repurchase,03-05-2025
+R2162,C15575,P1029,4,,2026-09-30
+R2163,C15577,P1087,3,Fragrance is a bit strong but works,2025-11-24
+R2164,C15580,P1041,4,Visible glow in two weeks,2025-03-08
+R2165,C15581,P1001,5,Will definitely repurchase,2025-10-23
+R2166,C15583,P1055,5,,2026-09-29
+R2167,C15587,P1019,5,Will definitely repurchase,2025-05-07
+R2168,C15587,P1019,5,,10-06-2025
+R2169,C15587,P1102,4,Great texture and absorbs quickly,2026-02-20
+R2170,C15588,P1023,3,"It is okay, nothing special",04-12-2025
+R2171,C15588,P1043,4,"Gentle on my skin, no irritation",2026-01-13
+R2172,C15590,P1050,3,Fragrance is a bit strong but works,2025-07-04
+R2173,C15593,P1014,4,,2025-09-23
+R2174,C15599,P1041,5,,2024-10-06
+R2175,C15605,P1053,4,,11-07-2026
+R2176,C15605,P1047,3,Fragrance is a bit strong but works,2026-08-03
+R2177,C15607,P1055,4,"Lovely finish, lasts all day",2026-02-01
+R2178,C15609,P1023,5,"Loved it, skin feels soft and hydrated",2025-10-11
+R2179,C15610,P1014,4,,2026-09-30
+R2180,C15611,P1101,4,,19-02-2025
+R2181,C15611,P1052,5,"Gentle on my skin, no irritation",2025-03-09
+R2182,C15611,P1052,4,Great texture and absorbs quickly,2025-06-28
+R2183,C15612,P1087,2,Decent for the price,2025-02-19
+R2184,C15615,P1083,5,Visible glow in two weeks,2025-11-12
+R2185,C15615,P1101,4,"Gentle on my skin, no irritation",2026-03-03
+R2186,C15619,P1005,4,Will definitely repurchase,2026-03-19
+R2187,C15620,P1010,3,Will definitely repurchase,2024-07-02
+R2188,C15624,P1033,3,Decent for the price,13-03-2025
+R2189,C15629,P1065,3,"It is okay, nothing special",2024-12-03
+R2190,C15636,P1081,4,"Gentle on my skin, no irritation",2026-02-03
+R2191,C15639,P1090,4,"Loved it, skin feels soft and hydrated",2026-02-26
+R2192,C15641,P1039,3,Fragrance is a bit strong but works,21-12-2024
+R2193,C15641,P1051,3,"It is okay, nothing special",2025-09-08
+R2194,C15645,P1049,4,"Loved it, skin feels soft and hydrated",2024-11-18
+R2195,C15645,P1053,5,"Gentle on my skin, no irritation",2025-01-02
+R2196,C15647,P1011,4,Will definitely repurchase,2024-05-29
+R2197,C15647,P1076,4,Visible glow in two weeks,2024-11-05
+R2198,C15647,P1100,3,Decent for the price,2025-03-13
+R2199,C15647,P1043,3,"It is okay, nothing special",2025-07-22
+R2200,C15647,P1076,5,"Lovely finish, lasts all day",2025-12-16
+R2201,C15648,P1004,4,Will definitely repurchase,2026-08-26
+R2202,C15650,P1002,5,,2025-10-15
+R2203,C15650,P1059,5,"Gentle on my skin, no irritation",2025-10-11
+R2204,C15655,P1029,5,,2025-11-16
+R2205,C15655,P1102,3,Fragrance is a bit strong but works,2026-01-18
+R2206,C15658,P1056,3,Fragrance is a bit strong but works,02-02-2024
+R2207,C15659,P1093,4,"Lovely finish, lasts all day",07-10-2025
+R2208,C15661,P1001,2,Caused redness and itching,2025-12-04
+R2209,C15662,P1056,3,"It is okay, nothing special",2026-07-19
+R2210,C15665,P1079,3,"It is okay, nothing special",2026-03-11
+R2211,C15672,P1012,3,,2024-09-27
+R2212,C15673,P1104,3,Decent for the price,2025-05-04
+R2213,C15673,P1083,4,"Loved it, skin feels soft and hydrated",2025-05-08
+R2214,C15673,P1056,5,"Gentle on my skin, no irritation",2026-04-01
+R2215,C15676,P1008,4,Will definitely repurchase,2026-01-02
+R2216,C15679,P1021,5,Visible glow in two weeks,2025-05-13
+R2217,C15682,P1049,4,"Lovely finish, lasts all day",2025-11-30
+R2218,C15687,P1025,3,Packaging was leaking,2025-12-07
+R2219,C15687,P1011,4,"Lovely finish, lasts all day",2026-01-16
+R2220,C15688,P1033,3,"Loved it, skin feels soft and hydrated",2025-11-12
+R2221,C15688,P1090,4,"Gentle on my skin, no irritation",19-06-2026
+R2222,C15691,P1053,4,,2025-02-11
+R2223,C15692,P1047,4,Great texture and absorbs quickly,2026-04-06
+R2224,C15700,P1057,5,"Loved it, skin feels soft and hydrated",18-01-2026
+R2225,C15702,P1014,4,Will definitely repurchase,2025-02-26
+R2226,C15705,P1016,5,"Loved it, skin feels soft and hydrated",2026-09-30
+R2227,C15710,P1056,4,Visible glow in two weeks,2024-07-15
+R2228,C15712,P1057,5,"Loved it, skin feels soft and hydrated",17-01-2025
+R2229,C15717,P1090,4,"Lovely finish, lasts all day",2024-07-27
+R2230,C15721,P1001,4,"Lovely finish, lasts all day",2026-04-18
+R2231,C15725,P1052,3,Decent for the price,2024-06-19
+R2232,C15733,P1030,4,,18-12-2024
+R2233,C15734,P1076,4,"Gentle on my skin, no irritation",2025-09-09
+R2234,C15735,P1029,5,,2024-09-07
+R2235,C15735,P1061,2,,2025-09-29
+R2236,C15739,P1045,4,"Loved it, skin feels soft and hydrated",2026-05-29
+R2237,C15741,P1041,3,,2026-08-03
+R2238,C15753,P1105,4,Great texture and absorbs quickly,2025-08-26
+R2239,C15756,P1068,3,"Gentle on my skin, no irritation",2025-09-16
+R2240,C15757,P1057,5,,2026-01-25
+R2241,C15757,P1004,4,Visible glow in two weeks,05-03-2026
+R2242,C15758,P1104,2,"Too sticky, not for my skin",2025-09-18
+R2243,C15758,P1018,4,"Lovely finish, lasts all day",2025-09-26
+R2244,C15762,P1029,4,Visible glow in two weeks,2025-08-02
+R2245,C15762,P1089,3,,2025-11-09
+R2246,C15771,P1019,4,Will definitely repurchase,2026-09-30
+R2247,C15773,P1010,3,Decent for the price,2024-09-22
+R2248,C15775,P1083,3,Decent for the price,2024-11-27
+R2249,C15779,P1021,4,,2025-07-07
+R2250,C15779,P1021,4,Will definitely repurchase,04-01-2026
+R2251,C15779,P1017,4,Will definitely repurchase,16-07-2026
+R2252,C15779,P1020,5,Will definitely repurchase,2026-06-11
+R2253,C15779,P1020,4,"Gentle on my skin, no irritation",2026-08-27
+R2254,C15787,P1012,2,Broke me out after a few days,2024-08-22
+R2255,C15796,P1101,4,Great texture and absorbs quickly,13-02-2026
+R2256,C15798,P1057,4,Visible glow in two weeks,2026-05-17
+R2257,C15798,P1057,5,,14-07-2026
+R2258,C15801,P1101,5,Will definitely repurchase,2026-05-16
+R2259,C15813,P1101,3,Fragrance is a bit strong but works,2025-06-22
+R2260,C15816,P1051,4,"Lovely finish, lasts all day",2025-11-01
+R2261,C15819,P1011,2,Broke me out after a few days,2024-11-19
+R2262,C15819,P1005,5,"Loved it, skin feels soft and hydrated",2025-03-29
+R2263,C15825,P1028,5,,2026-01-03
+R2264,C15828,P1053,3,Decent for the price,2025-01-13
+R2265,C15832,P1103,5,,2024-09-03
+R2266,C15835,P1004,5,"Lovely finish, lasts all day",31-03-2026
+R2267,C15843,P1011,4,"Lovely finish, lasts all day",2024-10-25
+R2268,C15845,P1047,4,Visible glow in two weeks,15-07-2026
+R2269,C15849,P1056,4,Will definitely repurchase,2025-02-13
+R2270,C15849,P1102,4,Decent for the price,2025-07-22
+R2271,C15849,P1056,5,"Lovely finish, lasts all day",2026-08-16
+R2272,C15853,P1041,4,"Loved it, skin feels soft and hydrated",2026-02-15
+R2273,C15857,P1010,5,"Loved it, skin feels soft and hydrated",2025-11-24
+R2274,C15860,P1101,5,,2024-12-21
+R2275,C15866,P1019,3,Fragrance is a bit strong but works,2026-05-16
+R2276,C15882,P1087,3,"It is okay, nothing special",26-08-2026
+R2277,C15891,P1040,5,"Lovely finish, lasts all day",2024-09-28
+R2278,C15891,P1053,5,Will definitely repurchase,2024-12-30
+R2279,C15892,P1049,3,Decent for the price,2026-03-11
+R2280,C15893,P1008,3,,2024-12-26
+R2281,C15900,P1008,2,,2026-01-24
+R2282,C15902,P1010,5,Visible glow in two weeks,30-09-2026
+R2283,C15906,P1049,2,"Too sticky, not for my skin",2026-03-04
+R2284,C15913,P1049,4,Great texture and absorbs quickly,2026-08-22
+R2285,C15916,P1048,2,Packaging was leaking,2025-08-02
+R2286,C15917,P1001,4,Great texture and absorbs quickly,2026-06-26
+R2287,C15920,P1009,5,Will definitely repurchase,2026-07-09
+R2288,C15927,P1047,4,Great texture and absorbs quickly,2025-11-16
+R2289,C15928,P1021,3,Decent for the price,21-08-2025
+R2290,C15928,P1016,4,"Gentle on my skin, no irritation",2025-08-07
+R2291,C15930,P1103,4,"Lovely finish, lasts all day",2025-10-02
+R2292,C15933,P1001,3,,2026-09-30
+R2293,C15934,P1016,4,"Gentle on my skin, no irritation",2024-12-12
+R2294,C15934,P1021,5,Will definitely repurchase,2024-12-16
+R2295,C15934,P1002,2,Caused redness and itching,07-06-2025
+R2296,C15939,P1032,3,"It is okay, nothing special",2026-07-20
+R2297,C15940,P1049,5,Visible glow in two weeks,2025-05-13
+R2298,C15943,P1080,5,Will definitely repurchase,2025-10-08
+R2299,C15945,P1004,4,"Gentle on my skin, no irritation",2025-07-03
+R2300,C15947,P1014,3,Fragrance is a bit strong but works,2025-06-28
+R2301,C15948,P1049,4,Will definitely repurchase,2025-07-03
+R2302,C15962,P1062,5,,2026-05-15
+R2303,C15966,P1011,3,Fragrance is a bit strong but works,2025-09-03
+R2304,C15971,P1004,5,"Loved it, skin feels soft and hydrated",2025-05-18
+R2305,C15972,P1032,2,"Too sticky, not for my skin",2025-12-08
+R2306,C15972,P1032,2,,2026-01-07
+R2307,C15977,P1057,4,,2026-01-12
+R2308,C15979,P1011,4,,2025-04-08
+R2309,C15980,P1051,2,Broke me out after a few days,2025-02-20
+R2310,C15985,P1088,3,Decent for the price,23-08-2024
+R2311,C15987,P1087,4,Visible glow in two weeks,2026-07-01
+R2312,C15990,P1053,4,Did not see any results,02-10-2025
+R2313,C15990,P1014,2,Broke me out after a few days,30-08-2025
+R2314,C15995,P1004,4,"Loved it, skin feels soft and hydrated",2026-03-29
+R2315,C15996,P1053,5,"Gentle on my skin, no irritation",2025-07-11
+R2316,C15996,P1053,5,"Loved it, skin feels soft and hydrated",2025-11-06
+R2317,C16005,P1016,5,Great texture and absorbs quickly,2025-06-10
+R2318,C16005,P1016,4,Visible glow in two weeks,2025-07-03
+R2319,C16010,P1055,3,"It is okay, nothing special",2025-10-09
+R2320,C16010,P1056,4,,17-11-2025
+R2321,C16013,P1045,5,Visible glow in two weeks,2025-11-23
+R2322,C16013,P1049,4,,14-01-2026
+R2323,C16015,P1021,5,"Lovely finish, lasts all day",2025-05-02
+R2324,C16022,P1009,4,Will definitely repurchase,24-07-2026
+R2325,C16025,P1038,4,Visible glow in two weeks,10-11-2025
+R2326,C16025,P1056,3,Decent for the price,2025-11-21
+R2327,C16025,P1038,3,Fragrance is a bit strong but works,2026-06-03
+R2328,C16027,P1021,4,Visible glow in two weeks,2025-09-06
+R2329,C16027,P1028,0,"Gentle on my skin, no irritation",2026-02-27
+R2330,C16027,P1028,4,Decent for the price,27-03-2026
+R2331,C16028,P1067,5,Visible glow in two weeks,2026-05-01
+R2332,C16028,P1027,3,Fragrance is a bit strong but works,2026-05-13
+R2333,C16031,P1051,3,"It is okay, nothing special",2026-01-06
+R2334,C16040,P1095,3,Decent for the price,2024-10-02
+R2335,C16041,P1040,4,Great texture and absorbs quickly,2026-09-20
+R2336,C16042,P1004,5,,2024-01-31
+R2337,C16046,P1097,4,Visible glow in two weeks,17-09-2026
+R2338,C16049,P1079,4,"Lovely finish, lasts all day",2025-10-02
+R2339,C16049,P1079,4,"Loved it, skin feels soft and hydrated",2026-02-26
+R2340,C16049,P1014,5,Visible glow in two weeks,06-07-2026
+R2341,C16049,P1028,4,"Lovely finish, lasts all day",2026-08-26
+R2342,C16055,P1032,1,Packaging was leaking,2026-01-17
+R2343,C16058,P1040,3,,30-09-2026
+R2344,C16060,P1038,3,Decent for the price,2025-10-27
+R2345,C16063,P1004,4,"Gentle on my skin, no irritation",2025-05-19
+R2346,C16063,P1010,2,,2026-01-06
+R2347,C16069,P1029,5,"Gentle on my skin, no irritation",2024-03-06
+R2348,C16072,P1010,2,"Too sticky, not for my skin",2025-11-07
+R2349,C16077,P1050,3,Fragrance is a bit strong but works,2024-08-30
+R2350,C16090,P1055,5,,2025-04-09
+R2351,C16090,P1065,4,"Loved it, skin feels soft and hydrated",11-11-2025
+R2352,C16095,P1094,4,Did not see any results,2024-02-12
+R2353,C16097,P1021,5,Visible glow in two weeks,10-01-2026
+R2354,C16097,P1070,4,"Gentle on my skin, no irritation",2025-12-22
+R2355,C16098,P1049,4,Great texture and absorbs quickly,2024-10-11
+R2356,C16098,P1049,4,"Gentle on my skin, no irritation",2025-01-01
+R2357,C16098,P1011,3,Fragrance is a bit strong but works,2024-12-26
+R2358,C16098,P1011,3,"It is okay, nothing special",07-03-2025
+R2359,C16102,P1003,3,"It is okay, nothing special",2025-03-02
+R2360,C16104,P1067,5,,22-05-2026
+R2361,C16105,P1047,3,,2026-06-10
+R2362,C16107,P1033,5,"Loved it, skin feels soft and hydrated",2026-02-20
+R2363,C16108,P1067,3,"It is okay, nothing special",2026-05-02
+R2364,C16117,P1021,4,Visible glow in two weeks,2025-01-09
+R2365,C16117,P1103,5,"Gentle on my skin, no irritation",2025-07-09
+R2366,C16124,P1027,4,Great texture and absorbs quickly,2026-06-12
+R2367,C16125,P1089,5,,14-08-2025
+R2368,C16130,P1005,1,,2025-07-13
+R2369,C16131,P1010,1,Packaging was leaking,10-08-2024
+R2370,C16141,P1023,5,"Lovely finish, lasts all day",2025-11-28
+R2371,C16142,P1042,1,Broke me out after a few days,2026-03-24
+R2372,C16150,P1047,5,,2025-02-26
+R2373,C16152,P1104,5,Great texture and absorbs quickly,2025-08-26
+R2374,C16159,P1053,4,"Lovely finish, lasts all day",2026-09-30
+R2375,C16168,P1013,3,Decent for the price,10-02-2025
+R2376,C16171,P1040,4,"Lovely finish, lasts all day",27-06-2026
+R2377,C16171,P1046,4,Broke me out after a few days,2026-08-26
+R2378,C16171,P1046,5,Will definitely repurchase,2026-09-23
+R2379,C16174,P1021,4,"Lovely finish, lasts all day",2025-10-23
+R2380,C16179,P1071,5,Will definitely repurchase,2026-04-16
+R2381,C16180,P1003,4,Great texture and absorbs quickly,12-11-2024
+R2382,C16180,P1047,3,,16-07-2026
+R2383,C16183,P1071,4,"Loved it, skin feels soft and hydrated",2025-12-21
+R2384,C16186,P1037,2,Caused redness and itching,2026-01-13
+R2385,C16191,P1047,4,"Loved it, skin feels soft and hydrated",2026-03-28
+R2386,C16193,P1029,5,"Gentle on my skin, no irritation",2025-06-17
+R2387,C16197,P1025,4,"Lovely finish, lasts all day",2025-08-21
+R2388,C16197,P1049,5,Visible glow in two weeks,2025-09-21
+R2389,C16202,P1047,4,"Gentle on my skin, no irritation",2026-01-23
+R2390,C16203,P1033,3,,2026-09-30
+R2391,C16204,P1051,4,"Gentle on my skin, no irritation",2025-08-20
+R2392,C16204,P1050,3,"It is okay, nothing special",10-03-2026
+R2393,C16209,P1016,4,"Loved it, skin feels soft and hydrated",2024-05-27
+R2394,C16209,P1046,3,"It is okay, nothing special",17-05-2024
+R2395,C16209,P1026,3,Fragrance is a bit strong but works,27-06-2024
+R2396,C16210,P1093,5,"It is okay, nothing special",2026-01-17
+R2397,C16215,P1028,3,"It is okay, nothing special",19-06-2025
+R2398,C16217,P1070,3,Fragrance is a bit strong but works,2024-04-10
+R2399,C16220,P1002,3,Fragrance is a bit strong but works,2025-11-11
+R2400,C16225,P1012,1,Caused redness and itching,29-12-2024
+R2401,C16226,P1082,4,,2026-02-19
+R2402,C16228,P1016,3,,2025-08-03
+R2403,C16228,P1049,3,Fragrance is a bit strong but works,2025-11-10
+R2404,C16230,P1041,4,Will definitely repurchase,2025-10-01
+R2405,C16230,P1028,3,Decent for the price,14-12-2025
+R2406,C16231,P1045,3,"It is okay, nothing special",2026-02-06
+R2407,C16234,P1048,3,Decent for the price,2025-10-27
+R2408,C16236,P1062,4,"Gentle on my skin, no irritation",13-10-2025
+R2409,C16236,P1076,4,Visible glow in two weeks,2026-03-20
+R2410,C16242,P1038,2,Caused redness and itching,2024-12-05
+R2411,C16242,P1011,4,Fragrance is a bit strong but works,2024-12-19
+R2412,C16242,P1011,3,Caused redness and itching,2025-07-09
+R2413,C16244,P1009,3,Decent for the price,03-10-2024
+R2414,C16246,P1040,4,"It is okay, nothing special",2024-09-23
+R2415,C16251,P1070,4,,2025-09-07
+R2416,C16251,P1049,4,"Gentle on my skin, no irritation",2026-04-26
+R2417,C16254,P1055,4,"Gentle on my skin, no irritation",2025-11-14
+R2418,C16255,P1086,3,Fragrance is a bit strong but works,2024-12-11
+R2419,C16255,P1089,4,"Loved it, skin feels soft and hydrated",2025-07-08
+R2420,C16257,P1049,5,,2024-08-14
+R2421,C16258,P1019,5,"Gentle on my skin, no irritation",2025-10-04
+R2422,C16258,P1041,2,Broke me out after a few days,2026-04-18
+R2423,C16261,P1028,5,,2026-09-30
+R2424,C16262,P1004,4,"Lovely finish, lasts all day",2026-01-02
+R2425,C16263,P1035,4,Will definitely repurchase,2025-10-24
+R2426,C16265,P1083,3,Fragrance is a bit strong but works,2025-06-30
+R2427,C16265,P1030,3,Decent for the price,2025-07-01
+R2428,C16265,P1047,5,,2025-07-06
+R2429,C16271,P1033,5,Fragrance is a bit strong but works,2025-05-24
+R2430,C16271,P1045,4,"Gentle on my skin, no irritation",27-10-2025
+R2431,C16274,P1093,5,Will definitely repurchase,2024-11-25
+R2432,C16277,P1047,4,Great texture and absorbs quickly,2025-02-09
+R2433,C16277,P1023,4,Great texture and absorbs quickly,2025-02-25
+R2434,C16277,P1047,5,Visible glow in two weeks,2025-03-16
+R2435,C16277,P1100,5,Great texture and absorbs quickly,31-05-2025
+R2436,C16277,P1084,4,Great texture and absorbs quickly,2026-01-09
+R2437,C16278,P1009,3,Fragrance is a bit strong but works,2025-09-12
+R2438,C16278,P1028,5,Visible glow in two weeks,2026-05-14
+R2439,C16287,P1041,2,Did not see any results,2025-12-08
+R2440,C16287,P1102,3,Broke me out after a few days,2025-12-04
+R2441,C16298,P1003,4,,01-12-2025
+R2442,C16300,P1027,4,Will definitely repurchase,2026-06-09
+R2443,C16300,P1020,4,"Gentle on my skin, no irritation",03-05-2026
+R2444,C16301,P1083,4,"Lovely finish, lasts all day",2026-07-10
+R2445,C16301,P1100,5,Visible glow in two weeks,06-07-2026
+R2446,C16302,P1026,5,"Gentle on my skin, no irritation",2025-08-03
+R2447,C16315,P1004,4,,02-09-2024
+R2448,C16315,P1049,4,Visible glow in two weeks,10-12-2024
+R2449,C16323,P1057,5,"Gentle on my skin, no irritation",2024-04-21
+R2450,C16326,P1046,4,"Gentle on my skin, no irritation",02-08-2026
+R2451,C16330,P1102,4,"Loved it, skin feels soft and hydrated",2026-03-07
+R2452,C16335,P1004,4,Great texture and absorbs quickly,10-06-2026
+R2453,C16347,P1079,3,"It is okay, nothing special",2025-03-19
+R2454,C16352,P1079,3,"It is okay, nothing special",2024-12-28
+R2455,C16355,P1049,3,Fragrance is a bit strong but works,26-02-2026
+R2456,C16357,P1050,2,"Too sticky, not for my skin",2025-05-14
+R2457,C16357,P1065,4,"Loved it, skin feels soft and hydrated",2025-12-16
+R2458,C16359,P1105,4,Visible glow in two weeks,2024-12-07
+R2459,C16359,P1004,4,"Loved it, skin feels soft and hydrated",24-11-2025
+R2460,C16360,P1027,4,,2025-12-04
+R2461,C16372,P1041,5,Visible glow in two weeks,2025-03-12
+R2462,C16372,P1028,3,Decent for the price,2025-04-07
+R2463,C16374,P1080,3,Broke me out after a few days,2025-08-19
+R2464,C16377,P1030,5,Fragrance is a bit strong but works,2026-04-19
+R2465,C16387,P1038,3,"It is okay, nothing special",2024-06-13
+R2466,C16389,P1039,4,"Loved it, skin feels soft and hydrated",2025-07-26
+R2467,C16389,P1010,4,Visible glow in two weeks,12-06-2026
+R2468,C16390,P1080,3,Decent for the price,2025-06-21
+R2469,C16390,P1074,4,"Lovely finish, lasts all day",2026-05-22
+R2470,C16391,P1072,4,"Lovely finish, lasts all day",2026-08-03
+R2471,C16393,P1064,3,Fragrance is a bit strong but works,2025-12-05
+R2472,C16396,P1011,4,"Gentle on my skin, no irritation",2025-05-17
+R2473,C16403,P1048,4,,2026-05-02
+R2474,C16403,P1060,4,Visible glow in two weeks,2026-06-20
+R2475,C16405,P1041,4,,2026-05-05
+R2476,C16409,P1047,4,Visible glow in two weeks,2026-05-10
+R2477,C16410,P1080,4,"Lovely finish, lasts all day",2026-02-15
+R2478,C16410,P1046,3,Fragrance is a bit strong but works,2026-06-06
+R2479,C16411,P1076,4,,2026-03-16
+R2480,C16411,P1047,4,"Lovely finish, lasts all day",2026-03-24
+R2481,C16417,P1053,3,,2024-06-18
+R2482,C16419,P1033,4,Visible glow in two weeks,2026-08-07
+R2483,C16420,P1049,4,Will definitely repurchase,2025-05-04
+R2484,C16421,P1016,5,"Lovely finish, lasts all day",2024-10-15
+R2485,C16431,P1012,3,"It is okay, nothing special",2026-04-13
+R2486,C16440,P1040,5,Great texture and absorbs quickly,2024-10-20
+R2487,C16441,P1053,5,Visible glow in two weeks,2024-10-06
+R2488,C16441,P1053,4,Visible glow in two weeks,30-04-2026
+R2489,C16441,P1081,4,Will definitely repurchase,31-05-2026
+R2490,C16445,P1056,3,Decent for the price,2026-08-05
+R2491,C16445,P1027,4,Will definitely repurchase,2026-09-07
+R2492,C16446,P1049,4,Visible glow in two weeks,2025-09-20
+R2493,C16447,P1019,3,Fragrance is a bit strong but works,2025-07-13
+R2494,C16447,P1086,4,,2025-07-25
+R2495,C16451,P1046,3,"It is okay, nothing special",2026-07-04
+R2496,C16452,P1051,1,Caused redness and itching,2024-11-28
+R2497,C16452,P1014,4,"Loved it, skin feels soft and hydrated",2024-12-26
+R2498,C16455,P1070,4,"Lovely finish, lasts all day",2024-10-11
+R2499,C16456,P1026,5,Visible glow in two weeks,20-11-2024
+R2500,C16461,P1031,3,Decent for the price,29-08-2024
+R2501,C16461,P1016,5,Great texture and absorbs quickly,2024-10-21
+R2502,C16465,P1014,4,"Loved it, skin feels soft and hydrated",2025-10-07
+R2503,C16475,P1104,3,Decent for the price,2026-01-29
+R2504,C16477,P1076,4,Visible glow in two weeks,2025-02-07
+R2505,C16477,P1076,5,"Gentle on my skin, no irritation",2025-04-27
+R2506,C16477,P1072,5,"Loved it, skin feels soft and hydrated",2025-07-02
+R2507,C16480,P1016,5,"Gentle on my skin, no irritation",06-05-2024
+R2508,C16480,P1040,4,"Gentle on my skin, no irritation",2024-07-08
+R2509,C16482,P1102,5,"Lovely finish, lasts all day",2025-10-08
+R2510,C16486,P1048,4,,2026-05-12
+R2511,C16489,P1057,4,,2024-11-06
+R2512,C16496,P1026,4,,2026-09-30
+R2513,C16502,P1024,3,Decent for the price,2026-03-17
+R2514,C16513,P1052,4,"Gentle on my skin, no irritation",2025-10-17
+R2515,C16517,P1001,4,"Lovely finish, lasts all day",28-03-2026
+R2516,C16518,P1017,5,,2026-07-02
+R2517,C16526,P1074,4,"Lovely finish, lasts all day",19-09-2025
+R2518,C16526,P1048,5,,2026-09-30
+R2519,C16532,P1082,5,Visible glow in two weeks,2025-05-25
+R2520,C16534,P1099,5,"Loved it, skin feels soft and hydrated",2025-09-01
+R2521,C16536,P1004,4,"Loved it, skin feels soft and hydrated",2024-11-25
+R2522,C16539,P1056,5,Visible glow in two weeks,2026-03-15
+R2523,C16539,P1048,4,Great texture and absorbs quickly,2026-04-16
+R2524,C16541,P1001,3,,2024-05-24
+R2525,C16544,P1010,5,Great texture and absorbs quickly,2025-10-19
+R2526,C16548,P1023,4,"Loved it, skin feels soft and hydrated",2025-10-09
+R2527,C16551,P1003,3,"It is okay, nothing special",14-04-2026
+R2528,C16555,P1049,4,"Loved it, skin feels soft and hydrated",16-09-2025
+R2529,C16555,P1049,2,"Too sticky, not for my skin",2026-01-06
+R2530,C16561,P1012,3,Fragrance is a bit strong but works,2026-06-19
+R2531,C16561,P1057,5,"Gentle on my skin, no irritation",2026-07-01
+R2532,C16563,P1076,5,Will definitely repurchase,2025-09-19
+R2533,C16566,P1103,5,"Lovely finish, lasts all day",02-02-2025
+R2534,C16568,P1008,3,Decent for the price,2024-06-21
+R2535,C16569,P1040,3,,27-07-2025
+R2536,C16589,P1004,4,Visible glow in two weeks,15-05-2026
+R2537,C16592,P1104,4,Visible glow in two weeks,2024-08-30
+R2538,C16592,P1105,3,Fragrance is a bit strong but works,30-11-2024
+R2539,C16592,P1004,4,Great texture and absorbs quickly,2025-07-07
+R2540,C16592,P1048,5,Great texture and absorbs quickly,2025-09-23
+R2541,C16593,P1011,5,"Lovely finish, lasts all day",18-01-2025
+R2542,C16593,P1011,5,Visible glow in two weeks,2025-04-03
+R2543,C16608,P1013,4,"Lovely finish, lasts all day",2025-09-12
+R2544,C16610,P1059,3,Fragrance is a bit strong but works,02-12-2024
+R2545,C16611,P1039,4,Great texture and absorbs quickly,2024-08-24
+R2546,C16612,P1053,3,Will definitely repurchase,2025-04-16
+R2547,C16614,P1012,4,,2025-07-07
+R2548,C16622,P1103,5,Great texture and absorbs quickly,28-04-2026
+R2549,C16624,P1009,2,Broke me out after a few days,2025-03-11
+R2550,C16628,P1034,3,Decent for the price,2026-08-16
+R2551,C16630,P1050,3,Fragrance is a bit strong but works,2025-08-17
+R2552,C16638,P1011,3,Fragrance is a bit strong but works,2026-07-24
+R2553,C16642,P1050,4,Will definitely repurchase,2025-09-25
+R2554,C16653,P1038,1,Caused redness and itching,2025-10-25
+R2555,C16654,P1072,4,"Lovely finish, lasts all day",2025-04-02
+R2556,C16655,P1054,2,,2026-05-19
+R2557,C16657,P1030,3,Decent for the price,2024-10-03
+R2558,C16660,P1071,4,Visible glow in two weeks,2025-06-08
+R2559,C16669,P1038,4,"Loved it, skin feels soft and hydrated",2025-07-14
+R2560,C16671,P1023,4,"Gentle on my skin, no irritation",2025-10-21
+R2561,C16671,P1047,5,"Gentle on my skin, no irritation",2026-03-02
+R2562,C16671,P1014,4,Broke me out after a few days,2026-03-12
+R2563,C16671,P1080,5,Decent for the price,2026-09-06
+R2564,C16674,P1051,3,"Gentle on my skin, no irritation",2026-09-30
+R2565,C16678,P1055,5,Great texture and absorbs quickly,2026-01-21
+R2566,C16678,P1055,4,Great texture and absorbs quickly,20-03-2026
+R2567,C16679,P1044,4,Visible glow in two weeks,28-01-2026
+R2568,C16682,P1075,5,"Lovely finish, lasts all day",2025-09-10
+R2569,C16686,P1010,3,"It is okay, nothing special",2025-11-07
+R2570,C16686,P1048,3,Fragrance is a bit strong but works,2025-10-23
+R2571,C16686,P1042,4,"Gentle on my skin, no irritation",2026-01-30
+R2572,C16686,P1049,4,"Loved it, skin feels soft and hydrated",2026-03-06
+R2573,C16691,P1009,4,"Gentle on my skin, no irritation",2025-01-10
+R2574,C16691,P1014,4,"Gentle on my skin, no irritation",2025-05-13
+R2575,C16698,P1056,4,"Lovely finish, lasts all day",2025-05-21
+R2576,C16698,P1104,5,,2026-01-26
+R2577,C16698,P1050,4,"Lovely finish, lasts all day",28-06-2026
+R2578,C16708,P1047,3,Fragrance is a bit strong but works,02-03-2026
+R2579,C16715,P1056,4,"Loved it, skin feels soft and hydrated",2025-04-01
+R2580,C16716,P1047,5,,14-09-2025
+R2581,C16720,P1009,5,"Loved it, skin feels soft and hydrated",2026-03-23
+R2582,C16721,P1049,2,Caused redness and itching,2024-06-17
+R2583,C16727,P1044,4,"Loved it, skin feels soft and hydrated",2026-07-29
+R2584,C16727,P1044,3,"It is okay, nothing special",2026-09-05
+R2585,C16737,P1096,3,"It is okay, nothing special",2026-04-03
+R2586,C16739,P1047,5,"Gentle on my skin, no irritation",2025-08-10
+R2587,C16739,P1083,4,"Lovely finish, lasts all day",2025-09-06
+R2588,C16740,P1073,3,Decent for the price,2025-08-31
+R2589,C16745,P1003,5,Will definitely repurchase,2024-05-18
+R2590,C16745,P1018,3,Decent for the price,2024-09-18
+R2591,C16746,P1009,3,"It is okay, nothing special",2025-02-18
+R2592,C16748,P1068,3,Decent for the price,2024-12-31
+R2593,C16748,P1038,2,Did not see any results,2026-03-18
+R2594,C16753,P1077,3,"It is okay, nothing special",2025-03-11
+R2595,C16760,P1068,3,Decent for the price,2026-03-25
+R2596,C16760,P1072,4,Great texture and absorbs quickly,2026-03-13
+R2597,C16761,P1100,3,Fragrance is a bit strong but works,2025-11-02
+R2598,C16762,P1055,5,"Loved it, skin feels soft and hydrated",2026-01-20
+R2599,C16764,P1040,4,Will definitely repurchase,2025-02-23
+R2600,C16764,P1023,4,Visible glow in two weeks,04-08-2025
+R2601,C16766,P1049,3,,2026-07-19
+R2602,C16768,P1077,4,,2026-04-02
+R2603,C16768,P1030,3,,2026-07-03
+R2604,C16770,P1029,4,"Lovely finish, lasts all day",2026-03-14
+R2605,C16771,P1099,3,Decent for the price,2026-01-01
+R2606,C16776,P1020,3,Fragrance is a bit strong but works,2026-07-10
+R2607,C16778,P1052,3,Fragrance is a bit strong but works,2025-05-19
+R2608,C16778,P1092,4,"Lovely finish, lasts all day",2025-09-29
+R2609,C16779,P1029,4,"Loved it, skin feels soft and hydrated",2024-03-02
+R2610,C16782,P1079,3,Fragrance is a bit strong but works,2024-07-24
+R2611,C16785,P1043,3,,2024-08-13
+R2612,C16787,P1011,2,,2026-03-26
+R2613,C16788,P1051,1,Did not see any results,2024-04-06
+R2614,C16788,P1049,0,"Lovely finish, lasts all day",2024-05-04
+R2615,C16791,P1097,5,"Gentle on my skin, no irritation",29-08-2025
+R2616,C16791,P1054,5,Great texture and absorbs quickly,2026-01-19
+R2617,C16791,P1054,5,,15-05-2026
+R2618,C16799,P1003,3,Fragrance is a bit strong but works,2024-10-15
+R2619,C16801,P1029,4,"Lovely finish, lasts all day",2025-10-15
+R2620,C16801,P1017,5,Great texture and absorbs quickly,2025-10-14
+R2621,C16802,P1070,5,Great texture and absorbs quickly,2024-03-04
+R2622,C16803,P1031,4,Will definitely repurchase,2025-12-08
+R2623,C16812,P1043,1,"Too sticky, not for my skin",2025-07-20
+R2624,C16814,P1060,3,"It is okay, nothing special",2025-12-06
+R2625,C16821,P1047,5,"Loved it, skin feels soft and hydrated",2026-08-13
+R2626,C16823,P1056,4,Will definitely repurchase,2026-04-24
+R2627,C16825,P1011,4,Visible glow in two weeks,2024-08-25
+R2628,C16830,P1040,4,"Lovely finish, lasts all day",2025-01-20
+R2629,C16831,P1105,4,Will definitely repurchase,2026-07-23
+R2630,C16831,P1048,5,,2026-07-23
+R2631,C16832,P1019,3,Fragrance is a bit strong but works,2026-07-02
+R2632,C16833,P1057,5,Great texture and absorbs quickly,2024-05-03
+R2633,C16835,P1042,3,Decent for the price,2024-05-04
+R2634,C16838,P1052,5,,12-07-2025
+R2635,C16845,P1036,4,Will definitely repurchase,2025-09-10
+R2636,C16846,P1008,4,,2026-02-23
+R2637,C16850,P1029,4,,2026-05-30
+R2638,C16852,P1037,3,Decent for the price,2026-05-11
+R2639,C16853,P1090,4,Will definitely repurchase,2025-05-05
+R2640,C16859,P1043,3,Decent for the price,08-02-2025
+R2641,C16859,P1094,4,Great texture and absorbs quickly,2025-09-27
+R2642,C16862,P1042,4,"Gentle on my skin, no irritation",2025-01-07
+R2643,C16866,P1100,5,Will definitely repurchase,2025-02-23
+R2644,C16866,P1004,5,Will definitely repurchase,2025-05-29
+R2645,C16868,P1081,5,Will definitely repurchase,2026-09-17
+R2646,C16871,P1014,3,,2026-07-22
+R2647,C16875,P1076,4,Great texture and absorbs quickly,2024-11-13
+R2648,C16881,P1010,3,,2026-06-12
+R2649,C16883,P1018,5,"Loved it, skin feels soft and hydrated",2026-01-17
+R2650,C16896,P1049,4,"It is okay, nothing special",2025-01-10
+R2651,C16897,P1057,4,Great texture and absorbs quickly,2025-05-22
+R2652,C16898,P1048,4,"Lovely finish, lasts all day",2026-01-30
+R2653,C16904,P1076,2,"Too sticky, not for my skin",2025-09-03
+R2654,C16904,P1026,5,Visible glow in two weeks,2025-10-02
+R2655,C16904,P1031,2,Packaging was leaking,2026-02-12
+R2656,C16907,P1009,4,"Loved it, skin feels soft and hydrated",2025-12-18
+R2657,C16908,P1053,4,Will definitely repurchase,13-09-2026
+R2658,C16909,P1033,5,"Loved it, skin feels soft and hydrated",2026-06-28
+R2659,C16914,P1079,2,"Too sticky, not for my skin",2026-01-11
+R2660,C16915,P1076,4,Will definitely repurchase,16-12-2025
+R2661,C16915,P1076,3,Fragrance is a bit strong but works,2026-03-26
+R2662,C16926,P1049,5,"Lovely finish, lasts all day",2025-05-28
+R2663,C16926,P1056,5,Visible glow in two weeks,17-06-2026
+R2664,C16926,P1054,4,Great texture and absorbs quickly,2026-09-30
+R2665,C16932,P1009,4,"Gentle on my skin, no irritation",2025-09-24
+R2666,C16934,P1028,3,Decent for the price,2025-10-24
+R2667,C16940,P1033,3,"It is okay, nothing special",2026-08-29
+R2668,C16940,P1005,3,,2026-08-12
+R2669,C16945,P1080,4,"Loved it, skin feels soft and hydrated",2024-11-28
+R2670,C16946,P1092,2,Visible glow in two weeks,2025-01-05
+R2671,C16949,P1019,5,Visible glow in two weeks,2025-02-15
+R2672,C16950,P1046,2,,2024-11-15
+R2673,C16952,P1001,2,Broke me out after a few days,03-02-2025
+R2674,C16955,P1083,4,Great texture and absorbs quickly,2025-10-15
+R2675,C16955,P1063,4,,2025-10-10
+R2676,C16958,P1016,2,Did not see any results,2026-05-04
+R2677,C16962,P1039,4,,03-08-2025
+R2678,C16962,P1062,3,"It is okay, nothing special",20-10-2025
+R2679,C16962,P1029,3,"It is okay, nothing special",2026-03-26
+R2680,C16964,P1003,5,,2026-05-26
+R2681,C16964,P1007,4,"Loved it, skin feels soft and hydrated",16-08-2026
+R2682,C16965,P1047,3,Fragrance is a bit strong but works,2024-09-24
+R2683,C16967,P1004,4,,2025-03-18
+R2684,C16971,P1056,3,"It is okay, nothing special",2025-04-14
+R2685,C16973,P1034,1,Did not see any results,2025-03-07
+R2686,C16977,P1055,5,Visible glow in two weeks,2026-06-29
+R2687,C16979,P1090,4,"Loved it, skin feels soft and hydrated",14-06-2024
+R2688,C16983,P1026,4,Great texture and absorbs quickly,2024-05-17
+R2689,C16983,P1028,4,Visible glow in two weeks,2026-03-08
+R2690,C16984,P1035,3,"It is okay, nothing special",2026-05-25
+R2691,C16984,P1095,3,"It is okay, nothing special",2026-05-02
+R2692,C16984,P1022,3,Fragrance is a bit strong but works,2026-09-15
+R2693,C16986,P1022,4,,30-09-2026
+R2694,C16987,P1016,4,Caused redness and itching,2024-06-03
+R2695,C16989,P1011,4,"Lovely finish, lasts all day",2025-09-17
+R2696,C17000,P1035,5,"Loved it, skin feels soft and hydrated",29-12-2024
+R2697,C17000,P1068,5,"Loved it, skin feels soft and hydrated",2025-04-29
+R2698,C17004,P1014,3,"It is okay, nothing special",2025-08-04
+R2699,C17004,P1004,3,,21-11-2025
+R2700,C17004,P1105,4,Caused redness and itching,2026-09-30
+R2701,C17008,P1002,2,,2025-12-06
+R2702,C17008,P1080,3,Fragrance is a bit strong but works,2026-01-05
+R2703,C17010,P1018,3,Caused redness and itching,2026-01-05
+R2704,C17012,P1057,2,"Gentle on my skin, no irritation",17-07-2025
+R2705,C17013,P1100,5,,2024-06-14
+R2706,C17014,P1086,4,Great texture and absorbs quickly,2026-09-30
+R2707,C17016,P1049,3,Decent for the price,23-05-2024
+R2708,C17018,P1101,5,Will definitely repurchase,2026-03-03
+R2709,C17018,P1068,4,Will definitely repurchase,2026-06-11
+R2710,C17021,P1012,4,Visible glow in two weeks,2024-08-02
+R2711,C17024,P1041,3,"It is okay, nothing special",2026-04-30
+R2712,C17028,P1040,5,"Lovely finish, lasts all day",2026-03-29
+R2713,C17029,P1048,4,Great texture and absorbs quickly,2024-11-04
+R2714,C17029,P1083,4,Great texture and absorbs quickly,2024-10-11
+R2715,C17032,P1044,3,,2025-09-28
+R2716,C17045,P1073,4,"Loved it, skin feels soft and hydrated",2026-01-12
+R2717,C17049,P1057,5,Great texture and absorbs quickly,2026-03-31
+R2718,C17049,P1050,5,"Gentle on my skin, no irritation",27-07-2026
+R2719,C17055,P1041,4,Great texture and absorbs quickly,2026-02-05
+R2720,C17055,P1014,3,Decent for the price,23-01-2026
+R2721,C17059,P1009,4,"Gentle on my skin, no irritation",13-05-2025
+R2722,C17059,P1060,3,,10-07-2025
+R2723,C17059,P1056,4,Will definitely repurchase,2026-03-19
+R2724,C17064,P1024,2,Packaging was leaking,2026-02-25
+R2725,C17076,P1014,3,"It is okay, nothing special",2025-11-30
+R2726,C17077,P1065,4,,2025-12-15
+R2727,C17083,P1015,3,"It is okay, nothing special",2026-05-01
+R2728,C17092,P1057,3,Decent for the price,2024-12-05
+R2729,C17097,P1013,5,Decent for the price,2025-10-01
+R2730,C17098,P1042,4,,23-03-2025
+R2731,C17099,P1073,5,Caused redness and itching,13-01-2026
+R2732,C17099,P1073,4,Great texture and absorbs quickly,2026-03-22
+R2733,C17099,P1020,4,Visible glow in two weeks,2026-04-05
+R2734,C17101,P1046,3,Decent for the price,27-04-2024
+R2735,C17107,P1034,2,,2025-12-21
+R2736,C17107,P1057,3,Decent for the price,2026-05-12
+R2737,C17110,P1038,4,Will definitely repurchase,2025-04-20
+R2738,C17112,P1002,3,"It is okay, nothing special",2026-03-16
+R2739,C17113,P1015,4,,2026-01-24
+R2740,C17114,P1053,3,"It is okay, nothing special",09-08-2025
+R2741,C17114,P1055,5,,26-07-2026
+R2742,C17114,P1021,0,,2026-09-30
+R2743,C17118,P1001,5,"Lovely finish, lasts all day",2024-07-12
+R2744,C17118,P1004,4,Will definitely repurchase,2026-09-06
+R2745,C17121,P1011,2,Did not see any results,2024-09-04
+R2746,C17122,P1101,4,"Loved it, skin feels soft and hydrated",2024-12-31
+R2747,C17124,P1049,4,Will definitely repurchase,2024-08-07
+R2748,C17124,P1047,4,"Loved it, skin feels soft and hydrated",2025-07-24
+R2749,C17124,P1104,5,,2025-11-18
+R2750,C17124,P1021,3,,2025-12-16
+R2751,C17129,P1100,4,Visible glow in two weeks,2025-03-15
+R2752,C17131,P1023,4,Visible glow in two weeks,11-01-2025
+R2753,C17135,P1081,5,"Lovely finish, lasts all day",2025-12-09
+R2754,C17136,P1081,4,"Gentle on my skin, no irritation",2026-07-14
+R2755,C17142,P1033,4,Great texture and absorbs quickly,2025-02-08
+R2756,C17145,P1023,5,"Loved it, skin feels soft and hydrated",2025-03-11
+R2757,C17148,P1100,5,"Lovely finish, lasts all day",2025-04-25
+R2758,C17153,P1059,4,Visible glow in two weeks,2026-05-03
+R2759,C17153,P1062,5,,2026-08-10
+R2760,C17156,P1013,1,Broke me out after a few days,10-08-2024
+R2761,C17157,P1040,4,Will definitely repurchase,2025-03-01
+R2762,C17158,P1051,3,,2025-07-30
+R2763,C17159,P1042,4,"Lovely finish, lasts all day",2025-01-12
+R2764,C17159,P1042,5,Visible glow in two weeks,2025-03-22
+R2765,C17162,P1004,3,Fragrance is a bit strong but works,07-03-2024
+R2766,C17173,P1105,4,"Loved it, skin feels soft and hydrated",2024-10-15
+R2767,C17179,P1089,4,"Gentle on my skin, no irritation",2025-01-11
+R2768,C17179,P1104,4,"Lovely finish, lasts all day",2025-08-11
+R2769,C17179,P1055,4,Will definitely repurchase,2026-03-04
+R2770,C17179,P1010,3,"It is okay, nothing special",03-07-2026
+R2771,C17180,P1071,4,"Gentle on my skin, no irritation",2025-02-24
+R2772,C17182,P1041,4,,2025-04-26
+R2773,C17182,P1029,5,"Loved it, skin feels soft and hydrated",07-04-2025
+R2774,C17184,P1047,4,"Gentle on my skin, no irritation",2025-11-11
+R2775,C17189,P1029,4,,14-05-2024
+R2776,C17191,P1003,3,Fragrance is a bit strong but works,2026-07-31
+R2777,C17192,P1048,5,,2024-08-25
+R2778,C17209,P1071,0,Will definitely repurchase,2026-09-30
+R2779,C17210,P1051,4,Decent for the price,15-05-2026
+R2780,C17213,P1021,5,"Lovely finish, lasts all day",2025-03-11
+R2781,C17220,P1029,3,Decent for the price,2025-08-22
+R2782,C17223,P1009,4,Will definitely repurchase,2025-12-27
+R2783,C17223,P1104,4,Visible glow in two weeks,2025-12-27
+R2784,C17231,P1004,4,"Loved it, skin feels soft and hydrated",2025-08-16
+R2785,C17231,P1093,4,"Gentle on my skin, no irritation",2025-11-06
+R2786,C17231,P1006,5,Fragrance is a bit strong but works,19-07-2026
+R2787,C17232,P1016,3,"It is okay, nothing special",2026-02-20
+R2788,C17238,P1029,5,Visible glow in two weeks,18-11-2025
+R2789,C17242,P1080,5,Caused redness and itching,2025-08-19
+R2790,C17248,P1080,5,,2025-12-30
+R2791,C17255,P1004,3,Decent for the price,02-06-2025
+R2792,C17256,P1047,3,Decent for the price,2024-10-31
+R2793,C17261,P1005,3,,2026-07-13
+R2794,C17266,P1076,2,,2025-12-19
+R2795,C17269,P1013,3,Decent for the price,24-09-2026
+R2796,C17270,P1040,4,"Lovely finish, lasts all day",2025-11-30
+R2797,C17271,P1055,5,,2026-02-25
+R2798,C17273,P1008,4,Great texture and absorbs quickly,2024-12-06
+R2799,C17275,P1005,4,,2026-04-22
+R2800,C17276,P1012,4,,2024-05-17
+R2801,C17277,P1008,2,Packaging was leaking,11-02-2025
+R2802,C17278,P1012,3,Decent for the price,2024-06-27
+R2803,C17283,P1077,5,Visible glow in two weeks,01-04-2026
+R2804,C17283,P1079,3,Decent for the price,2026-04-10
+R2805,C17286,P1049,4,Visible glow in two weeks,2024-11-02
+R2806,C17286,P1053,5,"Gentle on my skin, no irritation",2024-12-23
+R2807,C17286,P1004,5,"Gentle on my skin, no irritation",2026-03-04
+R2808,C17295,P1086,3,"Too sticky, not for my skin",31-08-2025
+R2809,C17297,P1091,3,"It is okay, nothing special",2026-03-04
+R2810,C17298,P1072,5,"Gentle on my skin, no irritation",2026-02-10
+R2811,C17298,P1046,5,Will definitely repurchase,2026-02-16
+R2812,C17298,P1073,3,Decent for the price,2026-09-30
+R2813,C17301,P1038,2,Packaging was leaking,2025-08-03
+R2814,C17304,P1079,4,"Loved it, skin feels soft and hydrated",2025-10-11
+R2815,C17305,P1040,5,,2026-04-24
+R2816,C17305,P1041,4,"Loved it, skin feels soft and hydrated",2026-08-18
+R2817,C17305,P1095,4,"Gentle on my skin, no irritation",2026-07-24
+R2818,C17307,P1092,5,Visible glow in two weeks,2025-10-04
+R2819,C17307,P1050,4,Will definitely repurchase,2026-07-22
+R2820,C17307,P1040,3,"It is okay, nothing special",2026-09-30
+R2821,C17308,P1103,2,Caused redness and itching,2026-09-30
+R2822,C17310,P1083,3,"It is okay, nothing special",2026-05-11
+R2823,C17313,P1075,4,Great texture and absorbs quickly,2026-04-10
+R2824,C17319,P1046,4,,2024-03-05
+R2825,C17323,P1051,3,Decent for the price,2025-02-02
+R2826,C17325,P1080,0,Great texture and absorbs quickly,2026-04-05
+R2827,C17325,P1014,4,Will definitely repurchase,2026-06-25
+R2828,C17325,P1014,5,,30-09-2026
+R2829,C17327,P1037,4,"Lovely finish, lasts all day",2024-12-08
+R2830,C17332,P1086,4,Visible glow in two weeks,24-03-2026
+R2831,C17338,P1001,5,"Gentle on my skin, no irritation",17-07-2025
+R2832,C17338,P1076,4,Great texture and absorbs quickly,04-12-2025
+R2833,C17338,P1060,5,"Too sticky, not for my skin",2026-03-20
+R2834,C17339,P1028,3,Decent for the price,03-02-2026
+R2835,C17345,P1094,3,"It is okay, nothing special",2024-06-27
+R2836,C17346,P1063,4,Will definitely repurchase,08-11-2025
+R2837,C17352,P1034,3,Fragrance is a bit strong but works,2025-03-03
+R2838,C17356,P1056,3,"It is okay, nothing special",2026-06-15
+R2839,C17361,P1005,3,Fragrance is a bit strong but works,2024-12-28
+R2840,C17363,P1004,4,"Loved it, skin feels soft and hydrated",2025-12-14
+R2841,C17370,P1095,4,Will definitely repurchase,2024-12-25
+R2842,C17371,P1040,4,,02-11-2025
+R2843,C17374,P1092,3,Decent for the price,2025-12-15
+R2844,C17375,P1008,3,"It is okay, nothing special",2024-08-06
+R2845,C17376,P1065,3,Decent for the price,25-05-2025
+R2846,C17376,P1008,4,,2025-08-06
+R2847,C17383,P1003,3,"It is okay, nothing special",2025-01-21
+R2848,C17386,P1049,4,Will definitely repurchase,2025-11-09
+R2849,C17386,P1101,4,"Loved it, skin feels soft and hydrated",2025-12-16
+R2850,C17393,P1095,4,,2026-06-22
+R2851,C17394,P1028,3,Fragrance is a bit strong but works,2025-08-15
+R2852,C17394,P1029,5,,2025-09-01
+R2853,C17394,P1104,5,Will definitely repurchase,2026-08-04
+R2854,C17396,P1049,2,Packaging was leaking,2025-12-02
+R2855,C17397,P1038,4,"Gentle on my skin, no irritation",2026-01-06
+R2856,C17409,P1053,5,"Lovely finish, lasts all day",2025-10-01
+R2857,C17409,P1044,3,Fragrance is a bit strong but works,2025-09-22
+R2858,C17410,P1041,3,,2025-06-11
+R2859,C17415,P1011,4,Will definitely repurchase,31-05-2025
+R2860,C17416,P1042,3,"It is okay, nothing special",2025-01-23
+R2861,C17418,P1003,4,,2026-09-30
+R2862,C17421,P1079,3,Fragrance is a bit strong but works,2025-12-16
+R2863,C17423,P1043,5,Visible glow in two weeks,2025-11-23
+R2864,C17424,P1093,3,,2025-08-13
+R2865,C17425,P1081,4,Visible glow in two weeks,2024-06-16
+R2866,C17429,P1048,5,"Lovely finish, lasts all day",2026-04-16
+R2867,C17433,P1081,5,"Gentle on my skin, no irritation",2025-12-23
+R2868,C17444,P1014,4,"Lovely finish, lasts all day",2026-02-07
+R2869,C17444,P1045,5,,2026-03-10
+R2870,C17444,P1081,4,"Gentle on my skin, no irritation",2026-07-16
+R2871,C17447,P1049,5,Will definitely repurchase,2025-06-21
+R2872,C17447,P1097,5,"Gentle on my skin, no irritation",2026-01-09
+R2873,C17448,P1019,3,Fragrance is a bit strong but works,13-05-2025
+R2874,C17449,P1004,4,"Lovely finish, lasts all day",2025-02-04
+R2875,C17450,P1029,5,Visible glow in two weeks,2024-06-25
+R2876,C17451,P1090,4,"Loved it, skin feels soft and hydrated",2024-06-24
+R2877,C17456,P1013,2,"Loved it, skin feels soft and hydrated",2025-07-12
+R2878,C17457,P1078,4,"Gentle on my skin, no irritation",14-08-2026
+R2879,C17457,P1017,5,"Gentle on my skin, no irritation",10-08-2026
+R2880,C17458,P1040,4,"Lovely finish, lasts all day",2024-07-12
+R2881,C17462,P1060,3,,21-10-2025
+R2882,C17465,P1050,1,Caused redness and itching,2025-05-28
+R2883,C17472,P1001,4,"Gentle on my skin, no irritation",2025-08-03
+R2884,C17476,P1017,5,Will definitely repurchase,10-09-2025
+R2885,C17476,P1048,5,Will definitely repurchase,2026-05-04
+R2886,C17477,P1039,4,Great texture and absorbs quickly,2025-03-20
+R2887,C17478,P1029,3,"It is okay, nothing special",2026-04-02
+R2888,C17478,P1050,5,Will definitely repurchase,2026-08-11
+R2889,C17484,P1054,4,,2026-06-23
+R2890,C17491,P1048,5,Will definitely repurchase,2024-04-16
+R2891,C17502,P1003,4,Visible glow in two weeks,2026-07-24
+R2892,C17505,P1081,4,Visible glow in two weeks,2026-02-02
+R2893,C17510,P1086,4,,2025-11-16
+R2894,C17516,P1046,2,,22-07-2026
+R2895,C17527,P1035,2,,2024-11-06
+R2896,C17531,P1056,4,Great texture and absorbs quickly,2025-01-09
+R2897,C17532,P1083,4,"Gentle on my skin, no irritation",19-08-2025
+R2898,C17545,P1003,3,Decent for the price,2025-01-26
+R2899,C17550,P1094,4,Visible glow in two weeks,2026-07-07
+R2900,C17551,P1085,3,Fragrance is a bit strong but works,2024-12-12
+R2901,C17552,P1023,5,Visible glow in two weeks,2026-06-11
+R2902,C17553,P1038,5,Visible glow in two weeks,2026-07-04
+R2903,C17555,P1071,5,,2025-11-04
+R2904,C17558,P1075,4,"Loved it, skin feels soft and hydrated",2025-01-03
+R2905,C17559,P1083,4,Will definitely repurchase,2025-10-13
+R2906,C17559,P1054,5,Visible glow in two weeks,07-02-2026
+R2907,C17559,P1018,5,Will definitely repurchase,2026-07-10
+R2908,C17569,P1046,3,Fragrance is a bit strong but works,2024-08-19
+R2909,C17572,P1104,3,Decent for the price,2025-05-03
+R2910,C17576,P1094,3,"It is okay, nothing special",18-04-2026
+R2911,C17580,P1048,5,"Lovely finish, lasts all day",05-10-2025
+R2912,C17580,P1009,3,"It is okay, nothing special",2025-09-17
+R2913,C17584,P1091,5,"Lovely finish, lasts all day",27-07-2026
+R2914,C17585,P1029,5,,2024-08-17
+R2915,C17589,P1093,4,Visible glow in two weeks,2026-04-29
+R2916,C17594,P1082,4,Visible glow in two weeks,2026-02-14
+R2917,C17614,P1088,5,"Loved it, skin feels soft and hydrated",2025-09-29
+R2918,C17619,P1019,5,Visible glow in two weeks,2025-11-08
+R2919,C17626,P1042,5,"Gentle on my skin, no irritation",2024-12-25
+R2920,C17636,P1014,4,"Loved it, skin feels soft and hydrated",2025-06-23
+R2921,C17642,P1040,4,"Lovely finish, lasts all day",2026-08-15
+R2922,C17643,P1014,4,,2025-08-05
+R2923,C17644,P1033,4,"Lovely finish, lasts all day",19-08-2026
+R2924,C17651,P1079,4,Will definitely repurchase,2024-04-22
+R2925,C17653,P1046,4,Great texture and absorbs quickly,2025-03-14
+R2926,C17655,P1070,5,"Gentle on my skin, no irritation",2024-06-28
+R2927,C17662,P1040,5,Will definitely repurchase,2026-01-05
+R2928,C17669,P1056,3,Decent for the price,15-06-2025
+R2929,C17669,P1071,3,Decent for the price,2025-07-01
+R2930,C17671,P1055,4,"Loved it, skin feels soft and hydrated",2024-04-29
+R2931,C17671,P1055,3,"It is okay, nothing special",2024-09-19
+R2932,C17672,P1011,5,Will definitely repurchase,31-01-2024
+R2933,C17677,P1016,3,Fragrance is a bit strong but works,05-07-2024
+R2934,C17681,P1004,3,"It is okay, nothing special",16-08-2025
+R2935,C17681,P1028,3,Decent for the price,2026-06-26
+R2936,C17684,P1030,4,,2025-05-03
+R2937,C17686,P1098,3,,2026-06-29
+R2938,C17688,P1052,4,,2024-05-06
+R2939,C17688,P1052,4,Visible glow in two weeks,11-05-2024
+R2940,C17688,P1052,5,"Lovely finish, lasts all day",2024-09-29
+R2941,C17691,P1040,4,,18-05-2026
+R2942,C17699,P1050,2,"Too sticky, not for my skin",2025-10-26
+R2943,C17701,P1084,4,Great texture and absorbs quickly,2026-02-04
+R2944,C17707,P1033,4,,2025-08-25
+R2945,C17707,P1059,4,,06-12-2025
+R2946,C17707,P1094,4,"Lovely finish, lasts all day",2026-09-30
+R2947,C17708,P1009,5,,2025-11-15
+R2948,C17711,P1083,5,"Gentle on my skin, no irritation",27-11-2025
+R2949,C17711,P1004,5,Visible glow in two weeks,26-12-2025
+R2950,C17712,P1080,3,Decent for the price,20-08-2025
+R2951,C17715,P1049,4,"Lovely finish, lasts all day",2024-08-14
+R2952,C17715,P1004,5,Visible glow in two weeks,2024-08-25
+R2953,C17715,P1039,4,,2024-11-29
+R2954,C17715,P1057,2,Caused redness and itching,2026-09-17
+R2955,C17715,P1022,4,,30-09-2026
+R2956,C17718,P1044,3,"It is okay, nothing special",2026-04-10
+R2957,C17718,P1044,4,"Gentle on my skin, no irritation",05-08-2026
+R2958,C17723,P1015,0,"Loved it, skin feels soft and hydrated",2026-04-25
+R2959,C17732,P1012,2,Caused redness and itching,28-12-2025
+R2960,C17735,P1104,4,Visible glow in two weeks,2026-07-20
+R2961,C17737,P1011,4,"Loved it, skin feels soft and hydrated",2026-03-22
+R2962,C17738,P1011,3,Decent for the price,2024-09-12
+R2963,C17742,P1004,3,Decent for the price,28-07-2025
+R2964,C17744,P1057,5,Will definitely repurchase,2026-03-15
+R2965,C17749,P1051,5,Great texture and absorbs quickly,2026-04-01
+R2966,C17750,P1008,3,"It is okay, nothing special",21-08-2025
+R2967,C17751,P1014,3,"It is okay, nothing special",2024-09-02
+R2968,C17762,P1094,5,"It is okay, nothing special",2025-02-07
+R2969,C17766,P1060,4,Visible glow in two weeks,2025-07-09
+R2970,C17766,P1067,5,Great texture and absorbs quickly,2025-06-25
+R2971,C17777,P1052,4,Great texture and absorbs quickly,2025-10-27
+R2972,C17783,P1041,4,Visible glow in two weeks,2024-07-25
+R2973,C17786,P1013,3,Decent for the price,2025-06-12
+R2974,C17788,P1032,2,,2026-06-07
+R2975,C17790,P1047,4,Will definitely repurchase,07-12-2025
+R2976,C17793,P1050,3,Fragrance is a bit strong but works,2024-10-31
+R2977,C17796,P1049,4,"Loved it, skin feels soft and hydrated",2026-05-16
+R2978,C17801,P1090,2,,2024-12-17
+R2979,C17803,P1010,2,Did not see any results,12-04-2024
+R2980,C17809,P1055,4,"Loved it, skin feels soft and hydrated",2025-12-23
+R2981,C17809,P1056,4,"Lovely finish, lasts all day",2026-09-30
+R2982,C17810,P1057,2,Did not see any results,2025-11-07
+R2983,C17812,P1100,3,"It is okay, nothing special",2024-11-15
+R2984,C17819,P1005,3,"It is okay, nothing special",22-08-2024
+R2985,C17825,P1005,3,Broke me out after a few days,2025-01-07
+R2986,C17826,P1081,4,Visible glow in two weeks,2026-08-28
+R2987,C17826,P1060,5,Will definitely repurchase,2026-07-21
+R2988,C17827,P1004,5,"Loved it, skin feels soft and hydrated",21-07-2024
+R2989,C17827,P1004,4,"Lovely finish, lasts all day",2025-05-03
+R2990,C17827,P1009,2,,2026-05-12
+R2991,C17829,P1056,5,Great texture and absorbs quickly,2025-03-07
+R2992,C17831,P1004,4,Will definitely repurchase,2024-08-06
+R2993,C17831,P1074,5,"Lovely finish, lasts all day",2026-04-06
+R2994,C17833,P1028,1,Broke me out after a few days,2025-07-29
+R2995,C17834,P1041,2,,2026-04-11
+R2996,C17838,P1047,5,Will definitely repurchase,2024-11-19
+R2997,C17842,P1008,3,,2025-08-26
+R2998,C17842,P1071,5,"Loved it, skin feels soft and hydrated",08-01-2026
+R2999,C17842,P1074,3,"It is okay, nothing special",02-05-2026
+R3000,C17842,P1008,5,Visible glow in two weeks,2026-08-29
+R3001,C17844,P1040,5,Great texture and absorbs quickly,2026-06-18
+R3002,C17847,P1041,2,Did not see any results,2026-04-22
+R3003,C17848,P1028,4,Will definitely repurchase,28-04-2025
+R3004,C17851,P1016,4,Will definitely repurchase,2024-08-31
+R3005,C17851,P1039,1,Caused redness and itching,2024-08-20
+R3006,C17853,P1101,4,Great texture and absorbs quickly,2024-11-15
+R3007,C17861,P1049,2,"Too sticky, not for my skin",2025-08-12
+R3008,C17862,P1047,3,,2025-02-02
+R3009,C17865,P1053,3,Decent for the price,2026-07-07
+R3010,C17873,P1056,4,Will definitely repurchase,2025-07-11
+R3011,C17883,P1028,5,Great texture and absorbs quickly,07-05-2026
+R3012,C17884,P1002,2,Caused redness and itching,2026-06-02
+R3013,C17889,P1071,3,,2026-05-07
+R3014,C17889,P1021,4,Great texture and absorbs quickly,2026-05-29
+R3015,C17892,P1088,4,"Gentle on my skin, no irritation",2025-08-24
+R3016,C17894,P1052,5,"Gentle on my skin, no irritation",2025-02-15
+R3017,C17900,P1035,3,"It is okay, nothing special",2025-03-13
+R3018,C17901,P1014,3,Decent for the price,2024-10-24
+R3019,C17901,P1019,4,Great texture and absorbs quickly,2026-04-01
+R3020,C17910,P1100,4,"Loved it, skin feels soft and hydrated",2025-02-25
+R3021,C17910,P1014,5,Will definitely repurchase,2026-01-09
+R3022,C17923,P1094,5,"Lovely finish, lasts all day",2026-03-13
+R3023,C17923,P1094,4,Great texture and absorbs quickly,2026-04-20
+R3024,C17926,P1038,3,,2025-06-30
+R3025,C17930,P1048,4,Great texture and absorbs quickly,2026-07-09
+R3026,C17931,P1049,4,"Gentle on my skin, no irritation",22-02-2024
+R3027,C17936,P1081,5,Great texture and absorbs quickly,2025-10-24
+R3028,C17938,P1018,2,"Too sticky, not for my skin",2024-11-11
+R3029,C17942,P1053,4,,2025-06-06
+R3030,C17950,P1076,3,Decent for the price,2024-11-10
+R3031,C17951,P1011,3,"It is okay, nothing special",2025-02-09
+R3032,C17956,P1099,4,,2025-10-16
+R3033,C17959,P1076,5,"Lovely finish, lasts all day",2024-05-06
+R3034,C17959,P1076,3,Packaging was leaking,2024-08-13
+R3035,C17959,P1016,3,Decent for the price,2024-11-26
+R3036,C17959,P1038,4,Visible glow in two weeks,2025-06-03
+R3037,C17960,P1042,4,,07-06-2024
+R3038,C17961,P1088,3,Fragrance is a bit strong but works,2025-12-24
+R3039,C17963,P1041,2,Broke me out after a few days,2024-12-20
+R3040,C17973,P1049,3,Decent for the price,2026-09-17
+R3041,C17974,P1002,2,"Too sticky, not for my skin",2025-09-09
+R3042,C17982,P1027,4,Visible glow in two weeks,2025-12-31
+R3043,C17983,P1076,3,"It is okay, nothing special",2025-03-04
+R3044,C17991,P1032,3,Decent for the price,2024-02-05
+R3045,C17992,P1080,4,"Gentle on my skin, no irritation",03-10-2025
+R3046,C17992,P1080,4,,15-02-2026
+R3047,C17992,P1051,3,Visible glow in two weeks,12-05-2026
+R3048,C17995,P1035,5,Great texture and absorbs quickly,02-10-2024
+R3049,C17996,P1070,5,"It is okay, nothing special",2024-11-26
+R3050,C17996,P1046,4,Will definitely repurchase,2024-12-17
+R3051,C17999,P1040,2,Broke me out after a few days,13-12-2024
+R3052,C18000,P1051,4,Visible glow in two weeks,18-04-2025
+R3053,C18000,P1049,4,Great texture and absorbs quickly,2025-03-23
+R3054,C18000,P1037,2,Did not see any results,2025-07-23
+R22,C10065,P1033,3,Decent for the price,2026-04-29
+R1045,C12656,P1036,2,,2026-01-31
+R1056,C12681,P1079,5,,09-06-2024
+R1012,C12584,P1011,3,,2025-03-11
+R1580,C14058,P1035,3,Decent for the price,2025-08-03
+R1047,C12662,P1048,3,"It is okay, nothing special",2025-07-30
+R2243,C15758,P1018,4,"Lovely finish, lasts all day",2025-09-26
+R782,C12034,P1083,4,"Lovely finish, lasts all day",26-10-2025
+R2012,C15163,P1041,4,Will definitely repurchase,2026-01-21
+R2601,C16766,P1049,3,,2026-07-19
+R2328,C16027,P1021,4,Visible glow in two weeks,2025-09-06
+R2543,C16608,P1013,4,"Lovely finish, lasts all day",2025-09-12
+R2651,C16897,P1057,4,Great texture and absorbs quickly,2025-05-22
+R1202,C13072,P1076,4,Great texture and absorbs quickly,2025-10-02
+R2468,C16390,P1080,3,Decent for the price,2025-06-21
+R1021,C12596,P1078,4,"It is okay, nothing special",30-09-2026
+R696,C11793,P1062,4,Great texture and absorbs quickly,2025-12-08
+R2770,C17179,P1010,3,"It is okay, nothing special",03-07-2026
+R552,C11439,P1034,3,,2025-05-14
+R1076,C12756,P1029,4,Great texture and absorbs quickly,2026-01-27
+R719,C11872,P1050,3,"Too sticky, not for my skin",2025-03-25
+R2434,C16277,P1047,5,Visible glow in two weeks,2025-03-16
+R473,C11212,P1047,3,"It is okay, nothing special",2025-03-07
+R1106,C12819,P1041,4,"Lovely finish, lasts all day",2024-11-08
+R2340,C16049,P1014,5,Visible glow in two weeks,06-07-2026
+R1224,C13113,P1105,4,Great texture and absorbs quickly,2026-09-08
+R968,C12470,P1053,4,"Lovely finish, lasts all day",2025-06-28
+R247,C10562,P1053,4,Visible glow in two weeks,2026-09-30
+R155,C10334,P1033,4,Will definitely repurchase,06-03-2026
+R1921,C14886,P1042,3,Decent for the price,30-12-2025
