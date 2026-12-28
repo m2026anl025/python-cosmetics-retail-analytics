@@ -1,0 +1,21 @@
+table,issue,rows_affected,fix
+customers,Exact duplicate rows,1,Dropped
+customers,Internal test accounts (ID starts with T),25,"Removed, together with their orders"
+customers,"Gender in 13 spellings/casings (F, FEMALE, f, ...)",7738,Mapped to Female / Male / Other / Non-binary
+customers,Missing gender,291,Left missing
+customers,"Impossible ages (-1, 0, 150, 999)",25,Set to missing
+customers,Missing age,260,Left missing; median-imputed only inside the model
+customers,"City aliases / casing (Bombay, Bangalore, MUMBAI)",386,Standardised to Mumbai / Bengaluru / title case
+customers,Missing skin type,620,Left missing
+products,MRP stored as text with rupee symbol,12,"Stripped symbol, cast to numeric"
+products,Category split as 'Skincare' vs 'Skin Care',12,Merged into Skincare
+orders,Exact duplicate rows,104,Dropped
+orders,Orders belonging to internal test accounts,113,Removed
+orders,Orders with no matching customer record,40,Removed (cannot be attributed to a customer)
+orders,"Status casing/spelling variants (DELIVERED, Canceled, ...)",171,Mapped to Delivered / Returned / Cancelled
+orders,Missing payment method,343,Left missing
+order_items,"Impossible quantities (-1, 0, 22-99 units)",50,Line removed from item-level analysis
+order_items,Missing unit price,97,Filled with the product MRP
+reviews,Exact duplicate rows,30,Dropped
+reviews,Ratings outside the 1-5 scale (0 stars),21,Removed
+reviews,Blank review text,489,Kept; rating still usable

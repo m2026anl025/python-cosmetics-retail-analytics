@@ -1,0 +1,5 @@
+__pycache__/
+.ipynb_checkpoints/
+data/web_events.csv
+*.pyc
+.DS_Store

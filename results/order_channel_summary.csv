@@ -1,0 +1,5 @@
+order_channel,orders,delivered,return_rate_pct,delivered_revenue_inr,avg_order_value_inr
+App,7439,6750,5.18,9291557.39,1376.53
+Marketplace,2483,2239,6.04,3035031.34,1355.53
+Store,1433,1288,6.84,1684825.1,1308.09
+Website,5946,5370,5.84,7395738.36,1377.23
